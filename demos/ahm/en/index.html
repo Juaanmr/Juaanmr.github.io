@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Distribución profesional de productos de repostería: galletas, cookies, chocolate, Oreo, bollería y productos sin azúcar o sin gluten.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#4E3120">
+    <title>AHM - Distribución de Repostería</title>
+
+    <!-- Favicon (cámbialo en assets/icons/) -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-pagina="index" data-raiz="../">
+<!-- Barra superior fina con datos de contacto -->
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__contact">
+            <a href="tel:+34967000000">📞 967 00 00 00</a>
+            <span class="topbar__sep">•</span>
+            <a href="mailto:hola@ejemplo.com">✉️ hola@ejemplo.com</a>
+        </div>
+        <div class="topbar__zone">🚚 Delivery in Albacete y alrededores</div>
+    </div>
+</div>
+
+<header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+        <!-- LOGO (cambia la imagen en assets/img/logo/logo-ahm.webp) -->
+        <a href="index.html" class="navbar__brand" aria-label="AHM - Distribución de Repostería">
+            <img src="../assets/img/logo/logo-ahm.webp" alt="AHM - Distribución de Repostería"
+                 class="navbar__logo" data-fallback="logo">
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <!-- Enlaces -->
+        <nav class="navbar__menu" id="navMenu">
+            <ul class="navbar__links">
+                <li><a href="index.html"     class="is-active">Home</a></li>
+                <li><a href="productos.html" class="">Products</a></li>
+                <li><a href="marcas.html"    class="">Brands</a></li>
+                <li><a href="solicitud.html" class="">
+                    Request products                </a></li>
+                <li><a href="contacto.html"  class="">Contact</a></li>
+            </ul>
+            <!-- Selector de idioma -->
+            <div class="lang-switch" aria-label="Idioma / Language">
+                                    <a href="../index.html" hreflang="es"
+                       class="">ES</a>
+                                    <a href="index.html" hreflang="en"
+                       class="is-active">EN</a>
+                            </div>
+            <a href="tel:+34967000000" class="btn btn-primary navbar__phone">
+                📞 967 00 00 00            </a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<!-- ========================= HERO / PORTADA ========================= -->
+<!-- Cambia la imagen de fondo en: assets/img/empresa/hero-reposteria.webp -->
+<section class="hero">
+    <div class="container">
+        <div class="hero__inner">
+            <span class="hero__eyebrow">🍪 Professional pastry distribution</span>
+            <h1>AHM<br>Pastry <span>Distribution</span></h1>
+            <p class="hero__text">Distribuimos sabor, calidad y confianza para tu negocio. Cookies, biscuits, chocolate, Oreo, pastries and sugar-free or gluten-free products for cafés, bakeries and shops.</p>
+            <div class="hero__buttons">
+                <a href="productos.html" class="btn btn-gold">View products</a>
+                <a href="solicitud.html" class="btn btn-outline-light">Request products</a>
+                <a href="contacto.html" class="btn btn-outline-light">Contact us</a>
+            </div>
+        </div>
+    </div>
+    <!-- Onda decorativa inferior -->
+    <div class="hero__wave">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#FBF6EE"
+            d="M0,40 C240,80 480,0 720,20 C960,40 1200,80 1440,30 L1440,70 L0,70 Z"></path></svg>
+    </div>
+</section>
+
+<!-- ========================= VENTAJAS ========================= -->
+<section class="features">
+    <div class="container">
+        <div class="features__grid">
+            <div class="feature reveal"><div class="feature__icon">⭐</div>
+                <div class="feature__txt"><strong>Guaranteed quality</strong><span>Selected products</span></div></div>
+            <div class="feature reveal" data-delay="1"><div class="feature__icon">📦</div>
+                <div class="feature__txt"><strong>Wide catalogue</strong><span>Variety for your business</span></div></div>
+            <div class="feature reveal" data-delay="2"><div class="feature__icon">🚚</div>
+                <div class="feature__txt"><strong>Fast delivery</strong><span>Efficiency and punctuality</span></div></div>
+            <div class="feature reveal" data-delay="3"><div class="feature__icon">🤝</div>
+                <div class="feature__txt"><strong>Personal attention</strong><span>Closeness and trust</span></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= CATEGORÍAS ========================= -->
+<section class="section">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Our catalogue</span>
+            <h2>Our featured <span>categories</span></h2>
+            <p>Discover our selection of pastry products for your business.</p>
+        </div>
+        <div class="cats__grid">
+                            <a href="productos.html" class="cat-card reveal" data-delay="0">
+                    <div class="cat-card__img">
+                        <img src="../assets/img/productos/galletas/galletas-con-chips.webp" alt="Galletas">
+                    </div>
+                    <h3>Galletas</h3>
+                    <span>View products →</span>
+                </a>
+                            <a href="productos.html" class="cat-card reveal" data-delay="1">
+                    <div class="cat-card__img">
+                        <img src="../assets/img/productos/cookies/cookies-clasicas.webp" alt="Cookies">
+                    </div>
+                    <h3>Cookies</h3>
+                    <span>View products →</span>
+                </a>
+                            <a href="productos.html" class="cat-card reveal" data-delay="2">
+                    <div class="cat-card__img">
+                        <img src="../assets/img/productos/chocolate/lazos-de-chocolate.webp" alt="Chocolate">
+                    </div>
+                    <h3>Chocolate</h3>
+                    <span>View products →</span>
+                </a>
+                            <a href="productos.html" class="cat-card reveal" data-delay="3">
+                    <div class="cat-card__img">
+                        <img src="../assets/img/productos/oreo/oreo-original.webp" alt="Oreo">
+                    </div>
+                    <h3>Oreo</h3>
+                    <span>View products →</span>
+                </a>
+                            <a href="productos.html" class="cat-card reveal" data-delay="4">
+                    <div class="cat-card__img">
+                        <img src="../assets/img/productos/bolleria/mini-croissants.webp" alt="Bollería">
+                    </div>
+                    <h3>Bollería</h3>
+                    <span>View products →</span>
+                </a>
+                            <a href="productos.html" class="cat-card reveal" data-delay="5">
+                    <div class="cat-card__img">
+                        <img src="../assets/img/productos/sin-azucar/galletas-sin-azucar.webp" alt="Sin azúcar">
+                    </div>
+                    <h3>Sin azúcar</h3>
+                    <span>View products →</span>
+                </a>
+                    </div>
+    </div>
+</section>
+
+<!-- ========================= NOVEDADES ========================= -->
+<section class="section section--white" data-d="novedades">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Just arrived</span>
+            <h2>New <span>arrivals</span></h2>
+            <p>The latest additions to our catalogue.</p>
+        </div>
+        <div class="products__grid">
+                            <article class="product-card reveal" data-delay="0">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/chocolate/croichoco.webp" alt="Croichoco">
+                        <div class="product-card__badges">
+                            <span class="badge badge--novedad">New</span>
+                                                                                </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Chocolate</span>
+                        <h3 class="product-card__title">Croichoco</h3>
+                        <p class="product-card__desc">Hojaldre relleno de chocolate.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=40">
+                            View details                        </a>
+                    </div>
+                </article>
+                            <article class="product-card reveal" data-delay="1">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/chocolate/arruchoc.webp" alt="Arruchoc">
+                        <div class="product-card__badges">
+                            <span class="badge badge--novedad">New</span>
+                                                                                </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Chocolate</span>
+                        <h3 class="product-card__title">Arruchoc</h3>
+                        <p class="product-card__desc">Hojaldre con chocolate, especialidad Arruchoc.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=29">
+                            View details                        </a>
+                    </div>
+                </article>
+                            <article class="product-card reveal" data-delay="2">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/chocolate/panettone-de-chocolate.webp" alt="Panettone de chocolate">
+                        <div class="product-card__badges">
+                            <span class="badge badge--novedad">New</span>
+                                                                                </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Chocolate</span>
+                        <h3 class="product-card__title">Panettone de chocolate</h3>
+                        <p class="product-card__desc">Panettone esponjoso con chocolate.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=20">
+                            View details                        </a>
+                    </div>
+                </article>
+                            <article class="product-card reveal" data-delay="3">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/bolleria/croissant-banado.webp" alt="Croissant bañado">
+                        <div class="product-card__badges">
+                            <span class="badge badge--novedad">New</span>
+                                                                                </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Bollería</span>
+                        <h3 class="product-card__title">Croissant bañado</h3>
+                        <p class="product-card__desc">Croissant de hojaldre bañado, recién horneado.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=18">
+                            View details                        </a>
+                    </div>
+                </article>
+                    </div>
+    </div>
+</section>
+
+<!-- ========================= PRODUCTOS DESTACADOS ========================= -->
+<section class="section section--cream" data-d="destacados">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Most requested</span>
+            <h2>Featured <span>products</span></h2>
+            <p>A sample of our customers’ favourite products.</p>
+        </div>
+        <div class="products__grid">
+                            <article class="product-card reveal" data-delay="0">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/galletas/galletas-con-chips.webp" alt="Galletas con Chips">
+                        <div class="product-card__badges">
+                                                            <span class="badge badge--mas-vendido">Best seller</span>
+                                                                                                            </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Galletas</span>
+                        <h3 class="product-card__title">Galletas con Chips</h3>
+                        <p class="product-card__desc">Deliciosas galletas con chips de chocolate.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=1">
+                            View details                        </a>
+                    </div>
+                </article>
+                            <article class="product-card reveal" data-delay="1">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/cookies/cookies-clasicas.webp" alt="Cookies Clásicas">
+                        <div class="product-card__badges">
+                                                                                                            </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Cookies</span>
+                        <h3 class="product-card__title">Cookies Clásicas</h3>
+                        <p class="product-card__desc">Cookies tradicionales con auténtico sabor a chocolate.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=2">
+                            View details                        </a>
+                    </div>
+                </article>
+                            <article class="product-card reveal" data-delay="2">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/chocolate/lazos-de-chocolate.webp" alt="Lazos de Chocolate">
+                        <div class="product-card__badges">
+                                                            <span class="badge badge--novedad">New</span>
+                                                                                                            </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Chocolate</span>
+                        <h3 class="product-card__title">Lazos de Chocolate</h3>
+                        <p class="product-card__desc">Crujientes lazos de hojaldre cubiertos de chocolate.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=3">
+                            View details                        </a>
+                    </div>
+                </article>
+                            <article class="product-card reveal" data-delay="3">
+                    <div class="product-card__media">
+                        <img src="../assets/img/productos/oreo/oreo-original.webp" alt="Oreo Original">
+                        <div class="product-card__badges">
+                                                                                                            </div>
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-card__cat">Oreo</span>
+                        <h3 class="product-card__title">Oreo Original</h3>
+                        <p class="product-card__desc">El clásico sabor de siempre en formato original.</p>
+                        <a class="btn btn-primary btn-block" href="producto.html?id=4">
+                            View details                        </a>
+                    </div>
+                </article>
+                    </div>
+        <div style="text-align:center;margin-top:40px" class="reveal">
+            <a href="productos.html" class="btn btn-outline">View full catalogue</a>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= SOBRE NOSOTROS ========================= -->
+<section class="section section--white">
+    <div class="container">
+        <div class="split">
+            <div class="split__media reveal">
+                <!-- Cambia la imagen en: assets/img/empresa/equipo-ahm.webp -->
+                <img src="../assets/img/empresa/equipo-ahm.webp" alt="AHM Repostería">
+            </div>
+            <div class="split__body reveal" data-delay="1">
+                <span class="eyebrow">About us</span>
+                <h2>A family business at your service</h2>
+                <p>AHM is a family business dedicated to distributing pastry products. We work with leading brands and high-quality products to always offer the best to our customers.</p>
+                <ul class="split__list">
+                    <li>Close, personal service on every order.</li>
+                    <li>Wide catalogue: cookies, biscuits, chocolate, Oreo and more.</li>
+                    <li>Special sugar-free and gluten-free options.</li>
+                </ul>
+                <a href="contacto.html" class="btn btn-primary">Learn more about us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= FLOTA / REPARTO ========================= -->
+<section class="section section--cream">
+    <div class="container">
+        <div class="split split--reverse">
+            <div class="split__media reveal">
+                <!-- Cambia la imagen en: assets/img/flota/volkswagen-crafter/furgoneta-ahm.webp -->
+                <img src="../assets/img/flota/volkswagen-crafter/furgoneta-ahm.webp" alt="Furgoneta Volkswagen Crafter de AHM">
+            </div>
+            <div class="split__body reveal" data-delay="1">
+                <span class="eyebrow">Our fleet</span>
+                <h2>Fast, safe and efficient delivery</h2>
+                <p>We have a modern, branded fleet —including our Volkswagen Crafter— to ensure punctual delivery in Albacete y alrededores.</p>
+                <ul class="split__list">
+                    <li>Fast, well-organised deliveries.</li>
+                    <li>Careful transport for delicate products.</li>
+                    <li>Coverage in Albacete y alrededores.</li>
+                </ul>
+                <a href="contacto.html" class="btn btn-outline">Check delivery area</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= LLAMADA A LA ACCIÓN ========================= -->
+<section class="section section--white">
+    <div class="container">
+        <div class="cta reveal">
+            <h2>Ready to place your order?</h2>
+            <p>Tell us what you need and we’ll prepare a proposal tailored to your business.</p>
+            <div class="cta__buttons">
+                <a href="solicitud.html" class="btn btn-gold">Request products</a>
+                <a href="contacto.html" class="btn btn-outline-light">Contact us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main><!-- /main -->
+
+<footer class="footer">
+    <div class="container footer__grid">
+        <!-- Columna marca -->
+        <div class="footer__col">
+            <div class="footer__brand">
+                <span><strong>AHM</strong><br>Pastry Distribution</span>
+            </div>
+            <p class="footer__about">
+                Family business dedicated to distributing high-quality pastry products for cafés, bakeries and shops.            </p>
+            <div class="footer__social">
+                <a href="#"  aria-label="Facebook"  target="_blank" rel="noopener">f</a>
+                <a href="#" aria-label="Instagram" target="_blank" rel="noopener">⌾</a>
+                <a href="#"   aria-label="Twitter"   target="_blank" rel="noopener">𝕏</a>
+            </div>
+        </div>
+
+        <!-- Columna enlaces -->
+        <div class="footer__col">
+            <h4>Navigation</h4>
+            <ul class="footer__links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="productos.html">Products</a></li>
+                <li><a href="marcas.html">Brands</a></li>
+                <li><a href="solicitud.html">Request products</a></li>
+                <li><a href="contacto.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna categorías -->
+        <div class="footer__col">
+            <h4>Categories</h4>
+            <ul class="footer__links">
+                <li><a href="productos.html">Galletas</a></li>
+                <li><a href="productos.html">Cookies</a></li>
+                <li><a href="productos.html">Chocolate</a></li>
+                <li><a href="productos.html">Oreo</a></li>
+                <li><a href="productos.html">Sin azúcar / Sin gluten</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna contacto -->
+        <div class="footer__col">
+            <h4>Contact</h4>
+            <ul class="footer__contact">
+                <li>📞 <a href="tel:+34967000000">967 00 00 00</a></li>
+                <li>✉️ <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></li>
+                <li>📍 Polígono industrial · Albacete</li>
+                <li>🕒 Lunes a Viernes · 08:00 - 18:00</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <span>© 2026 AHM - Distribución de Repostería. All rights reserved.</span>
+            <nav class="footer__legal">
+                <a href="aviso-legal.html">Legal notice</a>
+                <a href="privacidad.html">Privacy policy</a>
+                <a href="../admin/login.html" class="footer__admin">Admin access</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+<!-- Aviso de cookies (se recuerda al aceptar) -->
+<div class="cookie-banner is-hidden" id="cookieBanner" role="dialog" aria-label="Aviso de cookies">
+    <span class="cookie-banner__txt">
+        We use a necessary technical cookie and third-party services (map and fonts). See the        <a href="privacidad.html">privacy policy</a>.
+    </span>
+    <button type="button" class="btn btn-gold btn-sm" id="cookieAccept">Got it</button>
+</div>
+
+<!-- Botón flotante de WhatsApp (el número se cambia en config/config.php) -->
+<a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20productos%20de%20reposter%C3%ADa." class="whatsapp-float" target="_blank" rel="noopener"
+   aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.5-3.4-1.5-5.3C4.9 9.5 9.9 4.9 16 4.9S27.1 9.5 27.1 15 22.1 24.8 16 24.8zm5.6-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0c-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+</a>
+
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

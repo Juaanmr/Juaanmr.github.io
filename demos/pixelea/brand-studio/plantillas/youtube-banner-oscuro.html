@@ -1,0 +1,266 @@
+<section class="section section--rule" aria-labelledby="bs-ed-t">
+<div class="wrap">
+<div class="sechead">
+<p class="label">Editor</p>
+<div class="sechead__body">
+<h2 id="bs-ed-t">YouTube · Banner de canal oscuro</h2>
+<p class="muted u-pretty">
+Banner de canal con foto opcional y velo medido, compuesto entero dentro de la caja central de 1546×423, que es lo único que se ve en el móvil.                    Se compone a 2560×1440                    píxeles, que es la medida que pide
+YouTube.
+</p>
+</div>
+</div>
+<div class="bs-editor"
+data-bs-editor
+data-csrf="demo"
+data-store-url="../mi-marca/piezas.html"
+data-library-url="../mi-marca/piezas.html"
+data-engine="1"
+data-engine-ready="true"
+data-width="2560"
+data-height="1440"
+data-preset="yt.banner"
+data-template="youtube-banner-oscuro"
+data-template-version="1.0.0"
+data-channel="web">
+<figure class="bs-editor__stage bs-stage">
+<div class="bs-stage__frame">
+<canvas class="bs-stage__canvas"
+data-bs-canvas
+width="2560"
+height="1440"
+role="img"
+aria-describedby="bs-canvas-desc"
+hidden></canvas>
+<p class="bs-stage__caption" data-bs-canvas-fallback>
+La vista previa se compone en tu navegador. Aquí no aparece
+porque el JavaScript no se está ejecutando; abajo tienes escrito
+exactamente qué llevaría la pieza.
+</p>
+</div>
+<figcaption class="bs-stage__caption" id="bs-canvas-desc" data-bs-desc aria-live="polite">
+YouTube · Banner de canal oscuro,
+2560×1440 píxeles,
+con los colores y la tipografía de
+Café Aurora.
+</figcaption>
+<div class="bs-stage__bar">
+<span class="bs-color__lock">
+<input type="checkbox" id="bs-safe" data-bs-safe>
+<label for="bs-safe">Ver la zona segura</label>
+</span>
+</div>
+</figure>
+<div class="bs-panel" role="group" aria-labelledby="bs-controls-t">
+<h3 class="bs-panel__title" id="bs-controls-t">Tu contenido</h3>
+<p class="bs-panel__note">
+Se escribe aquí y se ve al lado. Nada de esto se envía a ningún
+sitio hasta que pulses guardar.
+</p>
+<div class="bs-block__body bs-fields">
+<div class="field">
+<label for="bs-piece-name">Nombre de la pieza</label>
+<input type="text"
+id="bs-piece-name"
+data-bs-field="__name"
+value="YouTube · Banner de canal oscuro · Café Aurora"
+maxlength="120"
+aria-describedby="bs-piece-name-hint">
+<span class="field__hint" id="bs-piece-name-hint">
+Con lo que la reconocerás en tu biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-photo">
+Imagen de fondo                        </label>
+<input type="file"
+id="bs-slot-photo"
+data-bs-image="photo"
+accept="image/png,image/jpeg,image/webp"
+aria-describedby="bs-slot-photo-hint">
+<span class="field__hint" id="bs-slot-photo-hint">
+Opcional. Lo que pongas se verá recortado en casi todas las pantallas: nada esencial en los bordes.                             Tu foto se queda en tu navegador: al servidor solo llega la
+pieza ya compuesta.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-title">
+Titular                            <span class="muted">· obligatorio</span>
+</label>
+<input type="text"
+id="bs-slot-title"
+data-bs-field="title"
+value="Tostado cada mañana"
+maxlength="44"                               >
+</div>
+<div class="field">
+<label for="bs-slot-claim">
+Línea de apoyo                        </label>
+<input type="text"
+id="bs-slot-claim"
+data-bs-field="claim"
+value="https://cafeaurora.example"
+maxlength="48"                               >
+</div>
+<div class="field">
+<label for="bs-slot-logo">
+Logotipo                            <span class="muted">· obligatorio</span>
+</label>
+<select id="bs-slot-logo"
+data-bs-field="logo"
+aria-describedby="bs-slot-logo-hint">
+<option value="auto">Automático, según el fondo</option>
+<option value="light">Variante para fondo claro</option>
+<option value="dark">Variante para fondo oscuro</option>
+<option value="mono">Monocromo</option>
+</select>
+<span class="field__hint" id="bs-slot-logo-hint">
+Sale de tu Brand Kit. Para cambiarlo, cámbialo allí una vez
+y cambia en todas las piezas nuevas.
+</span>
+</div>
+<div class="field">
+<label for="bs-align">Alineación del texto</label>
+<select id="bs-align" data-bs-field="__align">
+<option value="">Como la diseñó la plantilla</option>
+<option value="left">A la izquierda</option>
+<option value="center">Centrado</option>
+<option value="right">A la derecha</option>
+</select>
+</div>
+<div class="field">
+<label for="bs-type">Tipografía del titular</label>
+<select id="bs-type" data-bs-field="__type" aria-describedby="bs-type-hint">
+<option value="display">La de titulares de tu marca</option>
+<option value="body">La de texto</option>
+<option value="mono">La monoespaciada</option>
+</select>
+<span class="field__hint" id="bs-type-hint">
+Las tres salen de tu Brand Kit. Aquí no se sube ninguna fuente:
+una tipografía se elige una vez, en el kit, y vale para todo.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-ink">Color · Tinta</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-ink"
+data-bs-field="__color_ink"
+value="#F8F1E7"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-ink-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-ink"
+value="#F8F1E7"
+tabindex="-1"
+aria-label="Elegir el color «Tinta» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-ink-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-overlay">Superposición sobre la foto</label>
+<input type="range"
+id="bs-overlay"
+data-bs-field="__overlay"
+min="0"
+max="85"
+step="5"
+value="0"
+aria-describedby="bs-overlay-hint">
+<span class="field__hint" id="bs-overlay-hint">
+El velo que se pone entre la foto y el texto, en tanto por ciento.
+Se puede subir, no bajar: esta plantilla mide su contraste contra
+el velo que lleva diseñado, y aclararlo publicaría un texto sobre
+un fondo que nadie ha comprobado.
+</span>
+</div>
+<div class="field">
+<label for="bs-logo-pos">Posición del logotipo</label>
+<select id="bs-logo-pos" data-bs-field="__logo_pos" aria-describedby="bs-logo-pos-hint">
+<option value="auto">Donde la puso la plantilla</option>
+<option value="top-left">Arriba a la izquierda</option>
+<option value="top-center">Arriba en el centro</option>
+<option value="top-right">Arriba a la derecha</option>
+<option value="middle-left">En medio a la izquierda</option>
+<option value="middle-center">En el centro</option>
+<option value="middle-right">En medio a la derecha</option>
+<option value="bottom-left">Abajo a la izquierda</option>
+<option value="bottom-center">Abajo en el centro</option>
+<option value="bottom-right">Abajo a la derecha</option>
+</select>
+<span class="field__hint" id="bs-logo-pos-hint">
+Conserva el margen que le dio la plantilla: se mueve de esquina,
+no se pega al borde.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-tags">Etiquetas</label>
+<input type="text"
+id="bs-piece-tags"
+data-bs-field="__tags"
+maxlength="120"
+placeholder="campaña, otoño"
+aria-describedby="bs-piece-tags-hint">
+<span class="field__hint" id="bs-piece-tags-hint">
+Separadas por comas. Es por lo que se busca en la biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-alt">Texto alternativo</label>
+<input type="text"
+id="bs-piece-alt"
+data-bs-field="__alt"
+maxlength="180"
+aria-describedby="bs-piece-alt-hint">
+<span class="field__hint" id="bs-piece-alt-hint">
+Lo que describirá la imagen cuando la publiques. Se guarda con
+la pieza para que no haya que reescribirlo cada vez.
+</span>
+</div>
+</div>
+<div class="bs-actions">
+<button type="button" class="btn btn--primary" data-bs-save hidden>
+Guardar en mi biblioteca
+</button>
+<button type="button" class="btn btn--ghost" data-bs-download hidden>
+Descargar el PNG
+</button>
+<a class="btn btn--quiet" href="../mi-marca/piezas.html">Ver mi biblioteca</a>
+</div>
+<p class="bs-panel__note" data-bs-save-note>
+Para componer y guardar una pieza hace falta JavaScript: la
+tipografía la mide el navegador, no el servidor. Es el coste de que
+el resultado tenga el texto bien compuesto, y preferimos decirlo
+aquí que enseñarte un botón que no hace nada. El catálogo, los
+filtros y esta ficha se leen igual sin él.
+</p>
+<p class="bs-panel__note" role="status" aria-live="polite" data-bs-status></p>
+<div class="bs-report" data-bs-notices role="status" aria-live="polite" hidden></div>
+</div>
+</div>
+<div class="mt-xl">
+<p class="bs-limit">
+<span class="bs-limit__title">La pieza se compone en tu navegador</span>
+No hay generación sin una pestaña abierta, y el mismo contenido puede
+dar ficheros que no son idénticos byte a byte en dos navegadores
+distintos. Lo que vale es el fichero que se guarda, no la receta.
+</p>
+<p class="bs-limit">
+<span class="bs-limit__title">Tu foto no sale de tu equipo</span>
+La imagen de fondo la lee el navegador y se dibuja en el lienzo. Al
+servidor llega la pieza ya compuesta, nunca el original.
+</p>
+</div>
+</div>
+</section><script type="application/json" id="bs-piece-data">{"engine":1,"catalog_version":1,"template":{"schema":1,"slug":"youtube-banner-oscuro","name":"YouTube · Banner de canal oscuro","version":"1.0.0","preset":"yt.banner","family":"banner","summary":"Banner de canal con foto opcional y velo medido, compuesto entero dentro de la caja central de 1546×423, que es lo único que se ve en el móvil.","engine":{"min":1,"max":1},"tokens":{"surface":"#050505","tint":"{{brand.colors.secondary}}","veil":"#666666","ink":"{{brand.colors.surface}}","meta":"{{brand.colors.accent}}","display":"{{brand.fonts.display.family}}","displayWeight":"{{brand.fonts.display.weight}}","mono":"{{brand.fonts.mono.family}}"},"slots":[{"id":"photo","type":"image","label":"Imagen de fondo","required":false,"max_chars":0,"rows":0,"default":"","help":"Opcional. Lo que pongas se verá recortado en casi todas las pantallas: nada esencial en los bordes.","options":[]},{"id":"title","type":"text","label":"Titular","required":true,"max_chars":44,"rows":0,"default":"{{brand.claim}}","help":"","options":[]},{"id":"claim","type":"text","label":"Línea de apoyo","required":false,"max_chars":48,"rows":0,"default":"{{brand.website}}","help":"","options":[]},{"id":"logo","type":"logo","label":"Logotipo","required":true,"max_chars":0,"rows":0,"default":"auto","help":"","options":[]}],"layers":[{"id":"bg-field","type":"rect","box":{"x":0,"y":0,"w":2560,"h":1440,"anchor":"top-left"},"style":{"fill":"{{tokens.surface}}"}},{"id":"bg-tint","type":"rect","visible_if":"slot.photo.empty","box":{"x":0,"y":0,"w":2560,"h":1440,"anchor":"top-left"},"style":{"fill":"{{tokens.tint}}","alpha":"0.22"}},{"id":"bg-photo","type":"image","slot":"photo","visible_if":"slot.photo.present","box":{"x":0,"y":0,"w":2560,"h":1440,"anchor":"top-left"},"style":{"fit":"cover","focal_x":"0.5","focal_y":"0.5"}},{"id":"scrim","type":"overlay","visible_if":"slot.photo.present","box":{"x":0,"y":0,"w":2560,"h":1440,"anchor":"top-left"},"style":{"kind":"scrim","color":"{{tokens.surface}}","alpha":"0.68"}},{"id":"halo","type":"ellipse","box":{"x":1280,"y":720,"w":1900,"h":1100,"anchor":"middle-center"},"style":{"fill":"{{tokens.meta}}","alpha":"0.08"}},{"id":"logo","type":"logo","slot":"logo","box":{"x":1280,"y":650,"w":560,"h":140,"anchor":"middle-center"},"style":{"fit":"contain","align":"center","variant":"auto"}},{"id":"title","type":"text","slot":"title","box":{"x":1280,"y":800,"w":1360,"h":90,"anchor":"middle-center"},"style":{"family":"{{tokens.display}}","weight":"{{tokens.displayWeight}}","size":"76","tracking":"-0.025","color":"{{tokens.ink}}","align":"center","baseline":"middle","shadow":{"color":"#050505","alpha":0.4,"blur":26,"x":0,"y":6}},"fit":{"mode":"shrink","min_size":44,"max_size":84,"step":2,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"claim","type":"text","slot":"claim","visible_if":"slot.claim.present","box":{"x":1280,"y":920,"w":1000,"h":44,"anchor":"bottom-center"},"style":{"family":"{{tokens.mono}}","weight":"500","size":"30","tracking":"0.1","color":"{{tokens.meta}}","align":"center","baseline":"middle","transform":"uppercase"},"fit":{"mode":"shrink","min_size":20,"max_size":30,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}}],"fingerprint":"71f0f736fd824868e24d1eaf895bc80558beb43d71e0bc212d7221c7bca73509","style":"dark","contrast":[{"id":"titular-sobre-velo","label":"Titular sobre el velo","text":"ink","on":"veil","min":4.5,"alpha":1,"fallback":"auto","advice":"Se mide contra el peor fondo que puede dejar el velo. Si tu color de fondo no se lee ahí, el titular se dibuja con el que sí."},{"id":"apoyo-sobre-velo","label":"Línea de apoyo sobre el velo","text":"meta","on":"veil","min":4.5,"alpha":1,"fallback":"ink","advice":"La línea de apoyo va en tu color de acento. Cuando no llega, pasa a la tinta del titular."}]},"preset":{"key":"yt.banner","rev":1,"name":"YouTube · Banner de canal","platform":"youtube","width":2560,"height":1440,"ratio":"16:9","safe":{"top":508,"right":507,"bottom":509,"left":507},"safe_shape":"rect","scale":1,"formats":["png","jpg"],"max_bytes":6000000,"notes":"En televisión se ve el lienzo entero; en móvil solo el centro 1546×423. Fuera de esa caja, todo se recorta en algún dispositivo."},"limits":{"max_pixels_safe":16777216,"max_side_safe":4096,"max_pixels_hard":33554432,"export_scales":[1,2],"max_export_bytes":8000000},"guard":{"ok":true,"level":"ok","width":2560,"height":1440,"scale":1,"pixels":3686400,"side":2560,"megapixels":3.7,"message":"La pieza mide 2560×1440 (3,7 megapíxeles) y se dibuja sin problema."},"max_scale":1,"brand":null}</script>

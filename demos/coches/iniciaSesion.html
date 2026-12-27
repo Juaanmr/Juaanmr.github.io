@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+    <title>Inicio de sesión TOPE-GAMA</title>
+    <link rel="icon" type="image/webp" href="fotos/icono.webp">
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="logos">
+        <div class="logosContacto">
+            <img src="fotos/fotosCabecera/telefono.webp" width="30">
+                <i>+34 64 54 51 24</i>
+            <img src="fotos/fotosCabecera/email.webp" width="30">
+                <i>cochestopegama.com</i>
+        </div>
+        <div class="logosRedes">
+            <a href="https://es-es.facebook.com/"><img src="fotos/fotosCabecera/facebook.webp" width="20"></a> <!--https://es-es.facebook.com/-->
+            <a href="https://www.instagram.com/"><img src="fotos/fotosCabecera/instagram.webp" width="30"></a> <!--https://www.instagram.com/-->
+            <a href="https://es.linkedin.com/"><img src="fotos/fotosCabecera/linkedin.webp" width="30"></a>    <!--https://es.linkedin.com/-->
+            <a href="https://twitter.com/"><img src="fotos/fotosCabecera/twitter.webp" width="30"></a> <!--https://twitter.com/-->
+            <a href="https://www.youtube.com/"><img src="fotos/fotosCabecera/youtube.webp" width="30"></a> <!--https://www.youtube.com/-->
+        </div>
+    </div>
+
+    <header>
+        <h1>COCHES TOPE-GAMA</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="leyendas.html">Leyendas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="acercaDe.html">Acerca de</a></li>
+                <li><a href="iniciaSesion.html"  class="negrita">Inicia Sesion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cuerpo">
+        <div class="container-form sign-up">
+            <div class="bienvenido">
+                <div class="mensaje">
+                    <h2>Bienvenido a Coches Tope-Gama</h2>
+                    <p>Si ya tienes una cuenta por favor inicia sesion aqui</p>
+                    <button class="sign-up-btn">Iniciar Sesion</button>
+                </div>
+            </div>
+            <form class="formulario" action="datos.php" method="GET" name="miFormulario" id="miFormulario">
+                <h2 class="nueva-cuenta">Crear una cuenta</h2>
+                <div class="iconos">
+                    <div class="border-icon">
+                        <a href="https://es-es.facebook.com/"><img src="fotos/inicioSesion/bxl-facebook.svg"></a>
+                    </div>
+                    <div class="border-icon">
+                        <a href="https://es.linkedin.com/"><img src="fotos/inicioSesion/bxl-linkedin.svg"></a>
+                    </div>
+                    <div class="border-icon">
+                        <a href="https://www.instagram.com/"><img src="fotos/inicioSesion/bxl-instagram.svg"></a>
+                    </div>
+                </div>
+                <p class="cuenta-gratis">Crear una cuenta gratis</p>
+                <input type="text" name="nombre" id="nombre" placeholder="Nombre">
+                <input type="email" name="correo1" id="correo1" placeholder="Email">
+                <input type="password" name="pass1" id="pass1" placeholder="Contraseña">
+                <input type="button" value="Registrarse" onclick="registrar()">
+            </form>
+        </div>
+        <div class="container-form sign-in">
+            <form class="formulario" action="datos.php" method="GET" name="miFormulario2" id="miFormulario2">
+                <h2 class="create-account">Iniciar Sesion</h2>
+                <div class="iconos">
+                    <div class="border-icon">
+                        <a href="https://es-es.facebook.com/"><img src="fotos/inicioSesion/bxl-facebook.svg"></a>
+                    </div>
+                    <div class="border-icon">
+                        <a href="https://es.linkedin.com/"><img src="fotos/inicioSesion/bxl-linkedin.svg"></a>
+                    </div>
+                    <div class="border-icon">
+                        <a href="https://www.instagram.com/"><img src="fotos/inicioSesion/bxl-instagram.svg" width="30"></a>
+                    </div>
+                </div>
+                <p class="cuenta-gratis">¿Aun no tienes una cuenta?</p>
+                <input type="email" name="correo2" id="correo2" placeholder="Email">
+                <input type="password" name="pass2" id="pass2" placeholder="Contraseña">
+                <input type="button" value="Iniciar Sesion" onclick="sesion()">
+            </form>
+            <div class="bienvenido">
+                <div class="mensaje">
+                    <h2>Bienvenido de nuevo</h2>
+                    <p>Si aun no tienes una cuenta por favor registrese aqui</p>
+                    <button class="sign-in-btn">Registrarse</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="marquesina">
+        <marquee  behavior="scroll" direction="left" scrollamount="10">
+            <img src="fotos/fotosMarquesina/1.webp" alt="img1">
+            <img src="fotos/fotosMarquesina/2.webp" alt="img2">
+            <img src="fotos/fotosMarquesina/3.webp" alt="img3">
+            <img src="fotos/fotosMarquesina/4.webp" alt="img4">
+            <img src="fotos/fotosMarquesina/5.webp" alt="img5">
+            <img src="fotos/fotosMarquesina/6.webp" alt="img6">
+            <img src="fotos/fotosMarquesina/7.webp" alt="img7">
+            <img src="fotos/fotosMarquesina/8.webp" alt="img8">
+            <img src="fotos/fotosMarquesina/9.webp" alt="img9">
+            <img src="fotos/fotosMarquesina/10.webp" alt="img10">
+            <img src="fotos/fotosMarquesina/11.webp" alt="img11">
+            <img src="fotos/fotosMarquesina/12.webp" alt="img12">
+            <img src="fotos/fotosMarquesina/13.webp" alt="img13">
+            <img src="fotos/fotosMarquesina/14.webp" alt="img14">
+            <img src="fotos/fotosMarquesina/15.webp" alt="img15">
+            <img src="fotos/fotosMarquesina/16.webp" alt="img16">
+            <img src="fotos/fotosMarquesina/17.webp" alt="img17">
+            <img src="fotos/fotosMarquesina/18.webp" alt="img18">
+            <img src="fotos/fotosMarquesina/19.webp" alt="img19">
+            <img src="fotos/fotosMarquesina/20.webp" alt="img20">
+            <img src="fotos/fotosMarquesina/21.webp" alt="img21">
+        </marquee>
+    </div>
+
+<footer>
+<p>&copy; 2023 Concesionario de Coches. Todos los derechos reservados.</p>
+</footer>
+  <script src="../motor.js"></script>
+  <script src="servidor.js"></script>
+</body>
+
+</html>

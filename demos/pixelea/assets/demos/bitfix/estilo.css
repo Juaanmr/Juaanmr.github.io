@@ -1,0 +1,14 @@
+/* BitFix Informática — tecnológico: neón cian sobre azul noche */
+:root{
+  --bg:#070b14; --bg-soft:#0b1120; --panel:#0f1726; --line:rgba(34,211,238,.18);
+  --txt:#e7f1f8; --txt-dim:#94a7bd;
+  --c1:#22d3ee; --c2:#3b82f6;
+  --font-head:'Space Grotesk',ui-monospace,monospace; --btn-radius:8px; --radius:14px;
+}
+.logo{letter-spacing:.5px;}
+.logo::before{content:'</>';color:var(--c1);margin-right:6px;font-family:ui-monospace,monospace;}
+.hero{background:radial-gradient(120% 100% at 75% 0,rgba(59,130,246,.16),transparent 55%),linear-gradient(0deg,var(--bg),var(--bg));}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(34,211,238,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.05) 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(ellipse 70% 60% at 60% 30%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 30%,#000,transparent 75%);}
+.hero .container{position:relative;z-index:2;}
+.btn-primary{color:#04121a;box-shadow:0 8px 30px rgba(34,211,238,.3);}
+.card:hover{box-shadow:0 16px 44px rgba(34,211,238,.12);}

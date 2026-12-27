@@ -1,0 +1,328 @@
+<section class="section section--rule" aria-labelledby="bs-ed-t">
+<div class="wrap">
+<div class="sechead">
+<p class="label">Editor</p>
+<div class="sechead__body">
+<h2 id="bs-ed-t">Banner de lanzamiento · Tecnológico</h2>
+<p class="muted u-pretty">
+Campo oscuro con retícula, píldora de versión y titular en bandera. Mide 1200×630, así que vale también como imagen de previsualización del enlace.                    Se compone a 1200×630                    píxeles, que es la medida que pide
+Open Graph.
+</p>
+</div>
+</div>
+<div class="bs-editor"
+data-bs-editor
+data-csrf="demo"
+data-store-url="../mi-marca/piezas.html"
+data-library-url="../mi-marca/piezas.html"
+data-engine="1"
+data-engine-ready="true"
+data-width="1200"
+data-height="630"
+data-preset="og.default"
+data-template="banner-lanzamiento-tecnologico"
+data-template-version="1.0.0"
+data-channel="web">
+<figure class="bs-editor__stage bs-stage">
+<div class="bs-stage__frame">
+<canvas class="bs-stage__canvas"
+data-bs-canvas
+width="1200"
+height="630"
+role="img"
+aria-describedby="bs-canvas-desc"
+hidden></canvas>
+<p class="bs-stage__caption" data-bs-canvas-fallback>
+La vista previa se compone en tu navegador. Aquí no aparece
+porque el JavaScript no se está ejecutando; abajo tienes escrito
+exactamente qué llevaría la pieza.
+</p>
+</div>
+<figcaption class="bs-stage__caption" id="bs-canvas-desc" data-bs-desc aria-live="polite">
+Banner de lanzamiento · Tecnológico,
+1200×630 píxeles,
+con los colores y la tipografía de
+Café Aurora.
+</figcaption>
+<div class="bs-stage__bar">
+<span class="bs-color__lock">
+<input type="checkbox" id="bs-safe" data-bs-safe>
+<label for="bs-safe">Ver la zona segura</label>
+</span>
+</div>
+</figure>
+<div class="bs-panel" role="group" aria-labelledby="bs-controls-t">
+<h3 class="bs-panel__title" id="bs-controls-t">Tu contenido</h3>
+<p class="bs-panel__note">
+Se escribe aquí y se ve al lado. Nada de esto se envía a ningún
+sitio hasta que pulses guardar.
+</p>
+<div class="bs-block__body bs-fields">
+<div class="field">
+<label for="bs-piece-name">Nombre de la pieza</label>
+<input type="text"
+id="bs-piece-name"
+data-bs-field="__name"
+value="Banner de lanzamiento · Tecnológico · Café Aurora"
+maxlength="120"
+aria-describedby="bs-piece-name-hint">
+<span class="field__hint" id="bs-piece-name-hint">
+Con lo que la reconocerás en tu biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-version">
+Versión o etiqueta                        </label>
+<input type="text"
+id="bs-slot-version"
+data-bs-field="version"
+value=""
+maxlength="20"                               aria-describedby="bs-slot-version-hint">
+<span class="field__hint" id="bs-slot-version-hint">
+Lo que identifica el lanzamiento. Se dibuja en una píldora que se mide sola.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-title">
+Titular                            <span class="muted">· obligatorio</span>
+</label>
+<textarea id="bs-slot-title"
+                                  data-bs-field="title"
+                                  rows="2"
+                                  maxlength="64"                                  >Tostado cada mañana</textarea>
+</div>
+<div class="field">
+<label for="bs-slot-summary">
+Resumen                        </label>
+<input type="text"
+id="bs-slot-summary"
+data-bs-field="summary"
+value=""
+maxlength="110"                               >
+</div>
+<div class="field">
+<label for="bs-slot-footer">
+Pie                        </label>
+<input type="text"
+id="bs-slot-footer"
+data-bs-field="footer"
+value="https://cafeaurora.example"
+maxlength="42"                               >
+</div>
+<div class="field">
+<label for="bs-slot-logo">
+Logotipo                            <span class="muted">· obligatorio</span>
+</label>
+<select id="bs-slot-logo"
+data-bs-field="logo"
+aria-describedby="bs-slot-logo-hint">
+<option value="auto">Automático, según el fondo</option>
+<option value="light">Variante para fondo claro</option>
+<option value="dark">Variante para fondo oscuro</option>
+<option value="mono">Monocromo</option>
+</select>
+<span class="field__hint" id="bs-slot-logo-hint">
+Sale de tu Brand Kit. Para cambiarlo, cámbialo allí una vez
+y cambia en todas las piezas nuevas.
+</span>
+</div>
+<div class="field">
+<label for="bs-align">Alineación del texto</label>
+<select id="bs-align" data-bs-field="__align">
+<option value="">Como la diseñó la plantilla</option>
+<option value="left">A la izquierda</option>
+<option value="center">Centrado</option>
+<option value="right">A la derecha</option>
+</select>
+</div>
+<div class="field">
+<label for="bs-type">Tipografía del titular</label>
+<select id="bs-type" data-bs-field="__type" aria-describedby="bs-type-hint">
+<option value="display">La de titulares de tu marca</option>
+<option value="body">La de texto</option>
+<option value="mono">La monoespaciada</option>
+</select>
+<span class="field__hint" id="bs-type-hint">
+Las tres salen de tu Brand Kit. Aquí no se sube ninguna fuente:
+una tipografía se elige una vez, en el kit, y vale para todo.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-surface">Color · Fondo</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-surface"
+data-bs-field="__color_surface"
+value="#2B1A14"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-surface-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-surface"
+value="#2B1A14"
+tabindex="-1"
+aria-label="Elegir el color «Fondo» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-surface-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-ink">Color · Tinta</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-ink"
+data-bs-field="__color_ink"
+value="#F8F1E7"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-ink-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-ink"
+value="#F8F1E7"
+tabindex="-1"
+aria-label="Elegir el color «Tinta» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-ink-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-accent">Color · Acento</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-accent"
+data-bs-field="__color_accent"
+value="#F2A63B"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-accent-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-accent"
+value="#F2A63B"
+tabindex="-1"
+aria-label="Elegir el color «Acento» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-accent-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-overlay">Superposición sobre la foto</label>
+<input type="range"
+id="bs-overlay"
+data-bs-field="__overlay"
+min="0"
+max="85"
+step="5"
+value="0"
+aria-describedby="bs-overlay-hint">
+<span class="field__hint" id="bs-overlay-hint">
+El velo que se pone entre la foto y el texto, en tanto por ciento.
+Se puede subir, no bajar: esta plantilla mide su contraste contra
+el velo que lleva diseñado, y aclararlo publicaría un texto sobre
+un fondo que nadie ha comprobado.
+</span>
+</div>
+<div class="field">
+<label for="bs-logo-pos">Posición del logotipo</label>
+<select id="bs-logo-pos" data-bs-field="__logo_pos" aria-describedby="bs-logo-pos-hint">
+<option value="auto">Donde la puso la plantilla</option>
+<option value="top-left">Arriba a la izquierda</option>
+<option value="top-center">Arriba en el centro</option>
+<option value="top-right">Arriba a la derecha</option>
+<option value="middle-left">En medio a la izquierda</option>
+<option value="middle-center">En el centro</option>
+<option value="middle-right">En medio a la derecha</option>
+<option value="bottom-left">Abajo a la izquierda</option>
+<option value="bottom-center">Abajo en el centro</option>
+<option value="bottom-right">Abajo a la derecha</option>
+</select>
+<span class="field__hint" id="bs-logo-pos-hint">
+Conserva el margen que le dio la plantilla: se mueve de esquina,
+no se pega al borde.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-tags">Etiquetas</label>
+<input type="text"
+id="bs-piece-tags"
+data-bs-field="__tags"
+maxlength="120"
+placeholder="campaña, otoño"
+aria-describedby="bs-piece-tags-hint">
+<span class="field__hint" id="bs-piece-tags-hint">
+Separadas por comas. Es por lo que se busca en la biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-alt">Texto alternativo</label>
+<input type="text"
+id="bs-piece-alt"
+data-bs-field="__alt"
+maxlength="180"
+aria-describedby="bs-piece-alt-hint">
+<span class="field__hint" id="bs-piece-alt-hint">
+Lo que describirá la imagen cuando la publiques. Se guarda con
+la pieza para que no haya que reescribirlo cada vez.
+</span>
+</div>
+</div>
+<div class="bs-actions">
+<button type="button" class="btn btn--primary" data-bs-save hidden>
+Guardar en mi biblioteca
+</button>
+<button type="button" class="btn btn--ghost" data-bs-download hidden>
+Descargar el PNG
+</button>
+<a class="btn btn--quiet" href="../mi-marca/piezas.html">Ver mi biblioteca</a>
+</div>
+<p class="bs-panel__note" data-bs-save-note>
+Para componer y guardar una pieza hace falta JavaScript: la
+tipografía la mide el navegador, no el servidor. Es el coste de que
+el resultado tenga el texto bien compuesto, y preferimos decirlo
+aquí que enseñarte un botón que no hace nada. El catálogo, los
+filtros y esta ficha se leen igual sin él.
+</p>
+<p class="bs-panel__note" role="status" aria-live="polite" data-bs-status></p>
+<div class="bs-report" data-bs-notices role="status" aria-live="polite" hidden></div>
+</div>
+</div>
+<div class="mt-xl">
+<p class="bs-limit">
+<span class="bs-limit__title">La pieza se compone en tu navegador</span>
+No hay generación sin una pestaña abierta, y el mismo contenido puede
+dar ficheros que no son idénticos byte a byte en dos navegadores
+distintos. Lo que vale es el fichero que se guarda, no la receta.
+</p>
+<p class="bs-limit">
+<span class="bs-limit__title">Tu foto no sale de tu equipo</span>
+La imagen de fondo la lee el navegador y se dibuja en el lienzo. Al
+servidor llega la pieza ya compuesta, nunca el original.
+</p>
+</div>
+</div>
+</section><script type="application/json" id="bs-piece-data">{"engine":1,"catalog_version":1,"template":{"schema":1,"slug":"banner-lanzamiento-tecnologico","name":"Banner de lanzamiento · Tecnológico","version":"1.0.0","preset":"og.default","family":"banner","summary":"Campo oscuro con retícula, píldora de versión y titular en bandera. Mide 1200×630, así que vale también como imagen de previsualización del enlace.","engine":{"min":1,"max":1},"tokens":{"surface":"{{brand.colors.secondary}}","ink":"{{brand.colors.surface}}","meta":"{{brand.colors.accent}}","accent":"{{brand.colors.accent}}","panel":"{{brand.colors.primary}}","onPanel":"{{brand.colors.primary_on}}","display":"{{brand.fonts.display.family}}","displayWeight":"{{brand.fonts.display.weight}}","body":"{{brand.fonts.body.family}}","mono":"{{brand.fonts.mono.family}}"},"slots":[{"id":"version","type":"text","label":"Versión o etiqueta","required":false,"max_chars":20,"rows":0,"default":"","help":"Lo que identifica el lanzamiento. Se dibuja en una píldora que se mide sola.","options":[]},{"id":"title","type":"textarea","label":"Titular","required":true,"max_chars":64,"rows":2,"default":"{{brand.claim}}","help":"","options":[]},{"id":"summary","type":"text","label":"Resumen","required":false,"max_chars":110,"rows":0,"default":"","help":"","options":[]},{"id":"footer","type":"text","label":"Pie","required":false,"max_chars":42,"rows":0,"default":"{{brand.website}}","help":"","options":[]},{"id":"logo","type":"logo","label":"Logotipo","required":true,"max_chars":0,"rows":0,"default":"auto","help":"","options":[]}],"layers":[{"id":"bg","type":"rect","box":{"x":0,"y":0,"w":1200,"h":630,"anchor":"top-left"},"style":{"fill":"{{tokens.surface}}"}},{"id":"wash","type":"overlay","box":{"x":0,"y":0,"w":1200,"h":630,"anchor":"top-left"},"style":{"kind":"gradient","gradient":{"type":"linear","angle":210,"stops":[{"at":0,"color":"{{tokens.accent}}","alpha":0.18},{"at":0.6,"color":"{{tokens.accent}}","alpha":0.03},{"at":1,"color":"{{tokens.accent}}","alpha":0}]}}},{"id":"grid-v1","type":"line","box":{"x":300,"y":0,"w":0,"h":630,"anchor":"top-left"},"style":{"stroke":"{{tokens.accent}}","stroke_width":"1","alpha":"0.16","cap":"butt"}},{"id":"grid-v2","type":"line","box":{"x":600,"y":0,"w":0,"h":630,"anchor":"top-left"},"style":{"stroke":"{{tokens.accent}}","stroke_width":"1","alpha":"0.16","cap":"butt"}},{"id":"grid-v3","type":"line","box":{"x":900,"y":0,"w":0,"h":630,"anchor":"top-left"},"style":{"stroke":"{{tokens.accent}}","stroke_width":"1","alpha":"0.16","cap":"butt"}},{"id":"grid-h1","type":"line","box":{"x":0,"y":150,"w":1200,"h":0,"anchor":"top-left"},"style":{"stroke":"{{tokens.accent}}","stroke_width":"1","alpha":"0.12","cap":"butt"}},{"id":"grid-h2","type":"line","box":{"x":0,"y":480,"w":1200,"h":0,"anchor":"top-left"},"style":{"stroke":"{{tokens.accent}}","stroke_width":"1","alpha":"0.12","cap":"butt"}},{"id":"version-pill","type":"roundrect","visible_if":"slot.version.present","box":{"x":60,"y":60,"w":0,"h":56,"anchor":"top-left","pad_x":26,"wraps":"version-label"},"style":{"fill":"{{tokens.panel}}","radius":"10"}},{"id":"version-label","type":"text","slot":"version","visible_if":"slot.version.present","box":{"x":86,"y":60,"w":400,"h":56,"anchor":"top-left"},"style":{"family":"{{tokens.mono}}","weight":"700","size":"28","tracking":"0.08","color":"{{tokens.onPanel}}","align":"left","baseline":"middle","transform":"uppercase"},"fit":{"mode":"shrink","min_size":19,"max_size":28,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"title","type":"textblock","slot":"title","box":{"x":60,"y":380,"w":940,"h":260,"anchor":"bottom-left"},"style":{"family":"{{tokens.display}}","weight":"{{tokens.displayWeight}}","size":"82","tracking":"-0.035","color":"{{tokens.ink}}","align":"left"},"fit":{"mode":"wrap-shrink","min_size":44,"max_size":86,"step":2,"max_lines":3,"line_height":1.04,"balance":true,"overflow":"ellipsis"}},{"id":"summary","type":"textblock","slot":"summary","visible_if":"slot.summary.present","box":{"x":60,"y":0,"w":880,"h":100,"anchor":"top-left","follows":"title","gap":24},"style":{"family":"{{tokens.body}}","weight":"200","size":"32","color":"{{tokens.ink}}","alpha":"0.86","align":"left"},"fit":{"mode":"wrap-shrink","min_size":22,"max_size":32,"step":1,"max_lines":2,"line_height":1.3,"balance":false,"overflow":"ellipsis"}},{"id":"footer","type":"text","slot":"footer","visible_if":"slot.footer.present","box":{"x":60,"y":570,"w":640,"h":42,"anchor":"bottom-left"},"style":{"family":"{{tokens.mono}}","weight":"400","size":"26","tracking":"0.1","color":"{{tokens.meta}}","alpha":"0.82","align":"left","baseline":"middle","transform":"uppercase"},"fit":{"mode":"shrink","min_size":20,"max_size":26,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"logo","type":"logo","slot":"logo","box":{"x":1140,"y":60,"w":250,"h":60,"anchor":"top-right"},"style":{"fit":"contain","align":"right","variant":"auto"}}],"fingerprint":"7bcd5a4e4611a5e6b138230b87aca930c36fbee1270131620199db63b4aafce5","style":"technology","contrast":[{"id":"titular-sobre-fondo","label":"Titular y resumen sobre el fondo","text":"ink","on":"surface","min":4.5,"alpha":0.86,"fallback":"auto","advice":"El fondo es tu color secundario. Si no es oscuro, la tinta cambia sola."},{"id":"version-sobre-pildora","label":"Versión sobre la píldora","text":"onPanel","on":"panel","min":4.5,"alpha":1,"fallback":"auto","advice":""},{"id":"pie-sobre-fondo","label":"Pie sobre el fondo","text":"meta","on":"surface","min":4.5,"alpha":0.82,"fallback":"ink","advice":""},{"id":"reticula-sobre-fondo","label":"Retícula sobre el fondo","text":"accent","on":"surface","min":3,"alpha":1,"fallback":"ink","advice":""}]},"preset":{"key":"og.default","rev":1,"name":"Open Graph · Imagen por defecto","platform":"og","width":1200,"height":630,"ratio":"1.91:1","safe":{"top":60,"right":60,"bottom":60,"left":60},"safe_shape":"rect","scale":1,"formats":["jpg","png"],"max_bytes":1000000,"notes":"Se comparte en muchos sitios que la recomprimen: conviene por debajo de 500 KB y sin texto pequeño."},"limits":{"max_pixels_safe":16777216,"max_side_safe":4096,"max_pixels_hard":33554432,"export_scales":[1,2],"max_export_bytes":8000000},"guard":{"ok":true,"level":"ok","width":1200,"height":630,"scale":1,"pixels":756000,"side":1200,"megapixels":0.8,"message":"La pieza mide 1200×630 (0,8 megapíxeles) y se dibuja sin problema."},"max_scale":2,"brand":null}</script>

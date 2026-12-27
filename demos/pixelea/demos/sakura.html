@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script src="../assets/demos/kit/js-on.js"></script>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakura Sushi · Cocina japonesa y sushi para llevar</title>
+<meta name="description" content="Sushi fresco, ramen y cocina japonesa. Reserva mesa o pide para llevar en Sakura.">
+<link rel="stylesheet" href="../assets/demos/kit/kit.css">
+<link rel="stylesheet" href="../assets/demos/sakura/estilo.css">
+<link rel="icon" type="image/svg+xml" href="../assets/demos/sakura/favicon.svg">
+<link rel="stylesheet" href="../assets/demos/sakura/inline.css">
+<link rel="stylesheet" href="../assets/demos/kit/demo-bar.css">
+</head>
+<body data-pagina="demos/sakura" data-raiz="../">
+<div class="pxd-bar" role="note"><span class="pxd-bar__tag">Demo</span><span class="pxd-bar__text">Web de demostración de <strong>PIXELEA.</strong> · negocio ficticio, imágenes de Unsplash</span><a class="pxd-bar__link" href="../demos.html">Ver todas las demos</a><a class="pxd-bar__cta" href="../contacto.html">Quiero una así</a></div>
+<header class="nav" id="nav">
+<div class="nav-inner">
+<a href="#inicio" class="logo">Sakura</a>
+<nav class="nav-links" id="navLinks">
+<a href="#carta">Carta</a>
+<a href="#nosotros">Filosofía</a>
+<a href="#reserva" class="btn btn-sm btn-primary">Reservar</a>
+</nav>
+<button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+</div>
+</header>
+<section class="hero" id="inicio">
+<div class="container">
+<div class="ds-1">
+<span class="hero-badge reveal"><svg class="pxi pxi--flower" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-flower"></use></svg> Auténtica cocina japonesa</span>
+<h1 class="reveal">El arte del<br><span class="grad-text">sushi</span></h1>
+<p class="hero-sub reveal ds-2">Pescado fresco cada día, arroz tratado con mimo y la calma de la cocina japonesa. Disfruta en sala o pídelo para llevar.</p>
+<div class="hero-cta reveal">
+<a href="#reserva" class="btn btn-primary btn-lg">Reservar mesa</a>
+<a href="#carta" class="btn btn-ghost btn-lg">Ver la carta</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="carta">
+<div class="container">
+<p class="kicker reveal">Carta</p>
+<h2 class="reveal">Nuestras <span class="grad-text">especialidades</span></h2>
+<div class="pricelist">
+<div class="price-row reveal"><span class="name">Niguiri variado (8 pzs)</span><span class="dots"></span><span class="val">14€</span><span class="desc">Salmón, atún, lubina y langostino.</span></div>
+<div class="price-row reveal"><span class="name">Maki California (8 pzs)</span><span class="dots"></span><span class="val">9€</span><span class="desc">Cangrejo, aguacate y sésamo.</span></div>
+<div class="price-row reveal"><span class="name">Sashimi de salmón</span><span class="dots"></span><span class="val">12€</span><span class="desc">Cortes gruesos de salmón fresco.</span></div>
+<div class="price-row reveal"><span class="name">Ramen tonkotsu</span><span class="dots"></span><span class="val">13€</span><span class="desc">Caldo de cerdo 12h, huevo marinado y chashu.</span></div>
+<div class="price-row reveal"><span class="name">Gyozas (5 uds)</span><span class="dots"></span><span class="val">7€</span><span class="desc">Empanadillas a la plancha de cerdo y verdura.</span></div>
+</div>
+</div>
+</section>
+<section class="section section-soft" id="nosotros">
+<div class="container">
+<p class="kicker reveal">Filosofía</p>
+<h2 class="reveal">Menos es <span class="grad-text">más</span></h2>
+<div class="gallery">
+<figure class="reveal"><img src="../assets/demos/kit/img/sushi.jpg" alt="Sushi" loading="lazy"><figcaption>Sushi del día</figcaption></figure>
+<figure class="reveal"><img src="../assets/demos/kit/img/pasta.jpg" alt="Cocina" loading="lazy"><figcaption>Cocina viva</figcaption></figure>
+<figure class="reveal"><img src="../assets/demos/kit/img/restaurante.jpg" alt="Sala" loading="lazy"><figcaption>Sala tranquila</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="section" id="reserva">
+<div class="container">
+<div class="contact-wrap">
+<div class="reveal">
+<p class="kicker">Reserva o pedido</p>
+<h2>Mesa o<br><span class="grad-text">para llevar</span></h2>
+<p class="ds-3">Reserva tu mesa o haznos tu pedido para recoger. Te confirmamos al momento.</p>
+<ul class="contact-points">
+<li><svg class="pxi pxi--clock" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-clock"></use></svg> Mar – Dom · 13:30–16:00 y 20:30–23:30</li>
+<li><svg class="pxi pxi--map-pin" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-map-pin"></use></svg> Calle Oriente 21</li>
+<li><svg class="pxi pxi--phone" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-phone"></use></svg> <a href="sakura.html#formulario" data-demo-link class="ds-4">+34 600 100 105</a></li>
+</ul>
+</div>
+<form class="form reveal" id="formulario" method="dialog" action="#" data-demo-form novalidate>
+<div class="form-row">
+<div class="field"><label for="nombre">Nombre *</label><input id="nombre" name="nombre" required maxlength="120" placeholder="Tu nombre"></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required maxlength="200" placeholder="tu@email.com"></div>
+</div>
+<div class="form-row">
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" maxlength="30" placeholder="600 000 000"></div>
+<div class="field"><label for="asunto">Tipo</label>
+<select id="asunto" name="asunto"><option value="" selected disabled>Elige…</option><option>Reserva de mesa</option><option>Pedido para llevar</option></select>
+</div>
+</div>
+<div class="field"><label for="mensaje">Detalles</label><textarea id="mensaje" name="mensaje" rows="3" maxlength="3000" placeholder="P. ej. mesa para 2 el viernes a las 21:00"></textarea></div>
+<label class="check"><input type="checkbox" name="rgpd" required><span>Acepto la <a href="sakura/privacidad.html" target="_blank">política de privacidad</a>. *</span></label>
+<button class="btn btn-primary btn-lg btn-block" id="btnEnviar" type="submit">Enviar <svg class="pxi pxi--flower" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-flower"></use></svg></button>
+<p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+<footer class="footer">
+<div class="container footer-grid">
+<div><a href="#inicio" class="logo">Sakura</a><p>Cocina japonesa con producto fresco y respeto por la tradición.</p></div>
+<div><h4>Horario</h4><p>Mar–Dom<br>13:30–16h / 20:30–23:30h</p></div>
+<div><h4>Contacto</h4><a href="sakura.html#formulario" data-demo-link>+34 600 100 105</a><a href="sakura/aviso-legal.html">Aviso legal</a><a href="sakura/privacidad.html">Privacidad</a><a href="sakura/cookies.html">Cookies</a></div>
+</div>
+<div class="footer-bottom">© 2026 Sakura Sushi · Demo de diseño</div>
+</footer>
+<script src="../assets/demos/kit/kit.js"></script>
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+</body>
+</html>

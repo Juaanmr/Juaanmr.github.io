@@ -1,0 +1,23 @@
+/* PIXELEA · barra de las webs demo (generado por scripts/build/demos.php). */
+.pxd-bar{position:sticky;top:0;z-index:1000;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;
+  padding:.55rem 1rem;background:#050505;color:#F4F4F1;font:500 .82rem/1.3 'Inter',system-ui,sans-serif;
+  border-bottom:1px solid rgba(215,255,0,.35)}
+.pxd-bar__tag{padding:.15rem .5rem;border-radius:999px;background:#D7FF00;color:#050505;font-weight:800;
+  letter-spacing:.08em;text-transform:uppercase;font-size:.68rem}
+.pxd-bar__text{flex:1 1 16rem}
+.pxd-bar__text strong{color:#D7FF00}
+.pxd-bar a{color:#F4F4F1;text-decoration:underline;text-underline-offset:3px}
+.pxd-bar a:focus-visible{outline:2px solid #D7FF00;outline-offset:2px}
+.pxd-bar__cta{padding:.3rem .75rem;border-radius:999px;background:#D7FF00;color:#050505!important;
+  text-decoration:none!important;font-weight:700}
+.pxd-bar ~ .nav, .pxd-bar ~ header.nav{top:2.6rem}
+.form-msg.demo{color:inherit;opacity:.9}
+/* Iconos Lucide que sustituyen a los emojis (resources/icons/lucide/). */
+.pxi{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.card .ico .pxi{width:28px;height:28px;color:var(--c1,currentColor);stroke-width:1.6}
+.hero-badge .pxi,.stripe .pxi,.logo .pxi,.txt .pxi{color:var(--c1,currentColor);margin-inline-end:.3em}
+.logo .pxi{width:1.1em;height:1.1em}
+.txt .pxi{width:1.35em;height:1.35em;vertical-align:-.28em}
+.btn .pxi{margin-inline-end:.35em}
+.contact-points .pxi{color:var(--c1,currentColor);margin-inline-end:.5em;width:1.15em;height:1.15em;vertical-align:-.2em}
+@media (max-width:40rem){.pxd-bar{flex-wrap:nowrap;gap:.6rem;font-size:.78rem}.pxd-bar__text{display:none}.pxd-bar__link{margin-inline-start:auto;white-space:nowrap}.pxd-bar__cta{white-space:nowrap}}

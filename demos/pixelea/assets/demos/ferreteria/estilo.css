@@ -1,0 +1,14 @@
+/* Ferretería El Tornillo — robusto: amarillo y acero */
+:root{
+  --bg:#0f0f0e; --bg-soft:#161614; --panel:#1b1b18; --line:rgba(234,179,8,.20);
+  --txt:#f3f1ea; --txt-dim:#a8a59a;
+  --c1:#eab308; --c2:#a8a29e;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:4px; --radius:8px;
+}
+.logo{font-weight:700;text-transform:uppercase;letter-spacing:1px;}
+.hero{background:linear-gradient(95deg,rgba(15,15,14,.95) 40%,rgba(15,15,14,.4)),url('../kit/img/ferreteria.jpg') center/cover;border-bottom:4px solid var(--c1);}
+.hero h1{text-transform:uppercase;}
+.btn-primary{color:#1a1602;}
+.card{border-left:3px solid var(--c1);}
+.stripe{background:var(--c1);color:#1a1602;text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.82rem;padding:12px;}
+.price-row .val{color:var(--c1);}

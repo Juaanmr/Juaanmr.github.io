@@ -1,0 +1,11 @@
+/* Hogar Norte Inmobiliaria — azul confianza sobre noche profunda */
+:root{
+  --bg:#0a0f1c; --bg-soft:#0e1526; --panel:#121a30; --line:rgba(99,102,241,.18);
+  --txt:#eaf0fb; --txt-dim:#9aa6c4;
+  --c1:#0ea5e9; --c2:#6366f1;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:10px; --radius:16px;
+}
+.logo{letter-spacing:.5px;}
+.hero{background:linear-gradient(90deg,rgba(10,15,28,.95) 42%,rgba(10,15,28,.45)),url('../kit/img/inmobiliaria.jpg') center/cover;}
+.btn-primary{box-shadow:0 8px 28px rgba(99,102,241,.32);}
+.card .ico{background:rgba(99,102,241,.14);}

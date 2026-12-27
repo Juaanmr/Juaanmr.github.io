@@ -1,0 +1,12 @@
+/* Pétalo Floristería — delicado: rosa y verde, fondo noche cálida */
+:root{
+  --bg:#120e12; --bg-soft:#1a141a; --panel:#1e161e; --line:rgba(244,114,182,.20);
+  --txt:#f7ecf3; --txt-dim:#c6b0c0;
+  --c1:#f472b6; --c2:#34d399;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:999px; --radius:24px;
+}
+.logo{letter-spacing:1px;font-style:italic;}
+.hero{background:radial-gradient(120% 90% at 78% 8%,rgba(52,211,153,.14),transparent 55%),linear-gradient(90deg,rgba(18,14,18,.94) 40%,rgba(18,14,18,.45)),url('../kit/img/floristeria.jpg') center/cover;}
+.btn-primary{box-shadow:0 8px 28px rgba(244,114,182,.3);}
+.gallery figure{border-radius:24px;}
+.price-row .val{color:var(--c1);}

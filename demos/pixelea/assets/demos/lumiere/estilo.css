@@ -1,0 +1,15 @@
+/* Lumière Peluquería — elegante, rosa y violeta, formas suaves */
+:root{
+  --bg:#140d14; --bg-soft:#1c121d; --panel:#21162260; --line:rgba(236,72,153,.20);
+  --txt:#fbeef6; --txt-dim:#c9aec0;
+  --c1:#ec4899; --c2:#a855f7;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:999px; --radius:24px;
+}
+.panel,.card,.step,.form{--panel:#1f1420;}
+.card,.step,.form{background:#1f1420;}
+.logo{letter-spacing:1px;font-style:italic;}
+.hero{background:radial-gradient(120% 90% at 80% 10%,rgba(168,85,247,.18),transparent 60%),linear-gradient(0deg,var(--bg),var(--bg));text-align:center;}
+.hero .container{display:flex;justify-content:center;}
+.hero .hero-cta{justify-content:center;}
+.btn-primary{box-shadow:0 10px 34px rgba(236,72,153,.32);}
+.gallery figure{border-radius:24px;}

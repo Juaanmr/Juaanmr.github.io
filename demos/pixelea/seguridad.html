@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Seguridad · PIXELEA.</title>
+<meta name="description" content="Qué revisamos exactamente, cómo lo revisamos, con qué alcance y qué no cubre una revisión. Cada informe lleva alcance, fecha, responsable, resultado y caducidad.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Manrope[wght].subset.woff2">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-pagina="seguridad" data-raiz="">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<div class="v-header__sentinel" aria-hidden="true"></div>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<header class="v-header" data-header>
+<div class="l-shell">
+<div class="v-header__bar">
+<a class="v-logo" href="index.html">
+<span class="u-visually-hidden">PIXELEA. Inicio</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</a>
+<nav class="v-nav" aria-label="Principal">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<div class="v-header__actions">
+<div class="v-theme-toggle" role="radiogroup" aria-label="Tema de la interfaz" hidden>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+<span class="v-theme-toggle__thumb" aria-hidden="true"></span>
+</div>
+<p class="u-visually-hidden" role="status" id="v-theme-status"></p>
+<a class="v-btn v-btn--primary v-header__cta" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<button type="button" class="v-btn v-btn--icon v-header__burger" hidden
+data-nav-toggle aria-expanded="false" aria-controls="v-nav-drawer"
+aria-label="Abrir el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+</div>
+</div>
+</div>
+<dialog class="v-nav__drawer" id="v-nav-drawer" aria-label="Menú de navegación">
+<div class="v-nav__drawer-head">
+<span class="v-logo v-logo--drawer" aria-hidden="true">
+<span class="v-logo__text">PIXELEA</span>
+<span class="v-logo__dot"></span>
+</span>
+<button type="button" class="v-btn v-btn--icon" data-nav-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<nav class="v-nav v-nav--drawer" aria-label="Navegación del menú">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<a class="v-btn v-btn--primary v-nav__drawer-cta" href="contacto.html">
+Contar qué necesitas            <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</dialog>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="sec">
+<section class="section sec-hero">
+<div class="sec-hero__mesh" aria-hidden="true"></div>
+<div class="wrap sec-hero__grid">
+<div class="sec-hero__body">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+SEGURIDAD                </p>
+<h1 class="sec-hero__title">
+<span class="sec-hero__l1">Lo que revisamos</span>
+<span class="sec-hero__l2">y lo que no<span class="dot">.</span></span>
+</h1>
+<p class="sec-hero__lead measure">Una revisión describe el estado de un sistema concreto, en una fecha concreta, sobre un alcance acordado por escrito. Esta página cuenta qué miramos, cómo lo miramos y dónde termina el trabajo.</p>
+<ul class="sec-five" role="list">
+<li class="sec-five__item">Alcance</li>
+<li class="sec-five__item">Fecha</li>
+<li class="sec-five__item">Responsable</li>
+<li class="sec-five__item">Resultado</li>
+<li class="sec-five__item">Caducidad</li>
+</ul>
+</div>
+<figure class="sec-hero__figure" aria-hidden="true">
+<svg class="sec-graph" viewBox="0 0 480 380" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<rect class="sec-graph__surface" x="24" y="40" width="432" height="300" rx="24" stroke="currentColor" stroke-width="1.5"/>
+<g class="sec-graph__link" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+<path d="M84 108 L168 84"/>
+<path d="M168 84 L252 132"/>
+<path d="M252 132 L336 96"/>
+<path d="M336 96 L396 156"/>
+<path d="M84 108 L132 192"/>
+<path d="M132 192 L252 132"/>
+<path d="M132 192 L216 252"/>
+<path d="M216 252 L324 216"/>
+<path d="M324 216 L396 156"/>
+<path d="M216 252 L288 300"/>
+<path d="M288 300 L384 264"/>
+<path d="M324 216 L384 264"/>
+</g>
+<g class="sec-graph__node" fill="currentColor">
+<circle cx="84" cy="108" r="4"/>
+<circle cx="168" cy="84" r="3"/>
+<circle cx="252" cy="132" r="5"/>
+<circle cx="336" cy="96" r="3"/>
+<circle cx="396" cy="156" r="4"/>
+<circle cx="132" cy="192" r="5"/>
+<circle cx="216" cy="252" r="4"/>
+<circle cx="324" cy="216" r="3"/>
+<circle cx="288" cy="300" r="4"/>
+<circle cx="384" cy="264" r="3"/>
+</g>
+<g class="sec-graph__dust" fill="currentColor">
+<circle cx="60" cy="264" r="1.5"/>
+<circle cx="108" cy="300" r="1.5"/>
+<circle cx="156" cy="132" r="1.5"/>
+<circle cx="204" cy="180" r="1.5"/>
+<circle cx="240" cy="72" r="1.5"/>
+<circle cx="288" cy="168" r="1.5"/>
+<circle cx="300" cy="252" r="1.5"/>
+<circle cx="360" cy="120" r="1.5"/>
+<circle cx="372" cy="312" r="1.5"/>
+<circle cx="420" cy="216" r="1.5"/>
+<circle cx="72" cy="156" r="1.5"/>
+<circle cx="192" cy="312" r="1.5"/>
+<circle cx="432" cy="84" r="1.5"/>
+<circle cx="144" cy="240" r="1.5"/>
+</g>
+<path class="sec-graph__sweep" d="M24 296 L456 108" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<g class="sec-graph__seal">
+<rect class="sec-graph__seal-box" x="336" y="268" width="96" height="56" rx="2" fill="currentColor"/>
+<path class="sec-graph__check" d="M360 296 L376 312 L408 280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+</figure>
+</div>
+</section>
+<section class="section section--rule" aria-labelledby="sec-cifras">
+<div class="wrap">
+<h2 class="sr-only" id="sec-cifras">Cifras de proceso</h2>
+<dl class="sec-figures reveal">
+<div class="sec-figure">
+<dt class="sec-figure__label">DE DISCOVER A VALIDATE</dt>
+<dd class="sec-figure__body">
+<p class="sec-figure__value">
+6<span class="sec-figure__unit">etapas</span>
+</p>
+</dd>
+<dd class="sec-figure__note">El método completo, con la revisión en la quinta y la validación en la sexta. Ninguna se salta.</dd>
+</div>
+<div class="sec-figure">
+<dt class="sec-figure__label">NIVEL OBJETIVO</dt>
+<dd class="sec-figure__body">
+<p class="sec-figure__value">
+AA<span class="sec-figure__unit">WCAG 2.2</span>
+</p>
+</dd>
+<dd class="sec-figure__note">El nivel al que trabajamos contraste, foco, teclado y nombres accesibles. Es un objetivo declarado, y se comprueba pantalla a pantalla.</dd>
+</div>
+<div class="sec-figure">
+<dt class="sec-figure__label">A LA REVISIÓN PREVIA</dt>
+<dd class="sec-figure__body">
+<p class="sec-figure__value">
+0<span class="sec-figure__unit">excepciones</span>
+</p>
+</dd>
+<dd class="sec-figure__note">Regla interna sobre nuestro propio trabajo: no entregamos un proyecto que no haya pasado la revisión. No es una estadística de terceros.</dd>
+</div>
+<div class="sec-figure">
+<dt class="sec-figure__label">EN TODO INFORME</dt>
+<dd class="sec-figure__body">
+<p class="sec-figure__value">
+5<span class="sec-figure__unit">datos</span>
+</p>
+</dd>
+<dd class="sec-figure__note">Alcance, fecha, responsable, resultado y caducidad. Un informe sin los cinco no sale de aquí.</dd>
+</div>
+</dl>
+</div>
+</section>
+<section class="section" id="que-se-revisa">
+<div class="wrap">
+<div class="sechead">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+QUÉ SE REVISA                </p>
+<div class="sechead__body">
+<h2>Seis superficies, y se miran las seis<span class="dot">.</span></h2>
+<p class="muted mt-md">No es una lista de herramientas: es una lista de sitios donde las cosas fallan. Cada punto se comprueba a mano sobre el sistema real, y lo que una herramienta señala se verifica antes de escribirlo en el informe.</p>
+</div>
+</div>
+<div class="grid-auto reveal">
+<article class="card sec-area" id="area-superficie">
+<p class="sec-area__icon">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
+</p>
+<h3 class="sec-area__name">Superficie pública y entrega</h3>
+<p class="sec-area__summary">Lo que el servidor cuenta de sí mismo antes de que nadie inicie sesión.</p>
+<ul class="sec-checks" role="list">
+<li class="sec-checks__item">Cabeceras de respuesta: política de contenido, tipo de contenido, política de referencia y transporte seguro.</li>
+<li class="sec-checks__item">Redirecciones y certificado: que la versión sin cifrar lleve a la cifrada y que el certificado cubra los nombres que se usan.</li>
+<li class="sec-checks__item">Exposición de versiones, rutas del sistema y mensajes de error con detalle interno.</li>
+<li class="sec-checks__item">Ficheros que no deberían estar publicados: copias, volcados, ficheros de configuración y restos del control de versiones.</li>
+<li class="sec-checks__item">Listados de directorio y recursos accesibles sin enlazar.</li>
+</ul>
+</article>
+<article class="card sec-area" id="area-sesiones">
+<p class="sec-area__icon">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+</p>
+<h3 class="sec-area__name">Sesiones y acceso</h3>
+<p class="sec-area__summary">Cómo se entra, cuánto dura la entrada y qué pasa al salir.</p>
+<ul class="sec-checks" role="list">
+<li class="sec-checks__item">Atributos de la cookie de sesión, caducidad y rotación del identificador al iniciar y al elevar privilegios.</li>
+<li class="sec-checks__item">Almacenamiento de contraseñas con un algoritmo pensado para eso, y no un resumen rápido.</li>
+<li class="sec-checks__item">Límite de intentos y respuesta ante el abuso, medida en el servidor.</li>
+<li class="sec-checks__item">Recuperación de contraseña: caducidad del enlace, un solo uso y ningún dato de la cuenta en el correo.</li>
+<li class="sec-checks__item">Cierre de sesión efectivo en el servidor, no solo en el navegador.</li>
+</ul>
+</article>
+<article class="card sec-area" id="area-entradas">
+<p class="sec-area__icon">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-development"></use></svg>
+</p>
+<h3 class="sec-area__name">Entradas, salidas y consultas</h3>
+<p class="sec-area__summary">Todo lo que escribe un visitante y todo lo que la página devuelve.</p>
+<ul class="sec-checks" role="list">
+<li class="sec-checks__item">Validación en el servidor de cada campo, con el navegador como ayuda y nunca como control.</li>
+<li class="sec-checks__item">Consultas preparadas en toda consulta con parámetros; ninguna cadena concatenada.</li>
+<li class="sec-checks__item">Escapado de la salida en el punto de impresión, según el contexto.</li>
+<li class="sec-checks__item">Subida de ficheros: tipo comprobado por contenido, tamaño limitado, nombre reescrito y almacenamiento fuera del directorio público.</li>
+<li class="sec-checks__item">Redirecciones con destino tomado de la petición y peticiones salientes construidas con datos del visitante.</li>
+</ul>
+</article>
+<article class="card sec-area" id="area-autorizacion">
+<p class="sec-area__icon">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-security"></use></svg>
+</p>
+<h3 class="sec-area__name">Autorización</h3>
+<p class="sec-area__summary">La pregunta que más veces se responde mal: «¿puede esta persona ver esto?».</p>
+<ul class="sec-checks" role="list">
+<li class="sec-checks__item">Cada ruta privada declara el permiso que exige, y el servidor lo comprueba en cada petición.</li>
+<li class="sec-checks__item">Cambiar un identificador en la dirección no devuelve datos de otra cuenta.</li>
+<li class="sec-checks__item">La interfaz esconde lo que no corresponde, pero la decisión no depende de que lo esconda.</li>
+<li class="sec-checks__item">Las acciones que modifican algo exigen envío desde el propio sitio y no se pueden disparar desde otro.</li>
+<li class="sec-checks__item">Los ficheros privados se sirven a través de la aplicación, con control de acceso, y no por dirección adivinable.</li>
+</ul>
+</article>
+<article class="card sec-area" id="area-dependencias">
+<p class="sec-area__icon">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-validation"></use></svg>
+</p>
+<h3 class="sec-area__name">Dependencias y configuración</h3>
+<p class="sec-area__summary">Lo que no escribiste tú y aun así se ejecuta en tu servidor.</p>
+<ul class="sec-checks" role="list">
+<li class="sec-checks__item">Inventario de dependencias con su versión, incluidas las del navegador.</li>
+<li class="sec-checks__item">Versiones con avisos de seguridad publicados, y qué actualización las cierra.</li>
+<li class="sec-checks__item">Extensiones, plantillas y módulos instalados y desactivados, que siguen estando.</li>
+<li class="sec-checks__item">Permisos de escritura del sistema de ficheros y cuentas de base de datos con más privilegios de los que necesitan.</li>
+<li class="sec-checks__item">Copias de seguridad: que existan, que se restauren y que no estén publicadas.</li>
+</ul>
+</article>
+<article class="card sec-area" id="area-datos">
+<p class="sec-area__icon">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+</p>
+<h3 class="sec-area__name">Datos personales y registro</h3>
+<p class="sec-area__summary">Qué se guarda, por cuánto tiempo y quién puede leerlo después.</p>
+<ul class="sec-checks" role="list">
+<li class="sec-checks__item">Qué datos personales se recogen en cada formulario y con qué base los tratas.</li>
+<li class="sec-checks__item">Cuánto tiempo se conservan y qué proceso los borra cuando toca.</li>
+<li class="sec-checks__item">Qué acaba en los registros: contraseñas, tokens y datos de tarjeta no pueden acabar ahí.</li>
+<li class="sec-checks__item">Consentimiento de cookies y de medición: que se pueda rechazar con el mismo esfuerzo con el que se acepta.</li>
+<li class="sec-checks__item">Quién tiene acceso al panel y con qué papel, y cuándo se revisó esa lista.</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section class="section section--rule" id="como-se-revisa">
+<div class="wrap">
+<div class="sechead">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+CÓMO SE REVISA                </p>
+<div class="sechead__body">
+<h2>Cuatro pasadas, en este orden<span class="dot">.</span></h2>
+<p class="muted mt-md">La primera pasada no es técnica: es escribir el alcance. Sin alcance no hay revisión, porque no hay forma de decir después qué quedó dentro y qué quedó fuera.</p>
+</div>
+</div>
+<ol class="sec-passes reveal">
+<li class="sec-pass">
+<p class="sec-pass__n" aria-hidden="true">01</p>
+<div class="sec-pass__body">
+<h3 class="sec-pass__name">Alcance</h3>
+<p class="sec-pass__text">Se escribe qué entra: dominios, aplicaciones, grupos de rutas y procesos. Y se escribe qué queda fuera, con el mismo detalle. Lo firman las dos partes antes de tocar nada.</p>
+<p class="sec-pass__out">
+<span class="sec-pass__outlabel">Qué queda por escrito</span>
+<span>Documento de alcance, con fecha y responsable.</span>
+</p>
+</div>
+</li>
+<li class="sec-pass">
+<p class="sec-pass__n" aria-hidden="true">02</p>
+<div class="sec-pass__body">
+<h3 class="sec-pass__name">Reconocimiento</h3>
+<p class="sec-pass__text">Se levanta el mapa de lo que hay: rutas, formularios, roles, dependencias, cabeceras y ficheros publicados. Aquí entran las comprobaciones automáticas, que sirven para no dejarse nada, no para concluir.</p>
+<p class="sec-pass__out">
+<span class="sec-pass__outlabel">Qué queda por escrito</span>
+<span>Inventario de superficie y lista de indicios por comprobar.</span>
+</p>
+</div>
+</li>
+<li class="sec-pass">
+<p class="sec-pass__n" aria-hidden="true">03</p>
+<div class="sec-pass__body">
+<h3 class="sec-pass__name">Revisión manual</h3>
+<p class="sec-pass__text">Persona delante del código y de la configuración, sobre las seis superficies de arriba. Es la pasada larga y es la que encuentra los fallos de autorización, que ninguna herramienta ve porque dependen de qué significa cada dato.</p>
+<p class="sec-pass__out">
+<span class="sec-pass__outlabel">Qué queda por escrito</span>
+<span>Hallazgos con evidencia reproducible y severidad.</span>
+</p>
+</div>
+</li>
+<li class="sec-pass">
+<p class="sec-pass__n" aria-hidden="true">04</p>
+<div class="sec-pass__body">
+<h3 class="sec-pass__name">Verificación e informe</h3>
+<p class="sec-pass__text">Cada hallazgo se reproduce antes de escribirlo. Lo que no se reproduce no entra. El informe se entrega con las cinco, se corrige lo acordado y se vuelve a probar solo lo corregido.</p>
+<p class="sec-pass__out">
+<span class="sec-pass__outlabel">Qué queda por escrito</span>
+<span>Informe con alcance, fecha, responsable, resultado y caducidad.</span>
+</p>
+</div>
+</li>
+</ol>
+</div>
+</section>
+<section class="section sec-limits" id="que-no-cubre">
+<div class="wrap">
+<div class="sechead">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+QUÉ NO CUBRE                </p>
+<div class="sechead__body">
+<h2>Dónde termina una revisión<span class="dot">.</span></h2>
+<p class="muted mt-md">Este bloque tiene el mismo tamaño que el de arriba a propósito. Es la parte que se reclama cuando algo sale mal, y por eso se publica antes de que nos contrates y no en la letra pequeña de un anexo.</p>
+</div>
+</div>
+<div class="sec-limitgrid reveal">
+<article class="sec-limit">
+<h3 class="sec-limit__title">No es una afirmación sobre el futuro</h3>
+<p class="sec-limit__text">Un informe describe un sistema en una fecha. Al día siguiente cambia una dependencia, se publica un aviso nuevo o alguien despliega una versión, y el estado ya no es el mismo. Por eso el informe caduca y por eso la fecha va en la primera línea.</p>
+</article>
+<article class="sec-limit">
+<h3 class="sec-limit__title">No cubre nada fuera del alcance escrito</h3>
+<p class="sec-limit__text">Otros dominios y subdominios, aplicaciones de terceros, integraciones que no se listaron, entornos de prueba y el correo corporativo quedan fuera salvo que estén en el documento de alcance.</p>
+</article>
+<article class="sec-limit">
+<h3 class="sec-limit__title">No sustituye a las copias de seguridad</h3>
+<p class="sec-limit__text">Comprobamos que existan, que se puedan restaurar y que no estén publicadas. Mantenerlas, custodiarlas y probar la restauración periódicamente es del servicio de mantenimiento, no de la revisión.</p>
+</article>
+<article class="sec-limit">
+<h3 class="sec-limit__title">No cubre a las personas</h3>
+<p class="sec-limit__text">Correos de engaño, contraseñas reutilizadas, equipos personales y accesos compartidos están fuera. Podemos recomendar medidas, pero no las revisamos ni las damos por comprobadas.</p>
+</article>
+<article class="sec-limit">
+<h3 class="sec-limit__title">No incluye pruebas de carga ni de denegación de servicio</h3>
+<p class="sec-limit__text">Ninguna prueba que pueda tumbar un servicio en producción se ejecuta sin contrato aparte, ventana acordada y responsable de guardia. Por defecto, no se hacen.</p>
+</article>
+<article class="sec-limit">
+<h3 class="sec-limit__title">No es una certificación oficial</h3>
+<p class="sec-limit__text">No emitimos ENS, ISO 27001, PCI DSS ni ningún esquema regulado, y no somos entidad de certificación. Lo que emitimos es una revisión técnica documentada y firmada por PIXELEA, con su alcance y su caducidad.</p>
+</article>
+<article class="sec-limit">
+<h3 class="sec-limit__title">No sustituye al mantenimiento</h3>
+<p class="sec-limit__text">Una revisión es una foto. Mantener el sistema al día —actualizaciones, vigilancia de avisos, revisión de accesos— es un trabajo continuo y se contrata aparte.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section section--rule" id="el-informe">
+<div class="wrap sec-doc">
+<div class="sechead">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+EL INFORME                </p>
+<div class="sechead__body">
+<h2>Las cinco, siempre<span class="dot">.</span></h2>
+<p class="muted mt-md">Cualquiera que lea el informe tiene que poder responder a estas cinco preguntas sin llamarnos. Si falta una, el documento no está terminado.</p>
+</div>
+</div>
+<div class="record reveal">
+<div class="record__head">
+<span>INFORME DE REVISIÓN</span>
+<span class="state state--completed">MODELO</span>
+</div>
+<dl class="sec-record__rows">
+<div class="sec-record__row">
+<dt class="sec-record__field">ALCANCE</dt>
+<dd class="sec-record__value">Qué sistemas y qué rutas se revisaron, y qué quedó fuera.</dd>
+</div>
+<div class="sec-record__row">
+<dt class="sec-record__field">FECHA</dt>
+<dd class="sec-record__value">El día en que se cerró la revisión, no el día en que se firmó.</dd>
+</div>
+<div class="sec-record__row">
+<dt class="sec-record__field">RESPONSABLE</dt>
+<dd class="sec-record__value">Quién condujo la revisión y quién firma. No son la misma persona.</dd>
+</div>
+<div class="sec-record__row">
+<dt class="sec-record__field">RESULTADO</dt>
+<dd class="sec-record__value">Qué se encontró, con severidad, y qué se corrigió al volver a probar.</dd>
+</div>
+<div class="sec-record__row">
+<dt class="sec-record__field">CADUCIDAD</dt>
+<dd class="sec-record__value">Hasta cuándo describe algo real, y cuándo toca la siguiente revisión.</dd>
+</div>
+</dl>
+</div>
+<p class="sec-note measure mt-lg">La separación entre quien revisa y quien firma no es una formalidad: es la regla básica de cualquier auditoría. Quien revisa no otorga.</p>
+<div class="sec-lang mt-xl reveal">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+CÓMO LO CONTAMOS                </p>
+<h3 class="sec-lang__title mt-md">Tres promesas que no vamos a hacerte</h3>
+<p class="muted mt-md measure">No es prudencia comercial: nuestras normas de marca prohíben por escrito esta clase de afirmación, en la web, en los correos y en las piezas que generamos. Quien te prometa cualquiera de las tres te está vendiendo una certeza que nadie puede dar.</p>
+<div class="sec-lang__cols mt-lg">
+<div class="sec-lang__col">
+<p class="sec-lang__head">Lo que no prometemos</p>
+<ul class="sec-never" role="list">
+<li class="sec-never__item">Que un sistema quede a salvo de todo ataque.</li>
+<li class="sec-never__item">Un porcentaje de protección, sea el que sea.</li>
+<li class="sec-never__item">Un resultado sin fecha, sin alcance y sin caducidad.</li>
+</ul>
+</div>
+<div class="sec-lang__col">
+<p class="sec-lang__head">Lo que sí decimos</p>
+<ul class="sec-instead" role="list">
+<li class="sec-instead__item">
+<svg class="v-icon sec-instead__icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+<span>Revisado: alguien lo miró, y está escrito quién.</span>
+</li>
+<li class="sec-instead__item">
+<svg class="v-icon sec-instead__icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+<span>Auditado: se siguió un procedimiento, y está escrito cuál.</span>
+</li>
+<li class="sec-instead__item">
+<svg class="v-icon sec-instead__icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+<span>Validado: hay un documento firmado, con fecha y con caducidad.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--rule" id="divulgacion">
+<div class="wrap sec-doc">
+<div class="sec-disclosure reveal">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>
+DIVULGACIÓN RESPONSABLE                </p>
+<h2 class="sec-disclosure__title mt-md">Si encuentras algo en una web nuestra<span class="dot">.</span></h2>
+<p class="muted mt-md measure">Escríbenos antes de publicarlo y te contestamos. No emprendemos acciones contra quien nos avisa de buena fe y respeta estos tres puntos.</p>
+<ol class="sec-steps mt-lg">
+<li class="sec-steps__item">Cuéntanoslo por el formulario de contacto, con los pasos para reproducirlo.</li>
+<li class="sec-steps__item">No accedas a datos de terceros, no los descargues y no los conserves.</li>
+<li class="sec-steps__item">Danos un plazo razonable para corregirlo antes de hacerlo público.</li>
+</ol>
+<p class="mt-lg">
+<a class="btn btn--security" href="contacto.html">
+Avisarnos de un problema                        </a>
+</p>
+</div>
+</div>
+</section>
+<section class="section section--black sec-close">
+<div class="wrap sec-close__grid">
+<div>
+<h2 class="sec-close__title">Cuéntanos qué tienes y qué te preocupa<span class="dot">.</span></h2>
+<p class="sec-close__text measure mt-md">Lo primero es el alcance. Si nos dices qué hay montado y qué te quita el sueño, te decimos qué se puede revisar, en cuánto tiempo y qué quedaría fuera. Sin compromiso y sin adjetivos.</p>
+</div>
+<div class="sec-close__actions">
+<a class="btn btn--primary btn--lg" href="diagnostico.html">
+Empezar por el diagnóstico                        <svg class="v-icon btn__arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<ul class="sec-close__links" role="list">
+<li>
+<a class="sec-close__link" href="servicios/seguridad-web.html">Seguridad web</a>
+</li>
+<li>
+<a class="sec-close__link" href="servicios/auditoria-web.html">Auditoría web</a>
+</li>
+<li>
+<a class="sec-close__link" href="servicios/validacion-web.html">Validación web</a>
+</li>
+<li>
+<a class="sec-close__link" href="metodo.html">El método completo</a>
+</li>
+<li>
+<a class="sec-close__link" href="contacto.html">Hablar con nosotros</a>
+</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="v-footer">
+<div class="l-shell">
+<div class="v-footer__cta">
+<p class="v-label v-label--accent">
+<span class="v-label__dot" aria-hidden="true"></span>Siguiente paso
+</p>
+<h2 class="v-footer__huge" lang="en">Ready to build something valid<span class="v-footer__mark">?</span></h2>
+<p class="v-footer__claim">Diseñamos. Construimos. Probamos. Validamos.</p>
+<p class="v-footer__lead">
+Cada proyecto pasa una revisión técnica y de seguridad antes de la
+entrega, con su alcance, su fecha, su responsable, su resultado y su
+caducidad por escrito.
+</p>
+<p class="v-footer__actions">
+<a class="v-btn v-btn--primary" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<nav class="v-footer__cols" aria-label="Pie">
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-0">Servicios</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-0">
+<li><a class="v-footer__link" href="servicios/accesibilidad-web.html">Accesibilidad web</a></li>
+<li><a class="v-footer__link" href="servicios/seguridad-web.html">Seguridad web</a></li>
+<li><a class="v-footer__link" href="servicios/auditoria-web.html">Auditoría web</a></li>
+<li><a class="v-footer__link" href="servicios/validacion-web.html">Validación</a></li>
+<li><a class="v-footer__link" href="servicios.html">Ver los doce</a></li>
+</ul>
+</div>
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-1">Estudio</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-1">
+<li><a class="v-footer__link" href="metodo.html">El método PIXELEA</a></li>
+<li><a class="v-footer__link" href="estudio.html">El estudio</a></li>
+<li><a class="v-footer__link" href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+<hr class="v-footer__rule">
+<div class="v-footer__meta">
+<p class="v-footer__legal">
+<span class="v-logo v-logo--footer">
+<span class="u-visually-hidden">PIXELEA.</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</span>
+<span class="v-footer__copy">&copy; 2026 · Diseño, desarrollo y validación web</span>
+</p>
+<ul class="v-footer__legal-links">
+<li><a class="v-footer__link" href="legal/aviso-legal.html">Aviso legal</a></li>
+<li><a class="v-footer__link" href="legal/privacidad.html">Privacidad</a></li>
+<li><a class="v-footer__link" href="legal/cookies.html">Cookies</a></li>
+<li><a class="v-footer__link" href="legal/condiciones.html">Condiciones</a></li>
+</ul>
+</div>
+<p class="v-footer__wordmark" aria-hidden="true">PIXELEA<span class="v-footer__wordmark-dot">.</span></p>
+</div>
+</footer>
+<aside class="v-cookies l-cookies no-print"
+id="v-cookies"
+aria-labelledby="v-cookies-title"
+data-cookie-panel
+data-cookie-banner
+data-cookie-version="2"
+hidden>
+<div class="v-cookies__panel card stack">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>Cookies
+</p>
+<h2 class="card__title" id="v-cookies-title">
+Aquí solo hay cookies técnicas
+</h2>
+<p class="card__text">
+Guardamos lo imprescindible en tu navegador: la sesión, el tema que
+elijas y, si montas un presupuesto, lo que has añadido. Todo es técnico
+y está exento de consentimiento, así que <strong>no te pedimos
+ninguno</strong>. No hay analítica, ni publicidad, ni seguimiento entre
+sitios.
+</p>
+<ul class="cluster" role="list">
+<li>
+<span class="chip">
+<span class="mono">pixelea_sid</span>
+<span class="micro faint">Sesión</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cookies</span>
+<span class="micro faint">Tu decisión sobre este aviso</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_theme</span>
+<span class="micro faint">Tema claro u oscuro</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cart</span>
+<span class="micro faint">Presupuesto, si lo montas</span>
+</span>
+</li>
+</ul>
+<form class="cluster cluster--md"
+method="post"
+action="cookies"
+data-cookie-form>
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--primary" name="decision" value="acknowledge">
+Entendido, ocultar el aviso
+</button>
+<a class="btn btn--ghost" href="legal/cookies.html">
+Leer la política            </a>
+</form>
+<p class="micro faint">
+Si algún día añadimos medición de uso, este aviso volverá a salir para
+preguntártelo.
+</p>
+<p class="sr-only" role="status" data-cookie-status></p>
+<div class="alert alert--danger" data-cookie-error hidden>
+<span class="alert__icon">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+</span>
+<span data-cookie-error-text>
+No se ha podido guardar tu decisión. Comprueba la conexión y vuelve a
+pulsar el botón.
+</span>
+</div>
+</div>
+</aside>
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script type="module" src="assets/js/modules/cookies.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/modules/nav.js"></script>
+</body>
+</html>

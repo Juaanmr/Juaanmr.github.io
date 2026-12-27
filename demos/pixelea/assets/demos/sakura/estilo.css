@@ -1,0 +1,15 @@
+/* Sakura Sushi — japonés minimalista: tinta, papel y un toque sakura */
+:root{
+  --bg:#0e0c10; --bg-soft:#15121a; --panel:#181520; --line:rgba(251,113,133,.18);
+  --txt:#f4eef0; --txt-dim:#b6acb4;
+  --c1:#fb7185; --c2:#f43f5e;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:2px; --radius:4px;
+}
+.logo{letter-spacing:6px;font-weight:300;text-transform:uppercase;}
+.hero{text-align:center;background:linear-gradient(0deg,rgba(14,12,16,.92),rgba(14,12,16,.6)),url('../kit/img/sushi.jpg') center/cover;}
+.hero .container{display:flex;justify-content:center;}
+.hero .hero-cta{justify-content:center;}
+.hero h1{font-weight:300;letter-spacing:2px;}
+.kicker{letter-spacing:5px;}
+.btn-primary{background:var(--c2);}
+.price-row .val{color:var(--c1);}

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Solicitudes · Administración AHM</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-pagina="solicitudes_admin" data-raiz="../">
+<div class="admin-layout">
+    <aside class="admin-sidebar">
+    <div class="admin-sidebar__brand">
+        <strong>AHM</strong>
+        <small>Administración</small>
+    </div>
+    <nav class="admin-nav">
+        <a href="dashboard.html"        class=""><span class="ico">📊</span> Dashboard</a>
+        <a href="productos_admin.html"  class=""><span class="ico">🍪</span> Productos</a>
+        <a href="solicitudes_admin.html" class="is-active">
+            <span class="ico">📋</span> Solicitudes
+            <span class="nav-badge">1</span>        </a>
+        <a href="mensajes_admin.html"   class="">
+            <span class="ico">✉️</span> Mensajes
+                    </a>
+        <hr class="admin-nav__sep">
+        <a href="../index.html" target="_blank"><span class="ico">🌐</span> Ver sitio web</a>
+        <a href="logout.html"><span class="ico">🚪</span> Cerrar sesión</a>
+    </nav>
+</aside>
+    <div class="admin-main">
+        <div class="admin-topbar">
+            <h1>Solicitudes</h1>
+            <div class="admin-topbar__user">
+                <span>Hola, Administrador AHM</span>
+                <div class="avatar">A</div>
+            </div>
+        </div>
+        <div class="admin-content">
+
+<!-- Filtros por estado -->
+<div class="panel">
+    <div class="panel__body">
+        <div class="filters" style="justify-content:flex-start;margin:0">
+            <a href="solicitudes_admin.html" class="filter-btn is-active">Todas</a>
+                            <a href="solicitudes_admin.html?estado=Pendiente"
+                   class="filter-btn ">Pendiente</a>
+                            <a href="solicitudes_admin.html?estado=En+revisi%C3%B3n"
+                   class="filter-btn ">En revisión</a>
+                            <a href="solicitudes_admin.html?estado=Preparada"
+                   class="filter-btn ">Preparada</a>
+                            <a href="solicitudes_admin.html?estado=Entregada"
+                   class="filter-btn ">Entregada</a>
+                            <a href="solicitudes_admin.html?estado=Cancelada"
+                   class="filter-btn ">Cancelada</a>
+                    </div>
+    </div>
+</div>
+
+<!-- Tabla de solicitudes -->
+<div class="panel">
+    <div class="panel__head">
+        <h2>Solicitudes recibidas (5)</h2>
+    </div>
+    <div class="table-wrap">
+        <table class="data">
+            <thead>
+                <tr>
+                    <th>Fecha</th><th>Cliente</th><th>Producto</th><th>Cantidad</th><th>Estado</th><th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                                                            <tr>
+                            <td>28/05/2026</td>
+                            <td>
+                                <strong>Cafetería Buen Sabor</strong><br>
+                                <small style="color:var(--muted)">Ana López</small>
+                            </td>
+                            <td>Cookies Clásicas<br><small style="color:var(--muted)">Cookies</small></td>
+                            <td>5 cajas</td>
+                            <td>
+                                <!-- Cambiar estado (se guarda al seleccionar) -->
+                                <form method="post" action="solicitudes_admin.html">                                    <input type="hidden" name="accion" value="estado">
+                                    <input type="hidden" name="id" value="1">
+                                    <select name="estado" class="estado-select estado--pendiente"
+                                            onchange="this.form.submit()">
+                                                                                    <option value="Pendiente" selected>Pendiente</option>
+                                                                                    <option value="En revisión" >En revisión</option>
+                                                                                    <option value="Preparada" >Preparada</option>
+                                                                                    <option value="Entregada" >Entregada</option>
+                                                                                    <option value="Cancelada" >Cancelada</option>
+                                                                            </select>
+                                </form>
+                            </td>
+                            <td>
+                                <div class="row-actions">
+                                    <button class="btn btn-soft btn-icon" data-modal-open="modalDetalle"
+                                            data-detalle-target="detalle-1">Ver</button>
+                                    <form method="post" action="solicitudes_admin.html"
+                                          data-confirm="¿Eliminar la solicitud de «Cafetería Buen Sabor»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="1">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+
+                                <!-- Detalle (oculto) que se muestra en la ventana modal -->
+                                <div id="detalle-1" hidden>
+                                    <div class="detail-row"><strong>Cliente</strong><span>Cafetería Buen Sabor</span></div>
+                                    <div class="detail-row"><strong>Contacto</strong><span>Ana López</span></div>
+                                    <div class="detail-row"><strong>Teléfono</strong><span>600 111 222</span></div>
+                                    <div class="detail-row"><strong>Email</strong><span>ana@ejemplo.com</span></div>
+                                    <div class="detail-row"><strong>Dirección</strong><span>Calle Mayor 10, Madrid</span></div>
+                                                                                                                <div class="detail-row"><strong>Producto</strong><span>Cookies Clásicas</span></div>
+                                        <div class="detail-row"><strong>Categoría</strong><span>Cookies</span></div>
+                                        <div class="detail-row"><strong>Cantidad</strong><span>5 cajas</span></div>
+                                                                        <div class="detail-row"><strong>Comentarios</strong><span>Entrega preferiblemente por la mañana.</span></div>
+                                    <div class="detail-row"><strong>Estado</strong><span>Pendiente</span></div>
+                                    <div class="detail-row"><strong>Fecha</strong><span>28/05/2026 09:30</span></div>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td>27/05/2026</td>
+                            <td>
+                                <strong>Panadería Dulce Pan</strong><br>
+                                <small style="color:var(--muted)">Carlos Ruiz</small>
+                            </td>
+                            <td>Galletas con Chips<br><small style="color:var(--muted)">Galletas</small></td>
+                            <td>10 cajas</td>
+                            <td>
+                                <!-- Cambiar estado (se guarda al seleccionar) -->
+                                <form method="post" action="solicitudes_admin.html">                                    <input type="hidden" name="accion" value="estado">
+                                    <input type="hidden" name="id" value="2">
+                                    <select name="estado" class="estado-select estado--en-revision"
+                                            onchange="this.form.submit()">
+                                                                                    <option value="Pendiente" >Pendiente</option>
+                                                                                    <option value="En revisión" selected>En revisión</option>
+                                                                                    <option value="Preparada" >Preparada</option>
+                                                                                    <option value="Entregada" >Entregada</option>
+                                                                                    <option value="Cancelada" >Cancelada</option>
+                                                                            </select>
+                                </form>
+                            </td>
+                            <td>
+                                <div class="row-actions">
+                                    <button class="btn btn-soft btn-icon" data-modal-open="modalDetalle"
+                                            data-detalle-target="detalle-2">Ver</button>
+                                    <form method="post" action="solicitudes_admin.html"
+                                          data-confirm="¿Eliminar la solicitud de «Panadería Dulce Pan»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="2">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+
+                                <!-- Detalle (oculto) que se muestra en la ventana modal -->
+                                <div id="detalle-2" hidden>
+                                    <div class="detail-row"><strong>Cliente</strong><span>Panadería Dulce Pan</span></div>
+                                    <div class="detail-row"><strong>Contacto</strong><span>Carlos Ruiz</span></div>
+                                    <div class="detail-row"><strong>Teléfono</strong><span>600 333 444</span></div>
+                                    <div class="detail-row"><strong>Email</strong><span>carlos@ejemplo.com</span></div>
+                                    <div class="detail-row"><strong>Dirección</strong><span>Av. del Pan 5, Getafe</span></div>
+                                                                                                                <div class="detail-row"><strong>Producto</strong><span>Galletas con Chips</span></div>
+                                        <div class="detail-row"><strong>Categoría</strong><span>Galletas</span></div>
+                                        <div class="detail-row"><strong>Cantidad</strong><span>10 cajas</span></div>
+                                                                        <div class="detail-row"><strong>Comentarios</strong><span>—</span></div>
+                                    <div class="detail-row"><strong>Estado</strong><span>En revisión</span></div>
+                                    <div class="detail-row"><strong>Fecha</strong><span>27/05/2026 11:00</span></div>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td>26/05/2026</td>
+                            <td>
+                                <strong>Tienda El Despacho</strong><br>
+                                <small style="color:var(--muted)">Marta Gil</small>
+                            </td>
+                            <td>Lazos de Chocolate<br><small style="color:var(--muted)">Chocolate</small></td>
+                            <td>3 cajas</td>
+                            <td>
+                                <!-- Cambiar estado (se guarda al seleccionar) -->
+                                <form method="post" action="solicitudes_admin.html">                                    <input type="hidden" name="accion" value="estado">
+                                    <input type="hidden" name="id" value="3">
+                                    <select name="estado" class="estado-select estado--preparada"
+                                            onchange="this.form.submit()">
+                                                                                    <option value="Pendiente" >Pendiente</option>
+                                                                                    <option value="En revisión" >En revisión</option>
+                                                                                    <option value="Preparada" selected>Preparada</option>
+                                                                                    <option value="Entregada" >Entregada</option>
+                                                                                    <option value="Cancelada" >Cancelada</option>
+                                                                            </select>
+                                </form>
+                            </td>
+                            <td>
+                                <div class="row-actions">
+                                    <button class="btn btn-soft btn-icon" data-modal-open="modalDetalle"
+                                            data-detalle-target="detalle-3">Ver</button>
+                                    <form method="post" action="solicitudes_admin.html"
+                                          data-confirm="¿Eliminar la solicitud de «Tienda El Despacho»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="3">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+
+                                <!-- Detalle (oculto) que se muestra en la ventana modal -->
+                                <div id="detalle-3" hidden>
+                                    <div class="detail-row"><strong>Cliente</strong><span>Tienda El Despacho</span></div>
+                                    <div class="detail-row"><strong>Contacto</strong><span>Marta Gil</span></div>
+                                    <div class="detail-row"><strong>Teléfono</strong><span>600 555 666</span></div>
+                                    <div class="detail-row"><strong>Email</strong><span>marta@ejemplo.com</span></div>
+                                    <div class="detail-row"><strong>Dirección</strong><span>Plaza Centro 3, Leganés</span></div>
+                                                                                                                <div class="detail-row"><strong>Producto</strong><span>Lazos de Chocolate</span></div>
+                                        <div class="detail-row"><strong>Categoría</strong><span>Chocolate</span></div>
+                                        <div class="detail-row"><strong>Cantidad</strong><span>3 cajas</span></div>
+                                                                        <div class="detail-row"><strong>Comentarios</strong><span>Producto para escaparate.</span></div>
+                                    <div class="detail-row"><strong>Estado</strong><span>Preparada</span></div>
+                                    <div class="detail-row"><strong>Fecha</strong><span>26/05/2026 16:20</span></div>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td>20/05/2026</td>
+                            <td>
+                                <strong>Cafetería Central</strong><br>
+                                <small style="color:var(--muted)">Luis Mora</small>
+                            </td>
+                            <td>Oreo Original<br><small style="color:var(--muted)">Oreo</small></td>
+                            <td>8 cajas</td>
+                            <td>
+                                <!-- Cambiar estado (se guarda al seleccionar) -->
+                                <form method="post" action="solicitudes_admin.html">                                    <input type="hidden" name="accion" value="estado">
+                                    <input type="hidden" name="id" value="4">
+                                    <select name="estado" class="estado-select estado--entregada"
+                                            onchange="this.form.submit()">
+                                                                                    <option value="Pendiente" >Pendiente</option>
+                                                                                    <option value="En revisión" >En revisión</option>
+                                                                                    <option value="Preparada" >Preparada</option>
+                                                                                    <option value="Entregada" selected>Entregada</option>
+                                                                                    <option value="Cancelada" >Cancelada</option>
+                                                                            </select>
+                                </form>
+                            </td>
+                            <td>
+                                <div class="row-actions">
+                                    <button class="btn btn-soft btn-icon" data-modal-open="modalDetalle"
+                                            data-detalle-target="detalle-4">Ver</button>
+                                    <form method="post" action="solicitudes_admin.html"
+                                          data-confirm="¿Eliminar la solicitud de «Cafetería Central»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="4">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+
+                                <!-- Detalle (oculto) que se muestra en la ventana modal -->
+                                <div id="detalle-4" hidden>
+                                    <div class="detail-row"><strong>Cliente</strong><span>Cafetería Central</span></div>
+                                    <div class="detail-row"><strong>Contacto</strong><span>Luis Mora</span></div>
+                                    <div class="detail-row"><strong>Teléfono</strong><span>600 777 888</span></div>
+                                    <div class="detail-row"><strong>Email</strong><span>luis@ejemplo.com</span></div>
+                                    <div class="detail-row"><strong>Dirección</strong><span>Gran Vía 50, Madrid</span></div>
+                                                                                                                <div class="detail-row"><strong>Producto</strong><span>Oreo Original</span></div>
+                                        <div class="detail-row"><strong>Categoría</strong><span>Oreo</span></div>
+                                        <div class="detail-row"><strong>Cantidad</strong><span>8 cajas</span></div>
+                                                                        <div class="detail-row"><strong>Comentarios</strong><span>—</span></div>
+                                    <div class="detail-row"><strong>Estado</strong><span>Entregada</span></div>
+                                    <div class="detail-row"><strong>Fecha</strong><span>20/05/2026 10:10</span></div>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td>18/05/2026</td>
+                            <td>
+                                <strong>Supermercado Local</strong><br>
+                                <small style="color:var(--muted)">Sara Vega</small>
+                            </td>
+                            <td>Surtido de Galletas<br><small style="color:var(--muted)">Otros</small></td>
+                            <td>12 cajas</td>
+                            <td>
+                                <!-- Cambiar estado (se guarda al seleccionar) -->
+                                <form method="post" action="solicitudes_admin.html">                                    <input type="hidden" name="accion" value="estado">
+                                    <input type="hidden" name="id" value="5">
+                                    <select name="estado" class="estado-select estado--entregada"
+                                            onchange="this.form.submit()">
+                                                                                    <option value="Pendiente" >Pendiente</option>
+                                                                                    <option value="En revisión" >En revisión</option>
+                                                                                    <option value="Preparada" >Preparada</option>
+                                                                                    <option value="Entregada" selected>Entregada</option>
+                                                                                    <option value="Cancelada" >Cancelada</option>
+                                                                            </select>
+                                </form>
+                            </td>
+                            <td>
+                                <div class="row-actions">
+                                    <button class="btn btn-soft btn-icon" data-modal-open="modalDetalle"
+                                            data-detalle-target="detalle-5">Ver</button>
+                                    <form method="post" action="solicitudes_admin.html"
+                                          data-confirm="¿Eliminar la solicitud de «Supermercado Local»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="5">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+
+                                <!-- Detalle (oculto) que se muestra en la ventana modal -->
+                                <div id="detalle-5" hidden>
+                                    <div class="detail-row"><strong>Cliente</strong><span>Supermercado Local</span></div>
+                                    <div class="detail-row"><strong>Contacto</strong><span>Sara Vega</span></div>
+                                    <div class="detail-row"><strong>Teléfono</strong><span>600 999 000</span></div>
+                                    <div class="detail-row"><strong>Email</strong><span>sara@ejemplo.com</span></div>
+                                    <div class="detail-row"><strong>Dirección</strong><span>Calle Sol 8, Alcorcón</span></div>
+                                                                                                                <div class="detail-row"><strong>Producto</strong><span>Surtido de Galletas</span></div>
+                                        <div class="detail-row"><strong>Categoría</strong><span>Otros</span></div>
+                                        <div class="detail-row"><strong>Cantidad</strong><span>12 cajas</span></div>
+                                                                        <div class="detail-row"><strong>Comentarios</strong><span>Pedido recurrente mensual.</span></div>
+                                    <div class="detail-row"><strong>Estado</strong><span>Entregada</span></div>
+                                    <div class="detail-row"><strong>Fecha</strong><span>18/05/2026 13:45</span></div>
+                                </div>
+                            </td>
+                        </tr>
+                                                </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Ventana modal de detalle -->
+<div class="modal" id="modalDetalle">
+    <div class="modal__card">
+        <div class="modal__head">
+            <h3>Detalle de la solicitud</h3>
+            <button class="modal__close" data-modal-close aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="modal__body" data-modal-fill></div>
+    </div>
+</div>
+
+        </div><!-- /admin-content -->
+    </div><!-- /admin-main -->
+</div><!-- /admin-layout -->
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

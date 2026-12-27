@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Merchandising · PIXELEA.</title>
+<meta name="description" content="Productos personalizables con tu marca, agrupados por lo que hacen. Se pide presupuesto: no hay pago en línea ni precios cerrados.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Manrope[wght].subset.woff2">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-pagina="merch" data-raiz="">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<div class="v-header__sentinel" aria-hidden="true"></div>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<header class="v-header" data-header>
+<div class="l-shell">
+<div class="v-header__bar">
+<a class="v-logo" href="index.html">
+<span class="u-visually-hidden">PIXELEA. Inicio</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</a>
+<nav class="v-nav" aria-label="Principal">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<div class="v-header__actions">
+<div class="v-theme-toggle" role="radiogroup" aria-label="Tema de la interfaz" hidden>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+<span class="v-theme-toggle__thumb" aria-hidden="true"></span>
+</div>
+<p class="u-visually-hidden" role="status" id="v-theme-status"></p>
+<a class="v-btn v-btn--primary v-header__cta" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<button type="button" class="v-btn v-btn--icon v-header__burger" hidden
+data-nav-toggle aria-expanded="false" aria-controls="v-nav-drawer"
+aria-label="Abrir el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+</div>
+</div>
+</div>
+<dialog class="v-nav__drawer" id="v-nav-drawer" aria-label="Menú de navegación">
+<div class="v-nav__drawer-head">
+<span class="v-logo v-logo--drawer" aria-hidden="true">
+<span class="v-logo__text">PIXELEA</span>
+<span class="v-logo__dot"></span>
+</span>
+<button type="button" class="v-btn v-btn--icon" data-nav-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<nav class="v-nav v-nav--drawer" aria-label="Navegación del menú">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<a class="v-btn v-btn--primary v-nav__drawer-cta" href="contacto.html">
+Contar qué necesitas            <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</dialog>
+</header>
+<main id="contenido" tabindex="-1">
+<section class="section merch-head">
+<div class="wrap">
+<nav class="merch-breadcrumb" aria-label="Ruta de navegación">
+<ol class="breadcrumb" role="list">
+<li>
+<a href="index.html">Inicio</a>
+</li>
+<li>
+<span aria-current="page">Merchandising</span>
+</li>
+</ol>
+</nav>
+<p class="label mt-lg">
+<span class="label__dot" aria-hidden="true"></span>
+MERCHANDISING        </p>
+<h1 class="merch-title mt-md" lang="en">
+<span class="merch-title__thin">Your brand.</span>
+<span class="merch-title__bold">Beyond the screen<span class="dot">.</span></span>
+</h1>
+<p class="lead muted measure mt-lg">Lo mismo que hacemos en pantalla, en cosas que se tocan. Eliges el producto, el color, la zona y la técnica, subes tu logo y pides presupuesto.</p>
+<div class="merch-notice mt-xl">
+<p class="merch-notice__title">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+<span>Esto no es una tienda</span>
+</p>
+<p class="merch-notice__text">No hay pago en línea, ni carrito de compra, ni precios cerrados. Montas la solicitud, la envías y te respondemos con un presupuesto: unidades, técnica, plazo e importe, por escrito y con fecha.</p>
+</div>
+</div>
+</section>
+<nav class="section section--tight merch-filterbar" aria-label="Filtrar por familia">
+<div class="wrap">
+<ul class="merch-filter" role="list">
+<li>
+<a class="chip merch-filter__item"
+href="merch.html"
+aria-current="true">Todas</a>
+</li>
+<li>
+<a class="chip merch-filter__item"
+href="merch.html?familia=textile"
+>Textil</a>
+</li>
+<li>
+<a class="chip merch-filter__item"
+href="merch.html?familia=office"
+>Oficina</a>
+</li>
+<li>
+<a class="chip merch-filter__item"
+href="merch.html?familia=drinkware"
+>Bebida</a>
+</li>
+<li>
+<a class="chip merch-filter__item"
+href="merch.html?familia=tech"
+>Tecnología</a>
+</li>
+<li>
+<a class="chip merch-filter__item"
+href="merch.html?familia=events"
+>Eventos</a>
+</li>
+</ul>
+</div>
+</nav>
+<section class="section section--rule" id="textile" aria-labelledby="fam-textile">
+<div class="wrap merch-family">
+<div class="merch-family__rail">
+<h2 class="label" id="fam-textile">
+<span class="label__dot" aria-hidden="true"></span>
+TEXTIL                    </h2>
+<p class="merch-family__phrase mt-md">Lo que se lleva puesto.</p>
+<p class="micro faint mt-sm">Camisetas, sudaderas, polos y gorras para vestir al equipo o para repartir en un evento. Las tallas y los colores dependen de la referencia y se cierran en el presupuesto.</p>
+</div>
+<div class="merch-showcase reveal">
+<article class="merch-piece merch-piece--lead">
+<div class="merch-piece__art">
+<svg class="merch-shape merch-shape--lead"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M160 88 C160 120 240 120 240 88 L280 88 L318 112 L332 172 L292 190 L292 340 L108 340 L108 190 L68 172 L82 112 L120 88 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M160 88 C160 120 240 120 240 88" />
+<path d="M108 190 L108 340" />
+<path d="M292 190 L292 340" />
+</g>
+</svg>
+</div>
+<h3 class="merch-piece__name">
+<a class="merch-piece__link" href="merch/camiseta.html">Camiseta</a>
+</h3>
+<p class="merch-piece__note">La pieza que más se pide y la que peor perdona una técnica mal elegida.</p>
+<p class="merch-piece__colors">
+<span class="merch-piece__colors-label">Colores</span>
+<span>Negro, Blanco, Gris jaspeado, Azul marino</span>
+</p>
+</article>
+<article class="merch-piece">
+<div class="merch-piece__art">
+<svg class="merch-shape merch-shape--small"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M160 88 C160 120 240 120 240 88 L280 88 L318 112 L332 172 L292 190 L292 340 L108 340 L108 190 L68 172 L82 112 L120 88 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M160 88 C160 120 240 120 240 88" />
+<path d="M108 190 L108 340" />
+<path d="M292 190 L292 340" />
+</g>
+</svg>
+</div>
+<h3 class="merch-piece__name">
+<a class="merch-piece__link" href="merch/sudadera.html">Sudadera con capucha</a>
+</h3>
+<p class="merch-piece__note">Pieza gruesa: el bordado luce y el vinilo pequeño no.</p>
+</article>
+<article class="merch-piece">
+<div class="merch-piece__art">
+<svg class="merch-shape merch-shape--small"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M160 88 C160 120 240 120 240 88 L280 88 L318 112 L332 172 L292 190 L292 340 L108 340 L108 190 L68 172 L82 112 L120 88 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M160 88 C160 120 240 120 240 88" />
+<path d="M108 190 L108 340" />
+<path d="M292 190 L292 340" />
+</g>
+</svg>
+</div>
+<h3 class="merch-piece__name">
+<a class="merch-piece__link" href="merch/polo.html">Polo</a>
+</h3>
+<p class="merch-piece__note">Cuando la camiseta se queda corta de formalidad.</p>
+</article>
+<article class="merch-piece">
+<div class="merch-piece__art">
+<svg class="merch-shape merch-shape--small"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M92 242 C92 138 308 138 308 242 Z" />
+<path d="M92 242 C66 248 58 280 96 290 L214 290 C242 290 250 252 238 242 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M200 140 L200 242" />
+<path d="M148 152 C176 200 176 210 176 242" />
+<path d="M252 152 C224 200 224 210 224 242" />
+</g>
+</svg>
+</div>
+<h3 class="merch-piece__name">
+<a class="merch-piece__link" href="merch/gorra.html">Gorra</a>
+</h3>
+<p class="merch-piece__note">Superficie curva y pequeña: el arte se rehace casi siempre.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section section--rule" id="office" aria-labelledby="fam-office">
+<div class="wrap merch-family">
+<div class="merch-family__rail">
+<h2 class="label" id="fam-office">
+<span class="label__dot" aria-hidden="true"></span>
+OFICINA                    </h2>
+<p class="merch-family__phrase mt-md">Lo que se queda encima de la mesa.</p>
+<p class="micro faint mt-sm">Bolígrafos, libretas, carpetas y organización de escritorio. Marcaje pequeño y a la vista todos los días, que es donde mejor funciona una marca.</p>
+</div>
+<ul class="merch-rows reveal" role="list">
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/boligrafo.html">Bolígrafo</a>
+</h3>
+<p class="merch-rows__note">Área minúscula: el logo se reduce a lo esencial.</p>
+<p class="merch-rows__material">Cuerpo de plástico o de metal según la referencia. Tinta azul o negra.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/libreta.html">Libreta A5</a>
+</h3>
+<p class="merch-rows__note">Tapa dura o blanda, y la goma también se elige.</p>
+<p class="merch-rows__material">Tapa de cartón forrado en símil piel o en tela, con papel offset en el interior.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/cuaderno.html">Cuaderno A4</a>
+</h3>
+<p class="merch-rows__note">Formato grande: cabe una portada entera, no solo un logo.</p>
+<p class="merch-rows__material">Tapa de cartón impreso o de polipropileno, con espiral metálica.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/calendario.html">Calendario de sobremesa</a>
+</h3>
+<p class="merch-rows__note">Se queda a la vista los doce meses, que es lo que lo hace útil.</p>
+<p class="merch-rows__material">Cartulina impresa. El número de hojas y el acabado se definen con el arte.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/organizador-escritorio.html">Organizador de escritorio</a>
+</h3>
+<p class="merch-rows__note">Se toca todos los días y se graba una sola vez.</p>
+<p class="merch-rows__material">Madera, bambú o plástico reciclado según la referencia.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/carpeta.html">Carpeta</a>
+</h3>
+<p class="merch-rows__note">Va con quien la lleva a una reunión: se ve de lejos y cerrada.</p>
+<p class="merch-rows__material">Cartón impreso, cartulina plastificada o símil piel.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/portadocumentos.html">Portadocumentos A4</a>
+</h3>
+<p class="merch-rows__note">Marca en seco sobre la tapa: se nota más al tacto que a la vista.</p>
+<p class="merch-rows__material">Símil piel o poliéster, con cremallera perimetral.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/estuche.html">Estuche</a>
+</h3>
+<p class="merch-rows__note">Pequeño y cosido: el área útil es la cara delantera y poco más.</p>
+<p class="merch-rows__material">Poliéster, lona de algodón o material reciclado según la referencia.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+</ul>
+</div>
+</section>
+<section class="section section--rule" id="drinkware" aria-labelledby="fam-drinkware">
+<div class="wrap merch-family">
+<div class="merch-family__rail">
+<h2 class="label" id="fam-drinkware">
+<span class="label__dot" aria-hidden="true"></span>
+BEBIDA                    </h2>
+<p class="merch-family__phrase mt-md">Lo que más se usa y lo que más se ve.</p>
+<p class="micro faint mt-sm">Botellas térmicas, termos, tazas y vasos de viaje. Cada material admite una técnica distinta, y el comportamiento en lavavajillas se confirma con la ficha del fabricante antes de cerrar nada.</p>
+</div>
+<ul class="merch-samples reveal" role="list">
+<li class="merch-sample">
+<div class="merch-sample__art">
+<svg class="merch-shape merch-shape--sample"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M168 96 L232 96 L232 134 C266 152 266 182 266 202 L266 312 C266 324 256 332 246 332 L154 332 C144 332 134 324 134 312 L134 202 C134 182 134 152 168 134 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M166 68 L234 68 L234 98 L166 98 Z" />
+<path d="M134 214 L266 214" />
+</g>
+</svg>
+</div>
+<h3 class="merch-sample__name">
+<a class="merch-sample__link" href="merch/botella-termica.html">Botella térmica</a>
+</h3>
+<p class="merch-sample__material">Acero inoxidable de doble pared con aislamiento al vacío. Acabado mate o brillante.</p>
+<p class="merch-sample__note">Superficie curva y metálica: el grabado no lleva color.</p>
+</li>
+<li class="merch-sample">
+<div class="merch-sample__art">
+<svg class="merch-shape merch-shape--sample"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M168 96 L232 96 L232 134 C266 152 266 182 266 202 L266 312 C266 324 256 332 246 332 L154 332 C144 332 134 324 134 312 L134 202 C134 182 134 152 168 134 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M166 68 L234 68 L234 98 L166 98 Z" />
+<path d="M134 214 L266 214" />
+</g>
+</svg>
+</div>
+<h3 class="merch-sample__name">
+<a class="merch-sample__link" href="merch/termo.html">Termo</a>
+</h3>
+<p class="merch-sample__material">Acero inoxidable de doble pared, con junta de silicona en el tapón.</p>
+<p class="merch-sample__note">Se lleva a todas partes y dura años; el marcaje tiene que durar igual.</p>
+</li>
+<li class="merch-sample">
+<div class="merch-sample__art">
+<svg class="merch-shape merch-shape--sample"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M110 142 C110 133 117 128 126 128 L246 128 C255 128 260 133 260 142 L260 288 C260 297 255 302 246 302 L126 302 C117 302 110 297 110 288 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M260 168 C322 168 322 262 260 262" />
+<path d="M110 148 L260 148" />
+</g>
+</svg>
+</div>
+<h3 class="merch-sample__name">
+<a class="merch-sample__link" href="merch/taza.html">Taza</a>
+</h3>
+<p class="merch-sample__material">Cerámica esmaltada. El comportamiento en lavavajillas depende de la técnica de marcaje y se comprueba antes de producir.</p>
+<p class="merch-sample__note">Se mira de cerca todas las mañanas.</p>
+</li>
+<li class="merch-sample">
+<div class="merch-sample__art">
+<svg class="merch-shape merch-shape--sample"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M168 96 L232 96 L232 134 C266 152 266 182 266 202 L266 312 C266 324 256 332 246 332 L154 332 C144 332 134 324 134 312 L134 202 C134 182 134 152 168 134 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M166 68 L234 68 L234 98 L166 98 Z" />
+<path d="M134 214 L266 214" />
+</g>
+</svg>
+</div>
+<h3 class="merch-sample__name">
+<a class="merch-sample__link" href="merch/travel-mug.html">Vaso térmico de viaje</a>
+</h3>
+<p class="merch-sample__material">Acero inoxidable o polipropileno con interior aislante.</p>
+<p class="merch-sample__note">Cuerpo cónico: el arte se adapta a la curva antes de producir.</p>
+</li>
+<li class="merch-sample">
+<div class="merch-sample__art">
+<svg class="merch-shape merch-shape--sample"
+viewBox="0 0 400 400"
+aria-hidden="true" focusable="false">
+<g class="merch-shape__body">
+<path d="M168 96 L232 96 L232 134 C266 152 266 182 266 202 L266 312 C266 324 256 332 246 332 L154 332 C144 332 134 324 134 312 L134 202 C134 182 134 152 168 134 Z" />
+</g>
+<g class="merch-shape__lines">
+<path d="M166 68 L234 68 L234 98 L166 98 Z" />
+<path d="M134 214 L266 214" />
+</g>
+</svg>
+</div>
+<h3 class="merch-sample__name">
+<a class="merch-sample__link" href="merch/botella-deportiva.html">Botella deportiva</a>
+</h3>
+<p class="merch-sample__material">Tritán o polipropileno sin BPA según la referencia.</p>
+<p class="merch-sample__note">Color plano sobre plástico claro: aquí manda el contraste, no el detalle.</p>
+</li>
+</ul>
+</div>
+</section>
+<section class="section section--rule" id="tech" aria-labelledby="fam-tech">
+<div class="wrap merch-family">
+<div class="merch-family__rail">
+<h2 class="label" id="fam-tech">
+<span class="label__dot" aria-hidden="true"></span>
+TECNOLOGÍA                    </h2>
+<p class="merch-family__phrase mt-md">Escritorio y accesorios de carga.</p>
+<p class="micro faint mt-sm">Memorias, baterías, cargadores y alfombrillas. La capacidad real, las certificaciones y el etiquetado obligatorio se comprueban con la referencia delante, no con el catálogo.</p>
+</div>
+<ul class="merch-rows reveal" role="list">
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/memoria-usb.html">Memoria USB</a>
+</h3>
+<p class="merch-rows__note">Área diminuta y dos caras: casi siempre entra solo el símbolo.</p>
+<p class="merch-rows__material">Carcasa de plástico, metal, madera o bambú según la referencia.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/bateria-externa.html">Batería externa</a>
+</h3>
+<p class="merch-rows__note">Cara plana y lisa: de lo poco de esta página donde el logo sale exacto.</p>
+<p class="merch-rows__material">Carcasa de aluminio o de plástico, con celdas de litio.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/cargador-inalambrico.html">Cargador inalámbrico</a>
+</h3>
+<p class="merch-rows__note">Un círculo y nada más: el arte se recompone para que quepa centrado.</p>
+<p class="merch-rows__material">Plástico ABS con superficie de silicona, corcho o símil piel.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/alfombrilla-raton.html">Alfombrilla de ratón</a>
+</h3>
+<p class="merch-rows__note">La superficie que alguien mira ocho horas sin darse cuenta.</p>
+<p class="merch-rows__material">Superficie de tela sobre base de caucho.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="merch-rows__item">
+<h3 class="merch-rows__name">
+<a class="merch-rows__link" href="merch/alfombrilla-escritorio.html">Alfombrilla de escritorio</a>
+</h3>
+<p class="merch-rows__note">Superficie plana y grande: cabe una composición entera.</p>
+<p class="merch-rows__material">Tela sobre caucho, o símil piel con canto cosido.</p>
+<span class="merch-rows__arrow" aria-hidden="true">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+</ul>
+</div>
+</section>
+<section class="section section--black merch-band" id="events" aria-labelledby="fam-events">
+<div class="wrap merch-family">
+<div class="merch-family__rail">
+<h2 class="merch-band__rail" id="fam-events">
+<span class="merch-band__dot" aria-hidden="true"></span>
+EVENTOS                    </h2>
+<p class="merch-family__phrase merch-band__phrase mt-md">Para repartir el día del evento.</p>
+<p class="merch-band__intro mt-sm">Acreditaciones, lanyards, bolsas, pins y paraguas. Son cantidades altas y fechas fijas: conviene cerrarlos con margen.</p>
+</div>
+<div class="merch-band__body reveal">
+<ul class="merch-band__list" role="list">
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/lanyard.html">Lanyard</a>
+</h3>
+<p class="merch-band__note">Se lee de lejos y se repite cada pocos centímetros.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/pin.html">Pin de solapa</a>
+</h3>
+<p class="merch-band__note">Redondo y pequeño: no hay esquinas donde esconder nada.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/pulsera.html">Pulsera</a>
+</h3>
+<p class="merch-band__note">Se pone el día del evento y se sigue llevando la semana siguiente.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/acreditacion.html">Acreditación</a>
+</h3>
+<p class="merch-band__note">La lleva todo el mundo colgada: es el cartel más repetido del evento.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/bolsa-tote.html">Bolsa tote</a>
+</h3>
+<p class="merch-band__note">Se sigue usando después del evento, que es de lo que se trata.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/paraguas.html">Paraguas</a>
+</h3>
+<p class="merch-band__note">Se abre en la calle, que es donde la marca se ve sin pedir permiso.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/mochila.html">Mochila</a>
+</h3>
+<p class="merch-band__note">La pieza más cara del reparto y la que más tiempo dura.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/llavero.html">Llavero</a>
+</h3>
+<p class="merch-band__note">Va con las llaves: se toca a diario y casi nunca se pierde de vista.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/pegatinas.html">Pegatinas</a>
+</h3>
+<p class="merch-band__note">Cierra el paquete y ya es marca.</p>
+</li>
+<li class="merch-band__item">
+<h3 class="merch-band__name">
+<a class="merch-band__link" href="merch/tarjetas.html">Tarjetas de visita</a>
+</h3>
+<p class="merch-band__note">Se dan en mano y se guardan: es la pieza que más veces vuelve a mirarse.</p>
+</li>
+</ul>
+<p class="merch-band__foot">LA FECHA MANDA · SE CONFIRMA EN EL PRESUPUESTO</p>
+</div>
+</div>
+</section>
+<section class="section section--rule">
+<div class="wrap wrap--narrow merch-close reveal">
+<h2 class="merch-close__title">Elige uno y empieza por el logo</h2>
+<p class="lead muted mt-md">
+En cada ficha eliges color, talla, cantidad, zona y técnica, subes tu
+logo y ves dónde queda. Después lo añades al presupuesto y lo envías
+todo junto: merchandising, servicios y lo que tengas en el Builder,
+en una sola solicitud.
+</p>
+<div class="cluster cluster--md mt-xl">
+<a class="btn btn--ghost btn--lg" href="presupuesto.html">
+Ver el presupuesto
+</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="v-footer">
+<div class="l-shell">
+<div class="v-footer__cta">
+<p class="v-label v-label--accent">
+<span class="v-label__dot" aria-hidden="true"></span>Siguiente paso
+</p>
+<h2 class="v-footer__huge" lang="en">Ready to build something valid<span class="v-footer__mark">?</span></h2>
+<p class="v-footer__claim">Diseñamos. Construimos. Probamos. Validamos.</p>
+<p class="v-footer__lead">
+Cada proyecto pasa una revisión técnica y de seguridad antes de la
+entrega, con su alcance, su fecha, su responsable, su resultado y su
+caducidad por escrito.
+</p>
+<p class="v-footer__actions">
+<a class="v-btn v-btn--primary" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<nav class="v-footer__cols" aria-label="Pie">
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-0">Servicios</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-0">
+<li><a class="v-footer__link" href="servicios/accesibilidad-web.html">Accesibilidad web</a></li>
+<li><a class="v-footer__link" href="servicios/seguridad-web.html">Seguridad web</a></li>
+<li><a class="v-footer__link" href="servicios/auditoria-web.html">Auditoría web</a></li>
+<li><a class="v-footer__link" href="servicios/validacion-web.html">Validación</a></li>
+<li><a class="v-footer__link" href="servicios.html">Ver los doce</a></li>
+</ul>
+</div>
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-1">Estudio</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-1">
+<li><a class="v-footer__link" href="metodo.html">El método PIXELEA</a></li>
+<li><a class="v-footer__link" href="estudio.html">El estudio</a></li>
+<li><a class="v-footer__link" href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+<hr class="v-footer__rule">
+<div class="v-footer__meta">
+<p class="v-footer__legal">
+<span class="v-logo v-logo--footer">
+<span class="u-visually-hidden">PIXELEA.</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</span>
+<span class="v-footer__copy">&copy; 2026 · Diseño, desarrollo y validación web</span>
+</p>
+<ul class="v-footer__legal-links">
+<li><a class="v-footer__link" href="legal/aviso-legal.html">Aviso legal</a></li>
+<li><a class="v-footer__link" href="legal/privacidad.html">Privacidad</a></li>
+<li><a class="v-footer__link" href="legal/cookies.html">Cookies</a></li>
+<li><a class="v-footer__link" href="legal/condiciones.html">Condiciones</a></li>
+</ul>
+</div>
+<p class="v-footer__wordmark" aria-hidden="true">PIXELEA<span class="v-footer__wordmark-dot">.</span></p>
+</div>
+</footer>
+<aside class="v-cookies l-cookies no-print"
+id="v-cookies"
+aria-labelledby="v-cookies-title"
+data-cookie-panel
+data-cookie-banner
+data-cookie-version="2"
+hidden>
+<div class="v-cookies__panel card stack">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>Cookies
+</p>
+<h2 class="card__title" id="v-cookies-title">
+Aquí solo hay cookies técnicas
+</h2>
+<p class="card__text">
+Guardamos lo imprescindible en tu navegador: la sesión, el tema que
+elijas y, si montas un presupuesto, lo que has añadido. Todo es técnico
+y está exento de consentimiento, así que <strong>no te pedimos
+ninguno</strong>. No hay analítica, ni publicidad, ni seguimiento entre
+sitios.
+</p>
+<ul class="cluster" role="list">
+<li>
+<span class="chip">
+<span class="mono">pixelea_sid</span>
+<span class="micro faint">Sesión</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cookies</span>
+<span class="micro faint">Tu decisión sobre este aviso</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_theme</span>
+<span class="micro faint">Tema claro u oscuro</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cart</span>
+<span class="micro faint">Presupuesto, si lo montas</span>
+</span>
+</li>
+</ul>
+<form class="cluster cluster--md"
+method="post"
+action="cookies"
+data-cookie-form>
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--primary" name="decision" value="acknowledge">
+Entendido, ocultar el aviso
+</button>
+<a class="btn btn--ghost" href="legal/cookies.html">
+Leer la política            </a>
+</form>
+<p class="micro faint">
+Si algún día añadimos medición de uso, este aviso volverá a salir para
+preguntártelo.
+</p>
+<p class="sr-only" role="status" data-cookie-status></p>
+<div class="alert alert--danger" data-cookie-error hidden>
+<span class="alert__icon">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+</span>
+<span data-cookie-error-text>
+No se ha podido guardar tu decisión. Comprueba la conexión y vuelve a
+pulsar el botón.
+</span>
+</div>
+</div>
+</aside>
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script type="module" src="assets/js/modules/cookies.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/modules/nav.js"></script>
+</body>
+</html>

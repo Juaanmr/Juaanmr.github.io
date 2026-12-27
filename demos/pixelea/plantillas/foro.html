@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Plantilla Foro · PIXELEA.</title>
+<meta name="description" content="Portada seria, presentación del despacho, áreas de trabajo, equipo con colegiación y preguntas frecuentes sobre honorarios y plazos. Pensada para despachos de abogados, asesorías y notarías.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/Manrope[wght].subset.woff2">
+<link rel="stylesheet" href="../assets/css/app.css">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>.tpl-demo[data-template="foro"]{--tpl-brand:#1F2A44;--tpl-accent:#B08A4A;--tpl-paper:#F5F3EF;--tpl-ink:#191713}</style>
+</head>
+<body data-pagina="plantillas/foro" data-raiz="../">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<div class="v-header__sentinel" aria-hidden="true"></div>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<header class="v-header" data-header>
+<div class="l-shell">
+<div class="v-header__bar">
+<a class="v-logo" href="../index.html">
+<span class="u-visually-hidden">PIXELEA. Inicio</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</a>
+<nav class="v-nav" aria-label="Principal">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="../servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<div class="v-header__actions">
+<div class="v-theme-toggle" role="radiogroup" aria-label="Tema de la interfaz" hidden>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+<span class="v-theme-toggle__thumb" aria-hidden="true"></span>
+</div>
+<p class="u-visually-hidden" role="status" id="v-theme-status"></p>
+<a class="v-btn v-btn--primary v-header__cta" href="../contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<button type="button" class="v-btn v-btn--icon v-header__burger" hidden
+data-nav-toggle aria-expanded="false" aria-controls="v-nav-drawer"
+aria-label="Abrir el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+</div>
+</div>
+</div>
+<dialog class="v-nav__drawer" id="v-nav-drawer" aria-label="Menú de navegación">
+<div class="v-nav__drawer-head">
+<span class="v-logo v-logo--drawer" aria-hidden="true">
+<span class="v-logo__text">PIXELEA</span>
+<span class="v-logo__dot"></span>
+</span>
+<button type="button" class="v-btn v-btn--icon" data-nav-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<nav class="v-nav v-nav--drawer" aria-label="Navegación del menú">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="../servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="../contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<a class="v-btn v-btn--primary v-nav__drawer-cta" href="../contacto.html">
+Contar qué necesitas            <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</dialog>
+</header>
+<main id="contenido" tabindex="-1">
+<section class="section tpl-head">
+<div class="wrap">
+<nav class="tpl-breadcrumb" aria-label="Ruta de navegación">
+<ol class="breadcrumb" role="list">
+<li>
+<a href="../index.html">Inicio</a>
+</li>
+<li>
+<a href="../plantillas.html">Plantillas</a>
+</li>
+<li>
+<span aria-current="page">Foro</span>
+</li>
+</ol>
+</nav>
+<p class="label mt-lg">
+<span class="label__dot" aria-hidden="true"></span>
+Abogados · Clásico        </p>
+<h1 class="tpl-name mt-md">Foro<span class="dot">.</span></h1>
+<p class="lead measure mt-md">Despacho sobrio: áreas, equipo y honorarios claros.</p>
+<p class="muted measure mt-md">Portada seria, presentación del despacho, áreas de trabajo, equipo con colegiación y preguntas frecuentes sobre honorarios y plazos. Pensada para despachos de abogados, asesorías y notarías.</p>
+<div class="cluster cluster--md mt-xl">
+<a class="btn btn--primary btn--lg" href="../builder/foro.html">
+Probar esta web
+<svg class="v-icon btn__arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<a class="btn btn--ghost btn--lg" href="../vista/foro.html">
+Abrir la demo a pantalla completa
+</a>
+</div>
+</div>
+</section>
+<section class="section section--rule" aria-labelledby="demo">
+<div class="wrap">
+<h2 class="label" id="demo">
+<span class="label__dot" aria-hidden="true"></span>
+LA DEMO
+</h2>
+<figure class="tpl-stage mt-lg reveal">
+<div class="tpl-demo tpl-demo--big" data-template="foro"
+data-mock="centrado" aria-hidden="true">
+<div class="tpl-demo__chrome">
+<span class="tpl-demo__dot"></span>
+<span class="tpl-demo__dot"></span>
+<span class="tpl-demo__dot"></span>
+<span class="tpl-demo__url">foro.es</span>
+</div>
+<div class="tpl-demo__page">
+<div class="tpl-demo__nav">
+<span class="tpl-demo__brand">Foro Abogados</span>
+<span class="tpl-demo__links">
+<span>Inicio</span>
+<span>Áreas</span>
+<span>Contacto</span>
+</span>
+</div>
+<div class="tpl-demo__hero">
+<p class="tpl-demo__eyebrow">Despacho de abogados · Bilbao</p>
+<p class="tpl-demo__h1">Primero te decimos si tienes caso. Después, cuánto cuesta.</p>
+<p class="tpl-demo__lead">Una hora de consulta para revisar la documentación y explicarte las opciones reales, con sus plazos y sus riesgos.</p>
+<p class="tpl-demo__cta">Pedir consulta</p>
+</div>
+<div class="tpl-demo__cards">
+<span class="tpl-demo__card">Civil y familia</span>
+<span class="tpl-demo__card">Mercantil</span>
+<span class="tpl-demo__card">Laboral</span>
+</div>
+<p class="tpl-demo__foot">Derecho civil, mercantil y laboral.</p>
+</div>
+</div>
+<figcaption class="tpl-stage__caption measure mt-md">Composición esquemática con el contenido, los colores y la tipografía reales de la plantilla. No es una captura de pantalla: sirve para ver el tono y el reparto, no para juzgar el detalle. Lo que sí es real es lo que verás al pulsar «Probar esta web».</figcaption>
+</figure>
+</div>
+</section>
+<section class="section section--rule" aria-labelledby="que-trae">
+<div class="wrap split-70">
+<div class="reveal">
+<h2 class="tpl-block__title" id="que-trae">Qué trae puesto</h2>
+<p class="muted measure mt-md">
+Estas páginas y estas secciones vienen ya montadas y con contenido de ejemplo
+escrito a mano, no con relleno de imprenta. Todo se cambia después: los textos,
+los colores, la tipografía y qué secciones se quedan.
+</p>
+<ol class="tpl-pages mt-lg" role="list">
+<li class="tpl-pages__item">
+<span class="tpl-pages__name">Inicio</span>
+<span class="tpl-pages__blocks">
+5                            secciones                        </span>
+</li>
+<li class="tpl-pages__item">
+<span class="tpl-pages__name">Áreas</span>
+<span class="tpl-pages__blocks">
+2                            secciones                        </span>
+</li>
+<li class="tpl-pages__item">
+<span class="tpl-pages__name">Contacto</span>
+<span class="tpl-pages__blocks">
+2                            secciones                        </span>
+</li>
+</ol>
+<p class="tpl-blocktypes mt-lg">
+<span class="tpl-blocktypes__label">Tipos de sección:</span>
+Portada · Quiénes somos · Servicios · Equipo · Llamada a la acción · Preguntas frecuentes · Contacto · Horario                </p>
+</div>
+<aside class="tpl-side reveal" aria-labelledby="caracteristicas">
+<h2 class="tpl-side__title" id="caracteristicas">CARACTERÍSTICAS</h2>
+<ul class="tpl-features" role="list">
+<li class="tpl-features__item">
+<span class="tpl-features__mark" aria-hidden="true">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+</span>
+<span>Áreas de trabajo</span>
+</li>
+<li class="tpl-features__item">
+<span class="tpl-features__mark" aria-hidden="true">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+</span>
+<span>Equipo con número de colegiado</span>
+</li>
+<li class="tpl-features__item">
+<span class="tpl-features__mark" aria-hidden="true">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+</span>
+<span>Preguntas sobre honorarios</span>
+</li>
+<li class="tpl-features__item">
+<span class="tpl-features__mark" aria-hidden="true">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+</span>
+<span>Primera consulta acotada</span>
+</li>
+<li class="tpl-features__item">
+<span class="tpl-features__mark" aria-hidden="true">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+</span>
+<span>Horario y contacto</span>
+</li>
+</ul>
+<p class="tpl-side__note">Tema claro y oscuro de serie</p>
+</aside>
+</div>
+</section>
+<section class="section section--rule" aria-labelledby="como">
+<div class="wrap">
+<h2 class="label" id="como">
+<span class="label__dot" aria-hidden="true"></span>
+CÓMO SE PRUEBA
+</h2>
+<ol class="tpl-steps mt-lg" role="list">
+<li class="tpl-steps__item reveal">
+<span class="tpl-steps__n">01</span>
+<h3 class="tpl-steps__title">Eliges plantilla</h3>
+<p class="tpl-steps__text">Nueve presets terminados. Cada uno trae sus páginas, su tipografía y su paleta; todo eso se puede cambiar después.</p>
+</li>
+<li class="tpl-steps__item reveal">
+<span class="tpl-steps__n">02</span>
+<h3 class="tpl-steps__title">Escribes encima</h3>
+<p class="tpl-steps__text">Cinco pasos: contenido, marca, colores y tipografía, imágenes y revisión. La vista previa cambia mientras escribes.</p>
+</li>
+<li class="tpl-steps__item reveal">
+<span class="tpl-steps__n">03</span>
+<h3 class="tpl-steps__title">Guardas y decides</h3>
+<p class="tpl-steps__text">El borrador se guarda con un enlace propio. Puedes enseñárselo a quien tú decidas y pedir presupuesto cuando quieras.</p>
+</li>
+</ol>
+<div class="disclaim mt-xl">
+<p class="disclaim__title">Probar no cuesta nada, y no compromete a nada</p>
+<p class="tpl-notice__text">Se abre el configurador, escribes tu contenido y lo ves cambiar. Lo que montes se guarda como borrador tuyo, con su propio enlace. No hay pago, no se publica en ningún dominio y no se envía a nadie hasta que tú lo compartes o pides presupuesto.</p>
+</div>
+<div class="cluster cluster--md mt-xl">
+<a class="btn btn--primary btn--lg" href="../builder/foro.html">
+Probar Foro                    <svg class="v-icon btn__arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<a class="btn btn--ghost btn--lg" href="../plantillas.html">Ver las nueve</a>
+</div>
+</div>
+</section>
+<section class="section section--rule" aria-labelledby="otras">
+<div class="wrap">
+<h2 class="label" id="otras">
+<span class="label__dot" aria-hidden="true"></span>
+LAS OTRAS OCHO
+</h2>
+<ul class="tpl-others mt-lg" role="list">
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="meridiano.html">Meridiano</a>
+<span class="tpl-others__note">Corporativa · Editorial</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="serena.html">Serena</a>
+<span class="tpl-others__note">Clínica · Suave</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="brasa.html">Brasa</a>
+<span class="tpl-others__note">Restaurante · Cálido</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="llave.html">Llave</a>
+<span class="tpl-others__note">Inmobiliaria · Minimalista</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="solera.html">Solera</a>
+<span class="tpl-others__note">Construcción · Rotundo</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="aula.html">Aula</a>
+<span class="tpl-others__note">Formación · Editorial</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="nacar.html">Nácar</a>
+<span class="tpl-others__note">Belleza · Suave</span>
+</li>
+<li class="tpl-others__item">
+<a class="tpl-others__link" href="vector.html">Vector</a>
+<span class="tpl-others__note">Tecnología · Técnico</span>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<footer class="v-footer">
+<div class="l-shell">
+<div class="v-footer__cta">
+<p class="v-label v-label--accent">
+<span class="v-label__dot" aria-hidden="true"></span>Siguiente paso
+</p>
+<h2 class="v-footer__huge" lang="en">Ready to build something valid<span class="v-footer__mark">?</span></h2>
+<p class="v-footer__claim">Diseñamos. Construimos. Probamos. Validamos.</p>
+<p class="v-footer__lead">
+Cada proyecto pasa una revisión técnica y de seguridad antes de la
+entrega, con su alcance, su fecha, su responsable, su resultado y su
+caducidad por escrito.
+</p>
+<p class="v-footer__actions">
+<a class="v-btn v-btn--primary" href="../contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<nav class="v-footer__cols" aria-label="Pie">
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-0">Servicios</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-0">
+<li><a class="v-footer__link" href="../servicios/accesibilidad-web.html">Accesibilidad web</a></li>
+<li><a class="v-footer__link" href="../servicios/seguridad-web.html">Seguridad web</a></li>
+<li><a class="v-footer__link" href="../servicios/auditoria-web.html">Auditoría web</a></li>
+<li><a class="v-footer__link" href="../servicios/validacion-web.html">Validación</a></li>
+<li><a class="v-footer__link" href="../servicios.html">Ver los doce</a></li>
+</ul>
+</div>
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-1">Estudio</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-1">
+<li><a class="v-footer__link" href="../metodo.html">El método PIXELEA</a></li>
+<li><a class="v-footer__link" href="../estudio.html">El estudio</a></li>
+<li><a class="v-footer__link" href="../contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+<hr class="v-footer__rule">
+<div class="v-footer__meta">
+<p class="v-footer__legal">
+<span class="v-logo v-logo--footer">
+<span class="u-visually-hidden">PIXELEA.</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</span>
+<span class="v-footer__copy">&copy; 2026 · Diseño, desarrollo y validación web</span>
+</p>
+<ul class="v-footer__legal-links">
+<li><a class="v-footer__link" href="../legal/aviso-legal.html">Aviso legal</a></li>
+<li><a class="v-footer__link" href="../legal/privacidad.html">Privacidad</a></li>
+<li><a class="v-footer__link" href="../legal/cookies.html">Cookies</a></li>
+<li><a class="v-footer__link" href="../legal/condiciones.html">Condiciones</a></li>
+</ul>
+</div>
+<p class="v-footer__wordmark" aria-hidden="true">PIXELEA<span class="v-footer__wordmark-dot">.</span></p>
+</div>
+</footer>
+<aside class="v-cookies l-cookies no-print"
+id="v-cookies"
+aria-labelledby="v-cookies-title"
+data-cookie-panel
+data-cookie-banner
+data-cookie-version="2"
+hidden>
+<div class="v-cookies__panel card stack">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>Cookies
+</p>
+<h2 class="card__title" id="v-cookies-title">
+Aquí solo hay cookies técnicas
+</h2>
+<p class="card__text">
+Guardamos lo imprescindible en tu navegador: la sesión, el tema que
+elijas y, si montas un presupuesto, lo que has añadido. Todo es técnico
+y está exento de consentimiento, así que <strong>no te pedimos
+ninguno</strong>. No hay analítica, ni publicidad, ni seguimiento entre
+sitios.
+</p>
+<ul class="cluster" role="list">
+<li>
+<span class="chip">
+<span class="mono">pixelea_sid</span>
+<span class="micro faint">Sesión</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cookies</span>
+<span class="micro faint">Tu decisión sobre este aviso</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_theme</span>
+<span class="micro faint">Tema claro u oscuro</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cart</span>
+<span class="micro faint">Presupuesto, si lo montas</span>
+</span>
+</li>
+</ul>
+<form class="cluster cluster--md"
+method="post"
+action="cookies"
+data-cookie-form>
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--primary" name="decision" value="acknowledge">
+Entendido, ocultar el aviso
+</button>
+<a class="btn btn--ghost" href="../legal/cookies.html">
+Leer la política            </a>
+</form>
+<p class="micro faint">
+Si algún día añadimos medición de uso, este aviso volverá a salir para
+preguntártelo.
+</p>
+<p class="sr-only" role="status" data-cookie-status></p>
+<div class="alert alert--danger" data-cookie-error hidden>
+<span class="alert__icon">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+</span>
+<span data-cookie-error-text>
+No se ha podido guardar tu decisión. Comprueba la conexión y vuelve a
+pulsar el botón.
+</span>
+</div>
+</div>
+</aside>
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script type="module" src="../assets/js/modules/cookies.js"></script>
+<script type="module" src="../assets/js/app.js"></script>
+<script type="module" src="../assets/js/modules/nav.js"></script>
+</body>
+</html>

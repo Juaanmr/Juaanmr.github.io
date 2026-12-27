@@ -1,0 +1,1600 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Borrador BOR-37100594 · Panel · PIXELEA.</title>
+<meta name="referrer" content="same-origin">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="stylesheet" href="../../../assets/css/app.css">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+</head>
+<body data-pagina="admin/builder/borradores/4" data-raiz="../../../" class="a-body">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<div class="l-admin">
+<div class="l-admin__side">
+<a class="a-brand" href="../../../index.html">
+<span class="u-visually-hidden">PIXELEA. Ir al sitio público</span>
+<span class="a-brand__text" aria-hidden="true">PIXELEA</span>
+<span class="a-brand__dot" aria-hidden="true"></span>
+<span class="a-brand__tag" aria-hidden="true">panel</span>
+</a>
+<nav class="a-nav" aria-label="Secciones del panel">
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g0">Panel</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g0">
+<li>
+<a class="a-nav__link"
+href="../../index.html"
+data-section="dashboard">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg>
+<span class="a-nav__text">Resumen</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g1">Entrada</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g1">
+<li>
+<a class="a-nav__link"
+href="../../leads.html"
+data-section="leads">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-email"></use></svg>
+<span class="a-nav__text">Contactos</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../solicitudes.html"
+data-section="project_requests">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-form"></use></svg>
+<span class="a-nav__text">Solicitudes de proyecto</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../diagnosticos.html"
+data-section="diagnoses">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+<span class="a-nav__text">Diagnósticos web</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../presupuestos.html"
+data-section="quotes">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-quote"></use></svg>
+<span class="a-nav__text">Presupuestos</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g2">Clientes y facturación</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g2">
+<li>
+<a class="a-nav__link"
+href="../../clientes.html"
+data-section="customers">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-users"></use></svg>
+<span class="a-nav__text">Clientes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="invoices">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-invoice"></use></svg>
+<span class="a-nav__text">Facturación</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="reports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-validation"></use></svg>
+<span class="a-nav__text">Informes</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g3">Verified</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g3">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="validations">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-verified"></use></svg>
+<span class="a-nav__text">Validaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="badges">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-domain"></use></svg>
+<span class="a-nav__text">Sellos y dominios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g4">Builder</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g4">
+<li>
+<a class="a-nav__link"
+href="../plantillas.html"
+data-section="builder_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../borradores.html"
+aria-current="page" data-section="drafts">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg>
+<span class="a-nav__text">Borradores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="generator">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-builder"></use></svg>
+<span class="a-nav__text">Generar web</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g5">Brand Studio</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g5">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_kits">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-brand"></use></svg>
+<span class="a-nav__text">Brand Kits</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../marca/plantillas-de-asset.html"
+data-section="asset_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas de asset</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="assets">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg>
+<span class="a-nav__text">Assets y packs</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_icons">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-favicon"></use></svg>
+<span class="a-nav__text">Iconos y favicons</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g6">Merchandising</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g6">
+<li>
+<a class="a-nav__link"
+href="../../merch/productos.html"
+data-section="products">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-merch"></use></svg>
+<span class="a-nav__text">Catálogo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../merch/zonas-de-marcaje.html"
+data-section="variants">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>
+<span class="a-nav__text">Variantes y zonas</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g7">Contenido</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g7">
+<li>
+<a class="a-nav__link"
+href="../../content/servicios.html"
+data-section="pages">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
+<span class="a-nav__text">Páginas y servicios</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="stories">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-design"></use></svg>
+<span class="a-nav__text">Casos y blog</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="media">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+<span class="a-nav__text">Medios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g8">Sistema</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g8">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="mail">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-newsletter"></use></svg>
+<span class="a-nav__text">Correo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="system_health">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check-circle"></use></svg>
+<span class="a-nav__text">Salud del sistema</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="jobs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+<span class="a-nav__text">Trabajos de la cola</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="logs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+<span class="a-nav__text">Registro de errores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="exports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+<span class="a-nav__text">Exportaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="users">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg>
+<span class="a-nav__text">Usuarios y roles</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="settings">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-settings"></use></svg>
+<span class="a-nav__text">Ajustes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="audit">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>
+<span class="a-nav__text">Registro de auditoría</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+<div class="l-admin__body">
+<header class="a-top">
+<button type="button" class="btn btn--icon btn--ghost a-top__burger" hidden
+data-admin-drawer-open aria-expanded="false" aria-controls="a-drawer"
+aria-label="Abrir el menú del panel">
+<svg class="v-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+<p class="a-top__where">
+<span class="a-top__root">Panel</span>
+<span class="a-top__sep" aria-hidden="true">/</span>
+<span class="a-top__now">Borrador BOR-37100594</span>
+</p>
+<div class="a-top__tools">
+<div class="theme a-top__theme" data-theme-group role="radiogroup" aria-label="Tema de la interfaz">
+<button type="button" class="theme__opt" role="radio"
+data-theme-opt="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="theme__opt" role="radio"
+data-theme-opt="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="theme__opt" role="radio"
+data-theme-opt="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+</div>
+<p class="u-visually-hidden" role="status" data-theme-status></p>
+<div class="a-who">
+<span class="a-who__disc" aria-hidden="true">A&lt;</span>
+<span class="a-who__text">
+<span class="a-who__name">Administración &lt;demo@pixelea.example&gt;</span>
+</span>
+</div>
+<form class="a-top__out" method="post" action="sale">
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--sm btn--ghost">Cerrar sesión</button>
+</form>
+</div>
+</header>
+<main class="l-admin__main" id="contenido" tabindex="-1">
+<section class="section pagehead">
+<div class="wrap">
+<p class="label label--accent">
+<span class="label__dot" aria-hidden="true"></span>
+Borrador del Builder
+</p>
+<h1 class="pagehead__title mt-md">
+<span class="l1">Borrador</span>
+<span class="l2">BOR-37100594<span class="dot">.</span></span>
+</h1>
+<p class="cluster cluster--md mt-md">
+<a class="btn btn--quiet btn--sm" href="../borradores.html">
+Volver a la bandeja
+</a>
+<a class="btn btn--ghost btn--sm"
+href="../../../borrador.html"
+target="_blank"
+rel="noopener noreferrer">
+Abrir el borrador público
+<span class="u-visually-hidden">(se abre en una pestaña nueva)</span>
+</a>
+</p>
+</div>
+</section>
+<section class="section section--tight">
+<div class="wrap">
+<div class="alert">
+<span class="alert__icon">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+</span>
+<div class="alert__body">
+<p>El enlace público de un borrador no protege nada: quien tenga el enlace lo ve. Es de sólo lectura y caduca, pero no es privado. Cuando se lo mandes a alguien, díselo con esas palabras.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--tight">
+<div class="wrap split-70">
+<div class="stack stack--lg">
+<div class="stack stack--sm">
+<h2 class="figure__l">Lo que ha escrito</h2>
+<p class="small muted measure">
+Es el documento guardado, campo a campo. Se muestra como texto:
+esta pantalla no dibuja la web del borrador y no la incrusta en
+ningún marco. Para verla, abre el enlace público.
+</p>
+<div class="table-scroll">
+<table class="table table--cards" role="table">
+<caption class="table__caption u-visually-hidden">Contenido guardado del borrador, campo a campo</caption>
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col" role="columnheader">Campo</th>
+<th scope="col" role="columnheader">Contenido</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row">
+<td role="cell" data-label="Campo">schema</td>
+<td role="cell" data-label="Contenido">1</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">template.slug</td>
+<td role="cell" data-label="Contenido">meridiano</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">template.version</td>
+<td role="cell" data-label="Contenido">1.0.0</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">theme</td>
+<td role="cell" data-label="Contenido">light</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.company_name</td>
+<td role="cell" data-label="Contenido">Meridiano</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.logo</td>
+<td role="cell" data-label="Contenido">(nulo)</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.tagline</td>
+<td role="cell" data-label="Contenido">Consultoría de operaciones para empresas industriales.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.description</td>
+<td role="cell" data-label="Contenido">Ayudamos a empresas industriales a ordenar sus operaciones: procesos, datos y equipos. Diagnóstico primero, plan después.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.phone</td>
+<td role="cell" data-label="Contenido">+34 600 000 000</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.email</td>
+<td role="cell" data-label="Contenido">contacto@example.com</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.address</td>
+<td role="cell" data-label="Contenido">Calle del Meridiano, 14
+47001 Valladolid</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.tone</td>
+<td role="cell" data-label="Contenido">cercano</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.footer_note</td>
+<td role="cell" data-label="Contenido">Consultoría de operaciones para empresas industriales.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.color_primary</td>
+<td role="cell" data-label="Contenido">#123a5c</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.color_secondary</td>
+<td role="cell" data-label="Contenido">#e8c37a</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.font_heading</td>
+<td role="cell" data-label="Contenido">manrope</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.font_body</td>
+<td role="cell" data-label="Contenido">manrope</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.radius</td>
+<td role="cell" data-label="Contenido">6px</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">site.image_fill</td>
+<td role="cell" data-label="Contenido">color</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.slug</td>
+<td role="cell" data-label="Contenido">home</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.label</td>
+<td role="cell" data-label="Contenido">Inicio</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.id</td>
+<td role="cell" data-label="Contenido">home-1</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.type</td>
+<td role="cell" data-label="Contenido">hero</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.required</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.eyebrow</td>
+<td role="cell" data-label="Contenido">Consultoría de operaciones</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.title</td>
+<td role="cell" data-label="Contenido">Ordenar la operación antes de comprar otro software.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.subtitle</td>
+<td role="cell" data-label="Contenido">Trabajamos con empresas industriales de entre 20 y 200 personas. Empezamos midiendo lo que ya pasa, no proponiendo lo que debería pasar.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.cta_label</td>
+<td role="cell" data-label="Contenido">Hablemos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.cta_href</td>
+<td role="cell" data-label="Contenido">page:contacto</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.cta_secondary_label</td>
+<td role="cell" data-label="Contenido">Cómo trabajamos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.cta_secondary_href</td>
+<td role="cell" data-label="Contenido">#home-4</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.image.source</td>
+<td role="cell" data-label="Contenido">stock</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.image.ref</td>
+<td role="cell" data-label="Contenido">meridiano/nave</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.0.values.image.alt</td>
+<td role="cell" data-label="Contenido">Nave industrial con la línea de producción en marcha</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.id</td>
+<td role="cell" data-label="Contenido">home-2</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.type</td>
+<td role="cell" data-label="Contenido">about</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.title</td>
+<td role="cell" data-label="Contenido">Quiénes somos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.text</td>
+<td role="cell" data-label="Contenido">Meridiano es un equipo pequeño de gente que ha trabajado dentro de fábricas, no solo escribiendo informes sobre ellas. Entramos, medimos y nos sentamos con quien hace el trabajo. Lo que sale de ahí es un plan con orden, responsable y fecha, no una presentación con buenas intenciones.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.points.0.text</td>
+<td role="cell" data-label="Contenido">Diagnóstico con datos de la propia empresa, no con encuestas</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.points.1.text</td>
+<td role="cell" data-label="Contenido">Un responsable nuestro por proyecto, siempre el mismo</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.points.2.text</td>
+<td role="cell" data-label="Contenido">Lo que no se pueda medir no entra en el plan</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.image.source</td>
+<td role="cell" data-label="Contenido">stock</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.image.ref</td>
+<td role="cell" data-label="Contenido">meridiano/equipo</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.1.values.image.alt</td>
+<td role="cell" data-label="Contenido">Dos personas revisando un panel de indicadores en planta</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.id</td>
+<td role="cell" data-label="Contenido">home-3</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.type</td>
+<td role="cell" data-label="Contenido">services</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.title</td>
+<td role="cell" data-label="Contenido">En qué ayudamos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.intro</td>
+<td role="cell" data-label="Contenido">Cuatro frentes. Se pueden contratar sueltos, y ninguno se da por hecho.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.0.icon</td>
+<td role="cell" data-label="Contenido">search</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.0.title</td>
+<td role="cell" data-label="Contenido">Diagnóstico de operaciones</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.0.text</td>
+<td role="cell" data-label="Contenido">Dos semanas dentro de la planta: tiempos, cuellos de botella, mermas y lo que cuesta cada uno.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.0.note</td>
+<td role="cell" data-label="Contenido">De 2 a 3 semanas</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.1.icon</td>
+<td role="cell" data-label="Contenido">design</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.1.title</td>
+<td role="cell" data-label="Contenido">Rediseño de procesos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.1.text</td>
+<td role="cell" data-label="Contenido">Se rehace el flujo con el equipo que lo ejecuta y se documenta en una hoja que cabe en la pared.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.1.note</td>
+<td role="cell" data-label="Contenido">Por línea o por área</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.2.icon</td>
+<td role="cell" data-label="Contenido">web</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.2.title</td>
+<td role="cell" data-label="Contenido">Datos e indicadores</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.2.text</td>
+<td role="cell" data-label="Contenido">Cuatro indicadores que se puedan mirar cada mañana, con su origen y quién responde de cada uno.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.2.note</td>
+<td role="cell" data-label="Contenido">Incluye formación</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.3.icon</td>
+<td role="cell" data-label="Contenido">check-circle</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.3.title</td>
+<td role="cell" data-label="Contenido">Acompañamiento</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.3.text</td>
+<td role="cell" data-label="Contenido">Visitas periódicas mientras el cambio se asienta. Un plan sin seguimiento vuelve al punto de partida.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.2.values.items.3.note</td>
+<td role="cell" data-label="Contenido">Mensual o trimestral</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.id</td>
+<td role="cell" data-label="Contenido">home-4</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.type</td>
+<td role="cell" data-label="Contenido">steps</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.title</td>
+<td role="cell" data-label="Contenido">Cómo trabajamos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.intro</td>
+<td role="cell" data-label="Contenido">Cuatro pasos, en este orden. No se salta ninguno y el primero nunca es una propuesta.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.0.title</td>
+<td role="cell" data-label="Contenido">Entender</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.0.text</td>
+<td role="cell" data-label="Contenido">Una visita larga y entrevistas con quien hace el trabajo. Salimos con preguntas, no con soluciones.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.1.title</td>
+<td role="cell" data-label="Contenido">Medir</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.1.text</td>
+<td role="cell" data-label="Contenido">Se toman los datos que ya existen y los que faltan. Sin cifras propias no hay diagnóstico, hay opinión.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.2.title</td>
+<td role="cell" data-label="Contenido">Decidir</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.2.text</td>
+<td role="cell" data-label="Contenido">Se priorizan tres cambios: el que más duele, el más barato y el que abre la puerta a los siguientes.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.3.title</td>
+<td role="cell" data-label="Contenido">Acompañar</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.3.values.items.3.text</td>
+<td role="cell" data-label="Contenido">Se ejecuta con el equipo de casa y se revisa cada mes hasta que el cambio aguanta solo.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.id</td>
+<td role="cell" data-label="Contenido">home-5</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.type</td>
+<td role="cell" data-label="Contenido">testimonials</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.title</td>
+<td role="cell" data-label="Contenido">Lo que dicen</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.intro</td>
+<td role="cell" data-label="Contenido">Estos testimonios son de ejemplo: cámbialos por los de tus clientes antes de publicar.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.items.0.quote</td>
+<td role="cell" data-label="Contenido">Vinieron dos semanas a mirar antes de proponer nada. Fue la primera vez que alguien de fuera nos explicó nuestra propia planta.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.items.0.author</td>
+<td role="cell" data-label="Contenido">Nombre del cliente</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.items.0.role</td>
+<td role="cell" data-label="Contenido">Dirección de producción</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.items.1.quote</td>
+<td role="cell" data-label="Contenido">El plan cabía en dos folios y cada línea tenía un responsable. Eso fue lo que hizo que se cumpliera.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.items.1.author</td>
+<td role="cell" data-label="Contenido">Nombre del cliente</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.4.values.items.1.role</td>
+<td role="cell" data-label="Contenido">Gerencia</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.id</td>
+<td role="cell" data-label="Contenido">home-6</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.type</td>
+<td role="cell" data-label="Contenido">cta</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.values.title</td>
+<td role="cell" data-label="Contenido">¿Empezamos por el diagnóstico?</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.values.text</td>
+<td role="cell" data-label="Contenido">Una llamada de media hora para saber si podemos ayudar. Si no es nuestro terreno, lo decimos en esa misma llamada.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.values.cta_label</td>
+<td role="cell" data-label="Contenido">Pedir una llamada</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.values.cta_href</td>
+<td role="cell" data-label="Contenido">page:contacto</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.0.blocks.5.values.note</td>
+<td role="cell" data-label="Contenido">Respondemos en un día laborable.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.slug</td>
+<td role="cell" data-label="Contenido">servicios</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.label</td>
+<td role="cell" data-label="Contenido">Servicios</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.id</td>
+<td role="cell" data-label="Contenido">servicios-1</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.type</td>
+<td role="cell" data-label="Contenido">services</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.title</td>
+<td role="cell" data-label="Contenido">Servicios en detalle</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.intro</td>
+<td role="cell" data-label="Contenido">Cada uno con lo que incluye y lo que no. Lo que no está en la lista se presupuesta aparte.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.0.icon</td>
+<td role="cell" data-label="Contenido">search</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.0.title</td>
+<td role="cell" data-label="Contenido">Diagnóstico de operaciones</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.0.text</td>
+<td role="cell" data-label="Contenido">Toma de datos en planta, entrevistas, mapa del flujo y un informe con las tres cosas que más cuestan.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.0.note</td>
+<td role="cell" data-label="Contenido">Informe y sesión de cierre</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.1.icon</td>
+<td role="cell" data-label="Contenido">design</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.1.title</td>
+<td role="cell" data-label="Contenido">Rediseño de procesos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.1.text</td>
+<td role="cell" data-label="Contenido">Nuevo flujo, hoja de trabajo por puesto y formación al equipo. Se prueba en una línea antes de extenderlo.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.1.note</td>
+<td role="cell" data-label="Contenido">Piloto primero</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.2.icon</td>
+<td role="cell" data-label="Contenido">web</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.2.title</td>
+<td role="cell" data-label="Contenido">Datos e indicadores</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.2.text</td>
+<td role="cell" data-label="Contenido">Definición de indicadores, origen del dato y panel mensual. Sin herramienta nueva si la que hay sirve.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.2.note</td>
+<td role="cell" data-label="Contenido">Con las herramientas de casa</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.3.icon</td>
+<td role="cell" data-label="Contenido">validation</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.3.title</td>
+<td role="cell" data-label="Contenido">Preparación de auditoría</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.3.text</td>
+<td role="cell" data-label="Contenido">Revisión documental y ensayo previo para llegar a la auditoría sin sorpresas.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.0.values.items.3.note</td>
+<td role="cell" data-label="Contenido">Según norma</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.id</td>
+<td role="cell" data-label="Contenido">servicios-2</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.type</td>
+<td role="cell" data-label="Contenido">faq</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.title</td>
+<td role="cell" data-label="Contenido">Preguntas frecuentes</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.intro</td>
+<td role="cell" data-label="Contenido">Las que más nos hacen en la primera llamada.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.0.question</td>
+<td role="cell" data-label="Contenido">¿Cuánto dura un proyecto?</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.0.answer</td>
+<td role="cell" data-label="Contenido">El diagnóstico, de dos a tres semanas. Lo que viene después depende de lo que salga: se acuerda por escrito con alcance y fecha antes de empezar.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.1.question</td>
+<td role="cell" data-label="Contenido">¿Hace falta parar la producción?</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.1.answer</td>
+<td role="cell" data-label="Contenido">No. La toma de datos se hace con la planta en marcha; medir una planta parada no sirve de nada.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.2.question</td>
+<td role="cell" data-label="Contenido">¿Trabajáis con empresas pequeñas?</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.2.answer</td>
+<td role="cell" data-label="Contenido">Sí, a partir de unas 20 personas. Por debajo de eso lo normal es que no compense y lo decimos antes de empezar.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.3.question</td>
+<td role="cell" data-label="Contenido">¿Vendéis software?</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.1.blocks.1.values.items.3.answer</td>
+<td role="cell" data-label="Contenido">No. No revendemos herramientas ni cobramos comisión de ningún fabricante. Si hace falta comprar algo, se dice y se compara.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.slug</td>
+<td role="cell" data-label="Contenido">contacto</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.label</td>
+<td role="cell" data-label="Contenido">Contacto</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.id</td>
+<td role="cell" data-label="Contenido">contacto-1</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.type</td>
+<td role="cell" data-label="Contenido">contact</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.required</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.title</td>
+<td role="cell" data-label="Contenido">Hablemos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.text</td>
+<td role="cell" data-label="Contenido">Cuéntanos qué está pasando en tu operación. Con una llamada de media hora se sabe si tiene sentido seguir.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.phone</td>
+<td role="cell" data-label="Contenido">+34 600 000 000</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.email</td>
+<td role="cell" data-label="Contenido">contacto@example.com</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.address</td>
+<td role="cell" data-label="Contenido">Calle del Meridiano, 14
+47001 Valladolid</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.map_note</td>
+<td role="cell" data-label="Contenido">A diez minutos andando de la estación. Hay parking en la misma calle.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.cta_label</td>
+<td role="cell" data-label="Contenido">Escribir un correo</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.0.values.cta_href</td>
+<td role="cell" data-label="Contenido">mailto:contacto@example.com</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.id</td>
+<td role="cell" data-label="Contenido">contacto-2</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.type</td>
+<td role="cell" data-label="Contenido">hours</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.enabled</td>
+<td role="cell" data-label="Contenido">sí</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.required</td>
+<td role="cell" data-label="Contenido">no</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.title</td>
+<td role="cell" data-label="Contenido">Cuándo estamos</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.note</td>
+<td role="cell" data-label="Contenido">En agosto atendemos solo por la mañana.</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.items.0.label</td>
+<td role="cell" data-label="Contenido">Lunes a jueves</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.items.0.value</td>
+<td role="cell" data-label="Contenido">8:30 a 18:00</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.items.1.label</td>
+<td role="cell" data-label="Contenido">Viernes</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.items.1.value</td>
+<td role="cell" data-label="Contenido">8:30 a 15:00</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.items.2.label</td>
+<td role="cell" data-label="Contenido">Fines de semana</td>
+</tr>
+<tr role="row">
+<td role="cell" data-label="Campo">pages.2.blocks.1.values.items.2.value</td>
+<td role="cell" data-label="Contenido">Cerrado</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="stack stack--sm">
+<h2 class="figure__l">Cabecera del documento</h2>
+<dl class="record__rows">
+<div class="record__row">
+<dt>Plantilla del documento</dt>
+<dd>meridiano · 1.0.0</dd>
+</div>
+<div class="record__row">
+<dt>Esquema del documento</dt>
+<dd>1</dd>
+</div>
+</dl>
+</div>
+</div>
+<aside class="stack stack--lg">
+<h2 class="u-visually-hidden">Datos del borrador</h2>
+<div class="record">
+<div class="record__head">
+<p class="record__code">BOR-37100594</p>
+<p class="state state--pending">
+En borrador                    </p>
+</div>
+<dl class="record__rows">
+<div class="record__row">
+<dt>Empresa</dt>
+<dd>Meridiano</dd>
+</div>
+<div class="record__row">
+<dt>Correo</dt>
+<dd>contacto@example.com</dd>
+</div>
+<div class="record__row">
+<dt>Plantilla</dt>
+<dd>meridiano</dd>
+</div>
+<div class="record__row">
+<dt>Revisión</dt>
+<dd class="mono">2</dd>
+</div>
+<div class="record__row">
+<dt>Identificador</dt>
+<dd class="mono u-truncate">37100594-d6e6-4215-aeee-ec39a13f1833</dd>
+</div>
+<div class="record__row">
+<dt>Creado</dt>
+<dd>21 dic 2026 · 18:10</dd>
+</div>
+<div class="record__row">
+<dt>Última edición</dt>
+<dd>23 dic 2026 · 10:35</dd>
+</div>
+<div class="record__row">
+<dt>Caduca</dt>
+<dd>27 mar 2027 · 19:04</dd>
+</div>
+</dl>
+</div>
+<p class="small muted measure">
+Este borrador no se edita desde el panel: es del visitante y sólo
+él lo cambia. El número de revisión sube con cada guardado suyo.
+</p>
+</aside>
+</div>
+</section>
+</main>
+</div>
+</div>
+<dialog class="a-drawer" id="a-drawer" aria-label="Menú del panel" data-admin-drawer>
+<div class="a-drawer__panel">
+<div class="a-drawer__head">
+<span class="a-brand a-brand--drawer" aria-hidden="true">
+<span class="a-brand__text">PIXELEA</span>
+<span class="a-brand__dot"></span>
+<span class="a-brand__tag">panel</span>
+</span>
+<button type="button" class="btn btn--icon btn--ghost" data-admin-drawer-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<div class="a-drawer__body">
+<nav class="a-nav a-nav--drawer" aria-label="Secciones del panel (menú)">
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g0">Panel</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g0">
+<li>
+<a class="a-nav__link"
+href="../../index.html"
+data-section="dashboard">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg>
+<span class="a-nav__text">Resumen</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g1">Entrada</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g1">
+<li>
+<a class="a-nav__link"
+href="../../leads.html"
+data-section="leads">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-email"></use></svg>
+<span class="a-nav__text">Contactos</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../solicitudes.html"
+data-section="project_requests">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-form"></use></svg>
+<span class="a-nav__text">Solicitudes de proyecto</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../diagnosticos.html"
+data-section="diagnoses">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+<span class="a-nav__text">Diagnósticos web</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../presupuestos.html"
+data-section="quotes">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-quote"></use></svg>
+<span class="a-nav__text">Presupuestos</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g2">Clientes y facturación</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g2">
+<li>
+<a class="a-nav__link"
+href="../../clientes.html"
+data-section="customers">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-users"></use></svg>
+<span class="a-nav__text">Clientes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="invoices">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-invoice"></use></svg>
+<span class="a-nav__text">Facturación</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="reports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-validation"></use></svg>
+<span class="a-nav__text">Informes</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g3">Verified</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g3">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="validations">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-verified"></use></svg>
+<span class="a-nav__text">Validaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="badges">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-domain"></use></svg>
+<span class="a-nav__text">Sellos y dominios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g4">Builder</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g4">
+<li>
+<a class="a-nav__link"
+href="../plantillas.html"
+data-section="builder_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../borradores.html"
+aria-current="page" data-section="drafts">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg>
+<span class="a-nav__text">Borradores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="generator">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-builder"></use></svg>
+<span class="a-nav__text">Generar web</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g5">Brand Studio</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g5">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_kits">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-brand"></use></svg>
+<span class="a-nav__text">Brand Kits</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../marca/plantillas-de-asset.html"
+data-section="asset_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas de asset</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="assets">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg>
+<span class="a-nav__text">Assets y packs</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_icons">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-favicon"></use></svg>
+<span class="a-nav__text">Iconos y favicons</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g6">Merchandising</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g6">
+<li>
+<a class="a-nav__link"
+href="../../merch/productos.html"
+data-section="products">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-merch"></use></svg>
+<span class="a-nav__text">Catálogo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../../merch/zonas-de-marcaje.html"
+data-section="variants">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>
+<span class="a-nav__text">Variantes y zonas</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g7">Contenido</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g7">
+<li>
+<a class="a-nav__link"
+href="../../content/servicios.html"
+data-section="pages">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
+<span class="a-nav__text">Páginas y servicios</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="stories">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-design"></use></svg>
+<span class="a-nav__text">Casos y blog</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="media">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+<span class="a-nav__text">Medios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g8">Sistema</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g8">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="mail">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-newsletter"></use></svg>
+<span class="a-nav__text">Correo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="system_health">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check-circle"></use></svg>
+<span class="a-nav__text">Salud del sistema</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="jobs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+<span class="a-nav__text">Trabajos de la cola</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="logs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+<span class="a-nav__text">Registro de errores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="exports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+<span class="a-nav__text">Exportaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="users">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg>
+<span class="a-nav__text">Usuarios y roles</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="settings">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-settings"></use></svg>
+<span class="a-nav__text">Ajustes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="audit">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>
+<span class="a-nav__text">Registro de auditoría</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+<div class="a-drawer__foot">
+<a class="a-drawer__out" href="../../../index.html">
+Ir al sitio público
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+</a>
+</div>
+</div>
+</dialog>
+<script src="../../../../motor.js"></script>
+<script src="../../../datos.js"></script>
+<script src="../../../servidor.js"></script>
+<script type="module" src="../../../assets/js/app.js"></script>
+<script type="module" src="../../../assets/js/modules/admin-nav.js"></script>
+</body>
+</html>

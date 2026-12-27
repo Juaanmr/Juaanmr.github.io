@@ -1,0 +1,13 @@
+/* La Huerta Frutería — fresco y natural: verdes sobre fondo cálido oscuro */
+:root{
+  --bg:#0c130c; --bg-soft:#101a10; --panel:#142014; --line:rgba(132,204,22,.20);
+  --txt:#eef6e8; --txt-dim:#aebfa0;
+  --c1:#84cc16; --c2:#16a34a;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:999px; --radius:20px;
+}
+.logo{letter-spacing:.5px;}
+.hero{background:linear-gradient(90deg,rgba(12,19,12,.95) 40%,rgba(12,19,12,.4)),url('../kit/img/fruteria.jpg') center/cover;}
+.btn-primary{color:#0a1505;box-shadow:0 8px 28px rgba(132,204,22,.3);}
+.card .ico{background:rgba(132,204,22,.12);}
+.gallery figure{border-radius:20px;}
+.price-row .val{color:var(--c1);}

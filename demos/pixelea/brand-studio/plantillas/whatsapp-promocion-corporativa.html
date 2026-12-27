@@ -1,0 +1,313 @@
+<section class="section section--rule" aria-labelledby="bs-ed-t">
+<div class="wrap">
+<div class="sechead">
+<p class="label">Editor</p>
+<div class="sechead__body">
+<h2 id="bs-ed-t">WhatsApp · Imagen promocional</h2>
+<p class="muted u-pretty">
+Pieza cuadrada y sobria para mandar por mensajería: oferta, detalle y franja de contacto. Cuadrada porque los clientes de mensajería recortan sin avisar.                    Se compone a 1200×1200                    píxeles, que es la medida que pide
+Open Graph.
+</p>
+</div>
+</div>
+<div class="bs-editor"
+data-bs-editor
+data-csrf="demo"
+data-store-url="../mi-marca/piezas.html"
+data-library-url="../mi-marca/piezas.html"
+data-engine="1"
+data-engine-ready="true"
+data-width="1200"
+data-height="1200"
+data-preset="og.square"
+data-template="whatsapp-promocion-corporativa"
+data-template-version="1.0.0"
+data-channel="web">
+<figure class="bs-editor__stage bs-stage">
+<div class="bs-stage__frame">
+<canvas class="bs-stage__canvas"
+data-bs-canvas
+width="1200"
+height="1200"
+role="img"
+aria-describedby="bs-canvas-desc"
+hidden></canvas>
+<p class="bs-stage__caption" data-bs-canvas-fallback>
+La vista previa se compone en tu navegador. Aquí no aparece
+porque el JavaScript no se está ejecutando; abajo tienes escrito
+exactamente qué llevaría la pieza.
+</p>
+</div>
+<figcaption class="bs-stage__caption" id="bs-canvas-desc" data-bs-desc aria-live="polite">
+WhatsApp · Imagen promocional,
+1200×1200 píxeles,
+con los colores y la tipografía de
+Café Aurora.
+</figcaption>
+<div class="bs-stage__bar">
+<span class="bs-color__lock">
+<input type="checkbox" id="bs-safe" data-bs-safe>
+<label for="bs-safe">Ver la zona segura</label>
+</span>
+</div>
+</figure>
+<div class="bs-panel" role="group" aria-labelledby="bs-controls-t">
+<h3 class="bs-panel__title" id="bs-controls-t">Tu contenido</h3>
+<p class="bs-panel__note">
+Se escribe aquí y se ve al lado. Nada de esto se envía a ningún
+sitio hasta que pulses guardar.
+</p>
+<div class="bs-block__body bs-fields">
+<div class="field">
+<label for="bs-piece-name">Nombre de la pieza</label>
+<input type="text"
+id="bs-piece-name"
+data-bs-field="__name"
+value="WhatsApp · Imagen promocional · Café Aurora"
+maxlength="120"
+aria-describedby="bs-piece-name-hint">
+<span class="field__hint" id="bs-piece-name-hint">
+Con lo que la reconocerás en tu biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-kicker">
+Antetítulo                        </label>
+<input type="text"
+id="bs-slot-kicker"
+data-bs-field="kicker"
+value="Café Aurora"
+maxlength="28"                               >
+</div>
+<div class="field">
+<label for="bs-slot-title">
+Titular                            <span class="muted">· obligatorio</span>
+</label>
+<textarea id="bs-slot-title"
+                                  data-bs-field="title"
+                                  rows="3"
+                                  maxlength="72"                                  aria-describedby="bs-slot-title-hint">Tostado cada mañana</textarea>
+<span class="field__hint" id="bs-slot-title-hint">
+Lo que se ofrece, en una frase. Sin cifras que no puedas sostener.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-detail">
+Detalle                        </label>
+<input type="text"
+id="bs-slot-detail"
+data-bs-field="detail"
+value=""
+maxlength="120"                               aria-describedby="bs-slot-detail-hint">
+<span class="field__hint" id="bs-slot-detail-hint">
+Condiciones, plazo o alcance. Dos líneas como mucho.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-contact">
+Contacto                        </label>
+<input type="text"
+id="bs-slot-contact"
+data-bs-field="contact"
+value=""
+maxlength="44"                               >
+</div>
+<div class="field">
+<label for="bs-slot-logo">
+Logotipo                            <span class="muted">· obligatorio</span>
+</label>
+<select id="bs-slot-logo"
+data-bs-field="logo"
+aria-describedby="bs-slot-logo-hint">
+<option value="auto">Automático, según el fondo</option>
+<option value="light">Variante para fondo claro</option>
+<option value="dark">Variante para fondo oscuro</option>
+<option value="mono">Monocromo</option>
+</select>
+<span class="field__hint" id="bs-slot-logo-hint">
+Sale de tu Brand Kit. Para cambiarlo, cámbialo allí una vez
+y cambia en todas las piezas nuevas.
+</span>
+</div>
+<div class="field">
+<label for="bs-align">Alineación del texto</label>
+<select id="bs-align" data-bs-field="__align">
+<option value="">Como la diseñó la plantilla</option>
+<option value="left">A la izquierda</option>
+<option value="center">Centrado</option>
+<option value="right">A la derecha</option>
+</select>
+</div>
+<div class="field">
+<label for="bs-type">Tipografía del titular</label>
+<select id="bs-type" data-bs-field="__type" aria-describedby="bs-type-hint">
+<option value="display">La de titulares de tu marca</option>
+<option value="body">La de texto</option>
+<option value="mono">La monoespaciada</option>
+</select>
+<span class="field__hint" id="bs-type-hint">
+Las tres salen de tu Brand Kit. Aquí no se sube ninguna fuente:
+una tipografía se elige una vez, en el kit, y vale para todo.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-surface">Color · Fondo</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-surface"
+data-bs-field="__color_surface"
+value="#F8F1E7"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-surface-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-surface"
+value="#F8F1E7"
+tabindex="-1"
+aria-label="Elegir el color «Fondo» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-surface-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-ink">Color · Tinta</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-ink"
+data-bs-field="__color_ink"
+value="#1D1512"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-ink-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-ink"
+value="#1D1512"
+tabindex="-1"
+aria-label="Elegir el color «Tinta» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-ink-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-accent">Color · Acento</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-accent"
+data-bs-field="__color_accent"
+value="#F2A63B"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-accent-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-accent"
+value="#F2A63B"
+tabindex="-1"
+aria-label="Elegir el color «Acento» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-accent-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-logo-pos">Posición del logotipo</label>
+<select id="bs-logo-pos" data-bs-field="__logo_pos" aria-describedby="bs-logo-pos-hint">
+<option value="auto">Donde la puso la plantilla</option>
+<option value="top-left">Arriba a la izquierda</option>
+<option value="top-center">Arriba en el centro</option>
+<option value="top-right">Arriba a la derecha</option>
+<option value="middle-left">En medio a la izquierda</option>
+<option value="middle-center">En el centro</option>
+<option value="middle-right">En medio a la derecha</option>
+<option value="bottom-left">Abajo a la izquierda</option>
+<option value="bottom-center">Abajo en el centro</option>
+<option value="bottom-right">Abajo a la derecha</option>
+</select>
+<span class="field__hint" id="bs-logo-pos-hint">
+Conserva el margen que le dio la plantilla: se mueve de esquina,
+no se pega al borde.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-tags">Etiquetas</label>
+<input type="text"
+id="bs-piece-tags"
+data-bs-field="__tags"
+maxlength="120"
+placeholder="campaña, otoño"
+aria-describedby="bs-piece-tags-hint">
+<span class="field__hint" id="bs-piece-tags-hint">
+Separadas por comas. Es por lo que se busca en la biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-alt">Texto alternativo</label>
+<input type="text"
+id="bs-piece-alt"
+data-bs-field="__alt"
+maxlength="180"
+aria-describedby="bs-piece-alt-hint">
+<span class="field__hint" id="bs-piece-alt-hint">
+Lo que describirá la imagen cuando la publiques. Se guarda con
+la pieza para que no haya que reescribirlo cada vez.
+</span>
+</div>
+</div>
+<div class="bs-actions">
+<button type="button" class="btn btn--primary" data-bs-save hidden>
+Guardar en mi biblioteca
+</button>
+<button type="button" class="btn btn--ghost" data-bs-download hidden>
+Descargar el PNG
+</button>
+<a class="btn btn--quiet" href="../mi-marca/piezas.html">Ver mi biblioteca</a>
+</div>
+<p class="bs-panel__note" data-bs-save-note>
+Para componer y guardar una pieza hace falta JavaScript: la
+tipografía la mide el navegador, no el servidor. Es el coste de que
+el resultado tenga el texto bien compuesto, y preferimos decirlo
+aquí que enseñarte un botón que no hace nada. El catálogo, los
+filtros y esta ficha se leen igual sin él.
+</p>
+<p class="bs-panel__note" role="status" aria-live="polite" data-bs-status></p>
+<div class="bs-report" data-bs-notices role="status" aria-live="polite" hidden></div>
+</div>
+</div>
+<div class="mt-xl">
+<p class="bs-limit">
+<span class="bs-limit__title">La pieza se compone en tu navegador</span>
+No hay generación sin una pestaña abierta, y el mismo contenido puede
+dar ficheros que no son idénticos byte a byte en dos navegadores
+distintos. Lo que vale es el fichero que se guarda, no la receta.
+</p>
+<p class="bs-limit">
+<span class="bs-limit__title">Tu foto no sale de tu equipo</span>
+La imagen de fondo la lee el navegador y se dibuja en el lienzo. Al
+servidor llega la pieza ya compuesta, nunca el original.
+</p>
+</div>
+</div>
+</section><script type="application/json" id="bs-piece-data">{"engine":1,"catalog_version":1,"template":{"schema":1,"slug":"whatsapp-promocion-corporativa","name":"WhatsApp · Imagen promocional","version":"1.0.0","preset":"og.square","family":"social","summary":"Pieza cuadrada y sobria para mandar por mensajería: oferta, detalle y franja de contacto. Cuadrada porque los clientes de mensajería recortan sin avisar.","engine":{"min":1,"max":1},"tokens":{"surface":"{{brand.colors.surface}}","ink":"{{brand.colors.ink}}","meta":"{{brand.colors.primary_ink}}","panel":"{{brand.colors.primary}}","onPanel":"{{brand.colors.primary_on}}","accent":"{{brand.colors.accent}}","display":"{{brand.fonts.display.family}}","displayWeight":"{{brand.fonts.display.weight}}","body":"{{brand.fonts.body.family}}","mono":"{{brand.fonts.mono.family}}"},"slots":[{"id":"kicker","type":"text","label":"Antetítulo","required":false,"max_chars":28,"rows":0,"default":"{{brand.name}}","help":"","options":[]},{"id":"title","type":"textarea","label":"Titular","required":true,"max_chars":72,"rows":3,"default":"{{brand.claim}}","help":"Lo que se ofrece, en una frase. Sin cifras que no puedas sostener.","options":[]},{"id":"detail","type":"text","label":"Detalle","required":false,"max_chars":120,"rows":0,"default":"","help":"Condiciones, plazo o alcance. Dos líneas como mucho.","options":[]},{"id":"contact","type":"text","label":"Contacto","required":false,"max_chars":44,"rows":0,"default":"{{brand.phone}}","help":"","options":[]},{"id":"logo","type":"logo","label":"Logotipo","required":true,"max_chars":0,"rows":0,"default":"auto","help":"","options":[]}],"layers":[{"id":"bg","type":"rect","box":{"x":0,"y":0,"w":1200,"h":1200,"anchor":"top-left"},"style":{"fill":"{{tokens.surface}}"}},{"id":"top-band","type":"rect","box":{"x":0,"y":0,"w":1200,"h":240,"anchor":"top-left"},"style":{"fill":"{{tokens.panel}}","alpha":"0.09"}},{"id":"logo","type":"logo","slot":"logo","box":{"x":72,"y":120,"w":340,"h":96,"anchor":"middle-left"},"style":{"fit":"contain","align":"left","variant":"auto"}},{"id":"rule","type":"rect","box":{"x":72,"y":320,"w":110,"h":8,"anchor":"top-left"},"style":{"fill":"{{tokens.accent}}"}},{"id":"kicker","type":"text","slot":"kicker","visible_if":"slot.kicker.present","box":{"x":72,"y":366,"w":800,"h":46,"anchor":"top-left"},"style":{"family":"{{tokens.mono}}","weight":"600","size":"30","tracking":"0.14","color":"{{tokens.meta}}","alpha":"0.88","align":"left","baseline":"top","transform":"uppercase"},"fit":{"mode":"shrink","min_size":20,"max_size":30,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"title","type":"textblock","slot":"title","box":{"x":72,"y":800,"w":1056,"h":340,"anchor":"bottom-left"},"style":{"family":"{{tokens.display}}","weight":"{{tokens.displayWeight}}","size":"92","tracking":"-0.035","color":"{{tokens.ink}}","align":"left"},"fit":{"mode":"wrap-shrink","min_size":50,"max_size":96,"step":2,"max_lines":3,"line_height":1.06,"balance":true,"overflow":"ellipsis"}},{"id":"detail","type":"textblock","slot":"detail","visible_if":"slot.detail.present","box":{"x":72,"y":0,"w":940,"h":120,"anchor":"top-left","follows":"title","gap":28},"style":{"family":"{{tokens.body}}","weight":"500","size":"34","color":"{{tokens.meta}}","alpha":"0.88","align":"left"},"fit":{"mode":"wrap-shrink","min_size":24,"max_size":34,"step":1,"max_lines":2,"line_height":1.3,"balance":false,"overflow":"ellipsis"}},{"id":"contact-band","type":"rect","box":{"x":0,"y":1030,"w":1200,"h":170,"anchor":"top-left"},"style":{"fill":"{{tokens.panel}}"}},{"id":"contact","type":"text","slot":"contact","visible_if":"slot.contact.present","box":{"x":72,"y":1128,"w":1056,"h":56,"anchor":"bottom-left"},"style":{"family":"{{tokens.mono}}","weight":"600","size":"36","tracking":"0.06","color":"{{tokens.onPanel}}","align":"left","baseline":"middle"},"fit":{"mode":"shrink","min_size":24,"max_size":36,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}}],"fingerprint":"d3bedc925a74701318db2311982da27257ac105b30fc0e2831097e68f95c40a3","style":"corporate","contrast":[{"id":"titular-sobre-fondo","label":"Titular sobre el fondo","text":"ink","on":"surface","min":4.5,"alpha":1,"fallback":"auto","advice":""},{"id":"detalle-sobre-fondo","label":"Antetítulo y detalle sobre el fondo","text":"meta","on":"surface","min":4.5,"alpha":0.88,"fallback":"ink","advice":"Tu color principal como texto sobre blanco es la trampa clásica: un morado medio se queda en 4,06:1."},{"id":"contacto-sobre-franja","label":"Contacto sobre la franja de color","text":"onPanel","on":"panel","min":4.5,"alpha":1,"fallback":"auto","advice":""},{"id":"franja-sobre-fondo","label":"Franja de contacto sobre el fondo","text":"panel","on":"surface","min":3,"alpha":1,"fallback":"ink","advice":""},{"id":"filete-sobre-fondo","label":"Filete de acento sobre el fondo","text":"accent","on":"surface","min":3,"alpha":1,"fallback":"meta","advice":""}]},"preset":{"key":"og.square","rev":1,"name":"Open Graph · Cuadrado","platform":"og","width":1200,"height":1200,"ratio":"1:1","safe":{"top":72,"right":72,"bottom":72,"left":72},"safe_shape":"rect","scale":1,"formats":["jpg","png"],"max_bytes":1500000,"notes":"Respaldo para los clientes de mensajería que recortan a cuadrado."},"limits":{"max_pixels_safe":16777216,"max_side_safe":4096,"max_pixels_hard":33554432,"export_scales":[1,2],"max_export_bytes":8000000},"guard":{"ok":true,"level":"ok","width":1200,"height":1200,"scale":1,"pixels":1440000,"side":1200,"megapixels":1.4,"message":"La pieza mide 1200×1200 (1,4 megapíxeles) y se dibuja sin problema."},"max_scale":2,"brand":null}</script>

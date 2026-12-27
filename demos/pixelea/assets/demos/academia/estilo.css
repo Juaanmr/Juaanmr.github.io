@@ -1,0 +1,14 @@
+/* Academia Nova — formación: índigo y cian, energía educativa */
+:root{
+  --bg:#0a0d1a; --bg-soft:#0e1224; --panel:#13182e; --line:rgba(99,102,241,.18);
+  --txt:#eef1fb; --txt-dim:#9aa3c4;
+  --c1:#6366f1; --c2:#06b6d4;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:12px; --radius:16px;
+}
+.logo{letter-spacing:.5px;}
+.hero{background:radial-gradient(120% 100% at 75% 0,rgba(6,182,212,.16),transparent 55%),linear-gradient(0deg,var(--bg),var(--bg));}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(99,102,241,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse 70% 60% at 60% 30%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 30%,#000,transparent 75%);}
+.hero .container{position:relative;z-index:2;}
+.btn-primary{box-shadow:0 8px 28px rgba(99,102,241,.32);}
+.card .ico{background:rgba(99,102,241,.14);}
+.price-row .val{color:var(--c2);}

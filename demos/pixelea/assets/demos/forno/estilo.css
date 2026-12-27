@@ -1,0 +1,14 @@
+/* Forno Pizzería — trattoria italiana: verde y rojo sobre madera oscura */
+:root{
+  --bg:#0f0d0a; --bg-soft:#171410; --panel:#1c1813; --line:rgba(255,255,255,.10);
+  --txt:#f6efe4; --txt-dim:#c2b5a2;
+  --c1:#16a34a; --c2:#dc2626;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:999px; --radius:16px;
+}
+.logo{letter-spacing:2px;font-style:italic;}
+.hero{background:linear-gradient(85deg,rgba(15,13,10,.95) 38%,rgba(15,13,10,.4)),url('../kit/img/pasta.jpg') center/cover;}
+.hero h1{font-style:italic;}
+.btn-primary{background:var(--c2);box-shadow:0 8px 28px rgba(220,38,38,.3);}
+.btn-primary:hover{background:#ef4444;}
+.stripe{background:var(--c1);color:#fff;text-align:center;font-family:var(--font-head);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:.82rem;padding:12px;}
+.price-row .val{color:var(--c2);}

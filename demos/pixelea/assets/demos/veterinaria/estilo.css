@@ -1,0 +1,12 @@
+/* Vet Amigos — clínica veterinaria: turquesa amable y ámbar */
+:root{
+  --bg:#0a1413; --bg-soft:#0e1b19; --panel:#122322; --line:rgba(20,184,166,.18);
+  --txt:#eaf5f3; --txt-dim:#9bb4b0;
+  --c1:#14b8a6; --c2:#f59e0b;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:999px; --radius:22px;
+}
+.logo{letter-spacing:.5px;}
+.hero{background:radial-gradient(120% 90% at 80% 8%,rgba(245,158,11,.14),transparent 55%),linear-gradient(90deg,rgba(10,20,19,.93) 42%,rgba(10,20,19,.45)),url('../kit/img/veterinaria.jpg') center/cover;}
+.btn-primary{color:#03201c;box-shadow:0 8px 28px rgba(20,184,166,.28);}
+.card{border-radius:22px;}
+.card .ico{background:rgba(20,184,166,.12);}

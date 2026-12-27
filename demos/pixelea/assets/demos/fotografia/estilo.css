@@ -1,0 +1,14 @@
+/* Estudio Luz Fotografía — artístico: rosa y violeta sobre negro */
+:root{
+  --bg:#0b090d; --bg-soft:#120f15; --panel:#16121a; --line:rgba(244,63,94,.18);
+  --txt:#f4eef2; --txt-dim:#bcafbc;
+  --c1:#f43f5e; --c2:#8b5cf6;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:0px; --radius:3px;
+}
+.logo{letter-spacing:4px;text-transform:uppercase;font-weight:300;}
+.hero{background:linear-gradient(90deg,rgba(11,9,13,.9) 36%,rgba(11,9,13,.35)),url('../kit/img/fotografia.jpg') center/cover;}
+.hero h1{font-weight:400;letter-spacing:1px;}
+.kicker{letter-spacing:4px;}
+.btn-primary{box-shadow:0 8px 28px rgba(244,63,94,.28);}
+.gallery figcaption{text-transform:uppercase;letter-spacing:2px;font-size:.82rem;}
+.price-row .val{color:var(--c1);}

@@ -1,0 +1,309 @@
+<section class="section section--rule" aria-labelledby="bs-ed-t">
+<div class="wrap">
+<div class="sechead">
+<p class="label">Editor</p>
+<div class="sechead__body">
+<h2 id="bs-ed-t">Fondo de videollamada · Corporativo</h2>
+<p class="muted u-pretty">
+Fondo de 1920×1080 con la marca a la izquierda y la derecha libre para la persona. En tu propia ventana lo verás espejado; tus interlocutores no.                    Se compone a 1920×1080                    píxeles, que es la medida que pide
+Videollamada.
+</p>
+</div>
+</div>
+<div class="bs-editor"
+data-bs-editor
+data-csrf="demo"
+data-store-url="../mi-marca/piezas.html"
+data-library-url="../mi-marca/piezas.html"
+data-engine="1"
+data-engine-ready="true"
+data-width="1920"
+data-height="1080"
+data-preset="vc.background"
+data-template="fondo-videollamada-corporativo"
+data-template-version="1.0.0"
+data-channel="web">
+<figure class="bs-editor__stage bs-stage">
+<div class="bs-stage__frame">
+<canvas class="bs-stage__canvas"
+data-bs-canvas
+width="1920"
+height="1080"
+role="img"
+aria-describedby="bs-canvas-desc"
+hidden></canvas>
+<p class="bs-stage__caption" data-bs-canvas-fallback>
+La vista previa se compone en tu navegador. Aquí no aparece
+porque el JavaScript no se está ejecutando; abajo tienes escrito
+exactamente qué llevaría la pieza.
+</p>
+</div>
+<figcaption class="bs-stage__caption" id="bs-canvas-desc" data-bs-desc aria-live="polite">
+Fondo de videollamada · Corporativo,
+1920×1080 píxeles,
+con los colores y la tipografía de
+Café Aurora.
+</figcaption>
+<div class="bs-stage__bar">
+<span class="bs-color__lock">
+<input type="checkbox" id="bs-safe" data-bs-safe>
+<label for="bs-safe">Ver la zona segura</label>
+</span>
+</div>
+</figure>
+<div class="bs-panel" role="group" aria-labelledby="bs-controls-t">
+<h3 class="bs-panel__title" id="bs-controls-t">Tu contenido</h3>
+<p class="bs-panel__note">
+Se escribe aquí y se ve al lado. Nada de esto se envía a ningún
+sitio hasta que pulses guardar.
+</p>
+<div class="bs-block__body bs-fields">
+<div class="field">
+<label for="bs-piece-name">Nombre de la pieza</label>
+<input type="text"
+id="bs-piece-name"
+data-bs-field="__name"
+value="Fondo de videollamada · Corporativo · Café Aurora"
+maxlength="120"
+aria-describedby="bs-piece-name-hint">
+<span class="field__hint" id="bs-piece-name-hint">
+Con lo que la reconocerás en tu biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-person">
+Nombre                        </label>
+<input type="text"
+id="bs-slot-person"
+data-bs-field="person"
+value="Café Aurora"
+maxlength="34"                               >
+</div>
+<div class="field">
+<label for="bs-slot-role">
+Puesto                        </label>
+<input type="text"
+id="bs-slot-role"
+data-bs-field="role"
+value=""
+maxlength="44"                               >
+</div>
+<div class="field">
+<label for="bs-slot-claim">
+Claim                        </label>
+<input type="text"
+id="bs-slot-claim"
+data-bs-field="claim"
+value="Tostado cada mañana"
+maxlength="70"                               >
+</div>
+<div class="field">
+<label for="bs-slot-contact">
+Contacto                        </label>
+<input type="text"
+id="bs-slot-contact"
+data-bs-field="contact"
+value="https://cafeaurora.example"
+maxlength="42"                               >
+</div>
+<div class="field">
+<label for="bs-slot-logo">
+Logotipo                            <span class="muted">· obligatorio</span>
+</label>
+<select id="bs-slot-logo"
+data-bs-field="logo"
+aria-describedby="bs-slot-logo-hint">
+<option value="auto">Automático, según el fondo</option>
+<option value="light">Variante para fondo claro</option>
+<option value="dark">Variante para fondo oscuro</option>
+<option value="mono">Monocromo</option>
+</select>
+<span class="field__hint" id="bs-slot-logo-hint">
+Sale de tu Brand Kit. Para cambiarlo, cámbialo allí una vez
+y cambia en todas las piezas nuevas.
+</span>
+</div>
+<div class="field">
+<label for="bs-align">Alineación del texto</label>
+<select id="bs-align" data-bs-field="__align">
+<option value="">Como la diseñó la plantilla</option>
+<option value="left">A la izquierda</option>
+<option value="center">Centrado</option>
+<option value="right">A la derecha</option>
+</select>
+</div>
+<div class="field">
+<label for="bs-type">Tipografía del titular</label>
+<select id="bs-type" data-bs-field="__type" aria-describedby="bs-type-hint">
+<option value="display">La de titulares de tu marca</option>
+<option value="body">La de texto</option>
+<option value="mono">La monoespaciada</option>
+</select>
+<span class="field__hint" id="bs-type-hint">
+Las tres salen de tu Brand Kit. Aquí no se sube ninguna fuente:
+una tipografía se elige una vez, en el kit, y vale para todo.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-surface">Color · Fondo</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-surface"
+data-bs-field="__color_surface"
+value="#F8F1E7"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-surface-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-surface"
+value="#F8F1E7"
+tabindex="-1"
+aria-label="Elegir el color «Fondo» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-surface-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-ink">Color · Tinta</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-ink"
+data-bs-field="__color_ink"
+value="#1D1512"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-ink-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-ink"
+value="#1D1512"
+tabindex="-1"
+aria-label="Elegir el color «Tinta» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-ink-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-accent">Color · Acento</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-accent"
+data-bs-field="__color_accent"
+value="#F2A63B"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-accent-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-accent"
+value="#F2A63B"
+tabindex="-1"
+aria-label="Elegir el color «Acento» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-accent-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-logo-pos">Posición del logotipo</label>
+<select id="bs-logo-pos" data-bs-field="__logo_pos" aria-describedby="bs-logo-pos-hint">
+<option value="auto">Donde la puso la plantilla</option>
+<option value="top-left">Arriba a la izquierda</option>
+<option value="top-center">Arriba en el centro</option>
+<option value="top-right">Arriba a la derecha</option>
+<option value="middle-left">En medio a la izquierda</option>
+<option value="middle-center">En el centro</option>
+<option value="middle-right">En medio a la derecha</option>
+<option value="bottom-left">Abajo a la izquierda</option>
+<option value="bottom-center">Abajo en el centro</option>
+<option value="bottom-right">Abajo a la derecha</option>
+</select>
+<span class="field__hint" id="bs-logo-pos-hint">
+Conserva el margen que le dio la plantilla: se mueve de esquina,
+no se pega al borde.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-tags">Etiquetas</label>
+<input type="text"
+id="bs-piece-tags"
+data-bs-field="__tags"
+maxlength="120"
+placeholder="campaña, otoño"
+aria-describedby="bs-piece-tags-hint">
+<span class="field__hint" id="bs-piece-tags-hint">
+Separadas por comas. Es por lo que se busca en la biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-alt">Texto alternativo</label>
+<input type="text"
+id="bs-piece-alt"
+data-bs-field="__alt"
+maxlength="180"
+aria-describedby="bs-piece-alt-hint">
+<span class="field__hint" id="bs-piece-alt-hint">
+Lo que describirá la imagen cuando la publiques. Se guarda con
+la pieza para que no haya que reescribirlo cada vez.
+</span>
+</div>
+</div>
+<div class="bs-actions">
+<button type="button" class="btn btn--primary" data-bs-save hidden>
+Guardar en mi biblioteca
+</button>
+<button type="button" class="btn btn--ghost" data-bs-download hidden>
+Descargar el PNG
+</button>
+<a class="btn btn--quiet" href="../mi-marca/piezas.html">Ver mi biblioteca</a>
+</div>
+<p class="bs-panel__note" data-bs-save-note>
+Para componer y guardar una pieza hace falta JavaScript: la
+tipografía la mide el navegador, no el servidor. Es el coste de que
+el resultado tenga el texto bien compuesto, y preferimos decirlo
+aquí que enseñarte un botón que no hace nada. El catálogo, los
+filtros y esta ficha se leen igual sin él.
+</p>
+<p class="bs-panel__note" role="status" aria-live="polite" data-bs-status></p>
+<div class="bs-report" data-bs-notices role="status" aria-live="polite" hidden></div>
+</div>
+</div>
+<div class="mt-xl">
+<p class="bs-limit">
+<span class="bs-limit__title">La pieza se compone en tu navegador</span>
+No hay generación sin una pestaña abierta, y el mismo contenido puede
+dar ficheros que no son idénticos byte a byte en dos navegadores
+distintos. Lo que vale es el fichero que se guarda, no la receta.
+</p>
+<p class="bs-limit">
+<span class="bs-limit__title">Tu foto no sale de tu equipo</span>
+La imagen de fondo la lee el navegador y se dibuja en el lienzo. Al
+servidor llega la pieza ya compuesta, nunca el original.
+</p>
+</div>
+</div>
+</section><script type="application/json" id="bs-piece-data">{"engine":1,"catalog_version":1,"template":{"schema":1,"slug":"fondo-videollamada-corporativo","name":"Fondo de videollamada · Corporativo","version":"1.0.0","preset":"vc.background","family":"wallpaper","summary":"Fondo de 1920×1080 con la marca a la izquierda y la derecha libre para la persona. En tu propia ventana lo verás espejado; tus interlocutores no.","engine":{"min":1,"max":1},"tokens":{"surface":"{{brand.colors.surface}}","ink":"{{brand.colors.ink}}","meta":"{{brand.colors.primary_ink}}","panel":"{{brand.colors.primary}}","accent":"{{brand.colors.accent}}","display":"{{brand.fonts.display.family}}","displayWeight":"{{brand.fonts.display.weight}}","body":"{{brand.fonts.body.family}}","mono":"{{brand.fonts.mono.family}}"},"slots":[{"id":"person","type":"text","label":"Nombre","required":false,"max_chars":34,"rows":0,"default":"{{brand.name}}","help":"","options":[]},{"id":"role","type":"text","label":"Puesto","required":false,"max_chars":44,"rows":0,"default":"","help":"","options":[]},{"id":"claim","type":"text","label":"Claim","required":false,"max_chars":70,"rows":0,"default":"{{brand.claim}}","help":"","options":[]},{"id":"contact","type":"text","label":"Contacto","required":false,"max_chars":42,"rows":0,"default":"{{brand.website}}","help":"","options":[]},{"id":"logo","type":"logo","label":"Logotipo","required":true,"max_chars":0,"rows":0,"default":"auto","help":"","options":[]}],"layers":[{"id":"bg","type":"rect","box":{"x":0,"y":0,"w":1920,"h":1080,"anchor":"top-left"},"style":{"fill":"{{tokens.surface}}"}},{"id":"panel","type":"rect","box":{"x":0,"y":0,"w":780,"h":1080,"anchor":"top-left"},"style":{"fill":"{{tokens.panel}}","alpha":"0.1"}},{"id":"rule","type":"rect","box":{"x":120,"y":180,"w":6,"h":104,"anchor":"top-left"},"style":{"fill":"{{tokens.accent}}"}},{"id":"logo","type":"logo","slot":"logo","box":{"x":160,"y":180,"w":340,"h":104,"anchor":"top-left"},"style":{"fit":"contain","align":"left","variant":"auto"}},{"id":"person","type":"text","slot":"person","visible_if":"slot.person.present","box":{"x":160,"y":460,"w":620,"h":58,"anchor":"bottom-left"},"style":{"family":"{{tokens.display}}","weight":"{{tokens.displayWeight}}","size":"48","tracking":"-0.015","color":"{{tokens.ink}}","align":"left","baseline":"alphabetic"},"fit":{"mode":"shrink","min_size":28,"max_size":48,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"role","type":"text","slot":"role","visible_if":"slot.role.present","box":{"x":160,"y":0,"w":620,"h":40,"anchor":"top-left","follows":"person","gap":14},"style":{"family":"{{tokens.body}}","weight":"500","size":"30","color":"{{tokens.meta}}","alpha":"0.85","align":"left","baseline":"top"},"fit":{"mode":"shrink","min_size":20,"max_size":30,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"claim","type":"textblock","slot":"claim","visible_if":"slot.claim.present","box":{"x":160,"y":640,"w":620,"h":150,"anchor":"top-left"},"style":{"family":"{{tokens.body}}","weight":"500","size":"32","color":"{{tokens.ink}}","align":"left"},"fit":{"mode":"wrap-shrink","min_size":22,"max_size":32,"step":1,"max_lines":3,"line_height":1.32,"balance":false,"overflow":"ellipsis"}},{"id":"contact","type":"text","slot":"contact","visible_if":"slot.contact.present","box":{"x":160,"y":900,"w":620,"h":40,"anchor":"bottom-left"},"style":{"family":"{{tokens.mono}}","weight":"400","size":"26","tracking":"0.05","color":"{{tokens.meta}}","alpha":"0.85","align":"left","baseline":"middle"},"fit":{"mode":"shrink","min_size":18,"max_size":26,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}}],"fingerprint":"d786367568bb996bc8afb593b3de3088c00bf6bf136b7aae34caf887496cf335","style":"corporate","contrast":[{"id":"nombre-sobre-fondo","label":"Nombre y claim sobre el fondo","text":"ink","on":"surface","min":4.5,"alpha":1,"fallback":"auto","advice":""},{"id":"puesto-sobre-fondo","label":"Puesto y contacto sobre el fondo","text":"meta","on":"surface","min":4.5,"alpha":0.85,"fallback":"ink","advice":"Un fondo de videollamada se ve comprimido y a tamaño pequeño: aquí el contraste justo no basta, y por eso se mide con la opacidad real."},{"id":"filete-de-acento","label":"Filete de acento sobre el fondo","text":"accent","on":"surface","min":3,"alpha":1,"fallback":"meta","advice":""}]},"preset":{"key":"vc.background","rev":1,"name":"Fondo de videollamada","platform":"videocall","width":1920,"height":1080,"ratio":"16:9","safe":{"top":120,"right":560,"bottom":160,"left":120},"safe_shape":"rect","scale":1,"formats":["png","jpg"],"max_bytes":6000000,"notes":"Las tres aplicaciones habituales comparten geometría. Dos cosas que no se pueden olvidar: el centro derecho lo ocupa la persona, y la autovista está espejada, así que el logotipo se coloca a la derecha del lienzo para que el interlocutor lo vea a la izquierda."},"limits":{"max_pixels_safe":16777216,"max_side_safe":4096,"max_pixels_hard":33554432,"export_scales":[1,2],"max_export_bytes":8000000},"guard":{"ok":true,"level":"ok","width":1920,"height":1080,"scale":1,"pixels":2073600,"side":1920,"megapixels":2.1,"message":"La pieza mide 1920×1080 (2,1 megapíxeles) y se dibuja sin problema."},"max_scale":2,"brand":null}</script>

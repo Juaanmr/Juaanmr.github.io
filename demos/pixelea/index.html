@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Webs que pasan la prueba · PIXELEA.</title>
+<meta name="description" content="Estudio que diseña, construye, repara y valida webs. Cada proyecto pasa una revisión técnica y de seguridad con alcance, fecha, responsable, resultado y caducidad por escrito.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Manrope[wght].subset.woff2">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-pagina="index" data-raiz="">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<div class="v-header__sentinel" aria-hidden="true"></div>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<header class="v-header" data-header>
+<div class="l-shell">
+<div class="v-header__bar">
+<a class="v-logo" href="index.html">
+<span class="u-visually-hidden">PIXELEA. Inicio</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</a>
+<nav class="v-nav" aria-label="Principal">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<div class="v-header__actions">
+<div class="v-theme-toggle" role="radiogroup" aria-label="Tema de la interfaz" hidden>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+<span class="v-theme-toggle__thumb" aria-hidden="true"></span>
+</div>
+<p class="u-visually-hidden" role="status" id="v-theme-status"></p>
+<a class="v-btn v-btn--primary v-header__cta" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<button type="button" class="v-btn v-btn--icon v-header__burger" hidden
+data-nav-toggle aria-expanded="false" aria-controls="v-nav-drawer"
+aria-label="Abrir el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+</div>
+</div>
+</div>
+<dialog class="v-nav__drawer" id="v-nav-drawer" aria-label="Menú de navegación">
+<div class="v-nav__drawer-head">
+<span class="v-logo v-logo--drawer" aria-hidden="true">
+<span class="v-logo__text">PIXELEA</span>
+<span class="v-logo__dot"></span>
+</span>
+<button type="button" class="v-btn v-btn--icon" data-nav-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<nav class="v-nav v-nav--drawer" aria-label="Navegación del menú">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<a class="v-btn v-btn--primary v-nav__drawer-cta" href="contacto.html">
+Contar qué necesitas            <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</dialog>
+</header>
+<main id="contenido" tabindex="-1">
+<section class="hero section--black home-hero" id="inicio">
+<div class="wrap hero__grid">
+<div class="home-hero__text">
+<p class="label label--accent">
+<span class="label__dot" aria-hidden="true"></span>
+Diseño · Desarrollo · Reparación · Validación            </p>
+<h1 class="hero__title mt-md">
+<span class="l1">Diseñamos, construimos y reparamos.</span>
+<span class="l2">Webs que pasan la prueba<span class="dot">.</span></span>
+</h1>
+<p class="hero__lead measure--narrow mt-md">Cada proyecto pasa una revisión técnica y de seguridad antes de entregarse. Te decimos qué se miró, cuándo, quién lo miró, qué salió y hasta cuándo vale.</p>
+<div class="cluster cluster--md mt-lg home-hero__actions">
+<a class="btn btn--primary btn--lg" href="servicios.html">
+Ver los servicios                            <svg class="v-icon btn__arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<a class="btn btn--ghost btn--lg" href="contacto.html?asunto=general">
+Contar qué necesitas                        </a>
+</div>
+<ul class="cluster mt-lg" role="list">
+<li class="chip">12 servicios</li>
+<li class="chip">6 etapas de proceso</li>
+<li class="chip">Objetivo AA en accesibilidad</li>
+</ul>
+</div>
+<div class="sweep home-hero__sign">
+<span class="sweep__glow" aria-hidden="true"></span>
+<span class="sweep__mesh" aria-hidden="true"></span>
+<span class="sweep__done" aria-hidden="true"></span>
+<span class="sweep__line" aria-hidden="true"></span>
+<div class="sweep__stamp">
+<p class="stamp">
+<span class="stamp__tick">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+</span>
+<span class="stamp__text">
+<span class="stamp__title">Pixelea Verified</span>
+<span class="stamp__code">PXL-2026-00000 · ejemplo</span>
+</span>
+</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--rule home-intro" id="intro">
+<div class="wrap split-70">
+<p class="claim reveal">
+<span class="l1">La mayoría de las webs se entregan sin que nadie las haya</span>
+<span class="l2">probado<span class="dot">.</span></span>
+</p>
+<div class="stack reveal">
+<p class="muted measure">Se entregan porque funcionan en el portátil de quien las hizo. Después llega el móvil de un cliente, un formulario que no envía y una dependencia sin actualizar desde hace dos años.</p>
+<p class="muted measure">Aquí un proyecto no termina cuando se ve bien. Termina cuando hay un documento que dice qué se revisó, en qué fecha, quién lo hizo, qué salió y hasta cuándo vale.</p>
+<p class="muted measure">No es magia y no es una garantía. Es un método, escrito y repetible, y se puede comprobar.</p>
+</div>
+</div>
+</section>
+<section class="section section--raised home-services" id="servicios">
+<div class="wrap">
+<div class="sechead">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Servicios</p>
+<div class="sechead__body">
+<h2>Doce servicios, tres cosas<span class="dot">.</span></h2>
+<p class="muted mt-md">Construir lo que no existe. Arreglar lo que ya existe. Y comprobar que lo que hay aguanta.</p>
+</div>
+</div>
+<div class="rail home-services__group reveal">
+<div class="rail__side">
+<h3 class="label">Construir</h3>
+<p class="micro faint">Cuando no hay nada, o cuando lo que hay hay que rehacerlo entero.</p>
+</div>
+<ul class="rail__body index-list" role="list">
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/diseno-web.html">Diseño web</a>
+</h4>
+<p class="index-list__note">El sistema visual y todas las pantallas.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/ux-ui.html">UX/UI</a>
+</h4>
+<p class="index-list__note">Que quien entra haga lo que venía a hacer.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/desarrollo-web.html">Desarrollo web</a>
+</h4>
+<p class="index-list__note">Del diseño aprobado al sitio en producción.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/rediseno-web.html">Rediseño web</a>
+</h4>
+<p class="index-list__note">Rehacerla sin perder lo que ya funcionaba.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+</ul>
+</div>
+<div class="rail home-services__group reveal">
+<div class="rail__side">
+<h3 class="label">Mejorar</h3>
+<p class="micro faint">Cuando la web existe y el problema es que no rinde.</p>
+</div>
+<ul class="rail__body index-list" role="list">
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/reparacion-web.html">Reparación web</a>
+</h4>
+<p class="index-list__note">Se ha roto algo y hay que averiguar qué.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/rendimiento-web.html">Rendimiento web</a>
+</h4>
+<p class="index-list__note">Medir, corregir y volver a medir.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/seo-tecnico.html">SEO técnico</a>
+</h4>
+<p class="index-list__note">Que se pueda rastrear, indexar y entender.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/mantenimiento-web.html">Mantenimiento web</a>
+</h4>
+<p class="index-list__note">Actualizaciones, copias y un informe al mes.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+</ul>
+</div>
+<div class="rail home-services__group reveal">
+<div class="rail__side">
+<h3 class="label">Probar y validar</h3>
+<p class="micro faint">Cuando hace falta saber en qué estado está, con fecha y por escrito.</p>
+</div>
+<ul class="rail__body index-list" role="list">
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/accesibilidad-web.html">Accesibilidad web</a>
+</h4>
+<p class="index-list__note">Revisión contra WCAG 2.2 AA, criterio a criterio.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/seguridad-web.html">Seguridad web</a>
+</h4>
+<p class="index-list__note">Revisar la configuración y corregir lo acordado.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/auditoria-web.html">Auditoría web</a>
+</h4>
+<p class="index-list__note">Saber qué te llevas antes de firmar.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h4 class="index-list__name">
+<a href="servicios/validacion-web.html">Validación</a>
+</h4>
+<p class="index-list__note">El certificado, con su alcance y su caducidad.</p>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+</ul>
+</div>
+<p class="home-services__more">
+<a class="btn btn--quiet" href="servicios.html">
+Ver los doce servicios                    <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+</section>
+<section class="section section--rule home-work" id="trabajo">
+<div class="wrap split-40">
+<div class="home-work__text reveal">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Trabajo seleccionado</p>
+<h2 class="mt-md">Aquí todavía no hay ningún caso<span class="dot">.</span></h2>
+<p class="muted measure mt-md">Podríamos rellenar esta sección con logotipos y capturas. No vamos a hacerlo. Un caso se publica aquí cuando cumple las tres condiciones, y no antes.</p>
+<div class="disclaim mt-lg">
+<ul class="disclaim__list" role="list">
+<li class="disclaim__item">Permiso por escrito del cliente para publicarlo.</li>
+<li class="disclaim__item">Cifras medidas, con método y fecha, o ninguna cifra.</li>
+<li class="disclaim__item">Alcance de la revisión y su caducidad, igual que en la ficha pública.</li>
+</ul>
+</div>
+<p class="mt-lg">
+<a class="btn btn--quiet" href="contacto.html?asunto=general">
+Hablar de tu proyecto                        <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<figure class="home-work__figure reveal">
+<div class="home-work__art" aria-hidden="true">
+<span class="home-work__word">Primer caso</span>
+</div>
+<figcaption class="label mt-sm">El primer caso · pendiente de publicación</figcaption>
+</figure>
+</div>
+</section>
+<section class="section section--rule home-templates" id="plantillas">
+<div class="wrap">
+<div class="sechead">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Ready-made webs</p>
+<div class="sechead__body">
+<h2>Nueve plantillas, una por sector<span class="dot">.</span></h2>
+<p class="muted mt-md">Estructura, contenido de ejemplo y un diseño ya resuelto para nueve sectores. Se personalizan con tu contenido y con tu marca.</p>
+</div>
+</div>
+</div>
+<div class="strip strip--faded home-strip">
+<ul class="strip__track" role="region" aria-label="Plantillas previstas, lista desplazable" tabindex="0">
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="17" width="86" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="8" y="29" width="60" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__accent" x="8" y="43" width="30" height="7" rx="3.5" fill="currentColor" fill-opacity="0.9"></rect>
+<rect class="home-art__ink" x="102" y="17" width="50" height="33" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="58" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="108" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Corporativa</h3>
+<p class="home-cell__line">Empresa de servicios con equipo y casos.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="144" height="38" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="59" width="64" height="6" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="8" y="69" width="54" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="77" width="60" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="85" width="34" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="86" y="59" width="66" height="6" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="86" y="69" width="58" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="86" y="77" width="62" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__accent" x="86" y="85" width="28" height="5" rx="2.5" fill="currentColor" fill-opacity="0.9"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Clínica</h3>
+<p class="home-cell__line">Especialidades, equipo y petición de cita.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="36" height="74" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="12" y="21" width="24" height="5" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="12" y="30" width="20" height="4" rx="2" fill="currentColor" fill-opacity="0.14"></rect>
+<rect class="home-art__ink" x="12" y="38" width="26" height="4" rx="2" fill="currentColor" fill-opacity="0.14"></rect>
+<rect class="home-art__accent" x="12" y="47" width="18" height="5" rx="2.5" fill="currentColor" fill-opacity="0.9"></rect>
+<rect class="home-art__ink" x="50" y="15" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="50" y="33" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="50" y="51" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="50" y="69" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Restaurante</h3>
+<p class="home-cell__line">Carta, horarios y reserva.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="17" width="86" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="8" y="29" width="60" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__accent" x="8" y="43" width="30" height="7" rx="3.5" fill="currentColor" fill-opacity="0.9"></rect>
+<rect class="home-art__ink" x="102" y="17" width="50" height="33" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="58" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="108" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Abogados</h3>
+<p class="home-cell__line">Áreas de práctica, despacho y contacto.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="144" height="38" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="59" width="64" height="6" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="8" y="69" width="54" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="77" width="60" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="85" width="34" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="86" y="59" width="66" height="6" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="86" y="69" width="58" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="86" y="77" width="62" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__accent" x="86" y="85" width="28" height="5" rx="2.5" fill="currentColor" fill-opacity="0.9"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Inmobiliaria</h3>
+<p class="home-cell__line">Fichas de inmueble con buscador.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="74" height="74" rx="2" fill="currentColor" fill-opacity="0.14"></rect>
+<rect class="home-art__ink" x="90" y="15" width="62" height="7" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="90" y="27" width="52" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="90" y="35" width="58" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="90" y="45" width="62" height="18" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="90" y="67" width="62" height="18" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__accent" x="8" y="80" width="30" height="5" rx="2.5" fill="currentColor" fill-opacity="0.9"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Construcción</h3>
+<p class="home-cell__line">Obras hechas, servicios y presupuesto.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="36" height="74" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="12" y="21" width="24" height="5" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="12" y="30" width="20" height="4" rx="2" fill="currentColor" fill-opacity="0.14"></rect>
+<rect class="home-art__ink" x="12" y="38" width="26" height="4" rx="2" fill="currentColor" fill-opacity="0.14"></rect>
+<rect class="home-art__accent" x="12" y="47" width="18" height="5" rx="2.5" fill="currentColor" fill-opacity="0.9"></rect>
+<rect class="home-art__ink" x="50" y="15" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="50" y="33" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="50" y="51" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="50" y="69" width="102" height="13" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Formación</h3>
+<p class="home-cell__line">Cursos, calendario y matrícula.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="58" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="8" y="28" width="120" height="4" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="40" width="44" height="22" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="58" y="40" width="44" height="22" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="108" y="40" width="44" height="22" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="68" width="44" height="22" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="58" y="68" width="44" height="22" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="108" y="68" width="44" height="22" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__accent" x="8" y="40" width="44" height="3" rx="1.5" fill="currentColor" fill-opacity="0.9"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Belleza</h3>
+<p class="home-cell__line">Tratamientos, precios y reserva.</p>
+</div>
+</li>
+<li class="strip__item">
+<div class="home-cell">
+<div class="home-cell__art">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="17" width="86" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="8" y="29" width="60" height="8" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__accent" x="8" y="43" width="30" height="7" rx="3.5" fill="currentColor" fill-opacity="0.9"></rect>
+<rect class="home-art__ink" x="102" y="17" width="50" height="33" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="8" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="58" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="108" y="60" width="44" height="28" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<h3 class="home-cell__name">Tecnología</h3>
+<p class="home-cell__line">Producto, precios y prueba gratuita.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="wrap home-templates__foot">
+<p><span class="availability availability--open">Disponible</span></p>
+<p class="availability__text measure mt-sm">Las nueve están terminadas: abre la ficha de tu sector, mira cómo queda y pruébala con tu contenido en el Builder.</p>
+<p class="mt-lg">
+<a class="btn btn--ghost" href="plantillas.html">
+Ver las nueve plantillas                    <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+</section>
+<section class="section section--raised home-builder" id="builder">
+<div class="wrap">
+<div class="l-bento">
+<div class="l-bento__cell l-bento__cell--hero reveal">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Pixelea Builder</p>
+<h2 class="mt-md">Coge una plantilla y escribe encima<span class="dot">.</span></h2>
+<p class="muted mt-md">Eliges una de las nueve, metes tu contenido y lo ves cambiar mientras escribes. Guardas el borrador y pides presupuesto desde ahí mismo.</p>
+<p class="mt-lg"><span class="availability availability--open">Disponible</span></p>
+<p class="availability__text mt-sm">Ya puedes usarlo. El borrador es tuyo: nace privado y no se publica hasta que tú compartes el enlace.</p>
+<p class="mt-lg">
+<a class="btn btn--primary" href="builder.html">
+Empezar con una plantilla                            <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<figure class="l-bento__cell l-bento__cell--wide home-builder__preview reveal">
+<div class="home-builder__screen">
+<svg class="home-art home-art--mock" viewBox="0 0 160 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="0" y="0" width="160" height="9" rx="0" fill="currentColor" fill-opacity="0.06"></rect>
+<rect class="home-art__ink" x="26" y="2" width="54" height="5" rx="2.5" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="8" y="15" width="74" height="74" rx="2" fill="currentColor" fill-opacity="0.14"></rect>
+<rect class="home-art__ink" x="90" y="15" width="62" height="7" rx="2" fill="currentColor" fill-opacity="0.2"></rect>
+<rect class="home-art__ink" x="90" y="27" width="52" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="90" y="35" width="58" height="4" rx="2" fill="currentColor" fill-opacity="0.12"></rect>
+<rect class="home-art__ink" x="90" y="45" width="62" height="18" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__ink" x="90" y="67" width="62" height="18" rx="2" fill="currentColor" fill-opacity="0.1"></rect>
+<rect class="home-art__accent" x="8" y="80" width="30" height="5" rx="2.5" fill="currentColor" fill-opacity="0.9"></rect>
+<circle class="home-art__ink" cx="6" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="11" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+<circle class="home-art__ink" cx="16" cy="4.5" r="1.5" fill="currentColor" fill-opacity="0.16"></circle>
+</svg>
+</div>
+<figcaption class="label mt-sm">Vista previa · composición de ejemplo, no es una captura</figcaption>
+</figure>
+<div class="l-bento__cell home-builder__count reveal">
+<p class="figure__n"><em>9</em></p>
+<p class="figure__l mt-sm">Plantillas previstas</p>
+<p class="figure__note mt-sm">Los nueve sectores de la tira de arriba.</p>
+</div>
+<div class="l-bento__cell reveal">
+<p class="disclaim__title">Qué se cambia</p>
+<ul class="disclaim__list mt-sm" role="list">
+<li class="disclaim__item">Textos</li>
+<li class="disclaim__item">Colores</li>
+<li class="disclaim__item">Tipografías</li>
+<li class="disclaim__item">Imágenes</li>
+<li class="disclaim__item">Logotipo</li>
+<li class="disclaim__item">Secciones</li>
+</ul>
+</div>
+<div class="l-bento__cell home-builder__doc reveal">
+<div class="record">
+<div class="record__head">
+<p class="record__code">BORRADOR</p>
+<p class="state state--pending">Privado</p>
+</div>
+<dl class="record__rows">
+<div class="record__row">
+<dt>Quién lo ve</dt>
+<dd>Solo tú, hasta que compartas el enlace</dd>
+</div>
+<div class="record__row">
+<dt>Cuánto dura</dt>
+<dd>90 días sin actividad</dd>
+</div>
+<div class="record__row">
+<dt>Qué se guarda</dt>
+<dd>Tu contenido y tus ajustes</dd>
+</div>
+<div class="record__row">
+<dt>Qué no se guarda</dt>
+<dd>Nada de pago: aquí no se cobra</dd>
+</div>
+</dl>
+<p class="record__foot">El enlace público solo existe si pulsas «Compartir». El guardado automático no publica nada.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--black home-security" id="seguridad">
+<div class="wrap split-70">
+<div class="home-security__argument">
+<p class="label label--accent"><span class="label__dot" aria-hidden="true"></span>Seguridad</p>
+<h2 class="mt-md">Vendemos revisiones, no promesas<span class="dot">.</span></h2>
+<div class="stack mt-lg">
+<p class="muted measure">Una revisión de seguridad dice en qué estado estaba una web el día en que se miró, con qué alcance y quién la miró. Del día siguiente no dice nada, y quien te diga lo contrario te está vendiendo humo.</p>
+<p class="muted measure">Por eso aquí toda afirmación lleva las cinco: alcance, fecha, responsable, resultado y caducidad. Si falta una, no se publica.</p>
+<p class="muted measure">Y lo que se encuentra no se cuenta en público. Publicar el fallo de una web es escribirle el guion al siguiente que pase.</p>
+</div>
+<p class="mt-lg">
+<a class="btn btn--quiet" href="servicios/seguridad-web.html">
+Cómo trabajamos la seguridad                        <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<div class="disclaim home-security__aside">
+<p class="disclaim__title">Lo que no vas a leer aquí</p>
+<ul class="disclaim__list" role="list">
+<li class="disclaim__item">Ninguna promesa de invulnerabilidad.</li>
+<li class="disclaim__item">Ninguna cifra sin origen, método y fecha.</li>
+<li class="disclaim__item">Ningún hallazgo de un cliente, en ningún estado.</li>
+<li class="disclaim__item">Ningún alcance sin fecha de caducidad.</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="section section--rule home-method" id="metodo">
+<div class="wrap">
+<div class="sechead">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>El método PIXELEA</p>
+<div class="sechead__body">
+<h2>Seis etapas, siempre en el mismo orden<span class="dot">.</span></h2>
+<p class="muted mt-md">Ninguna se salta. La quinta y la sexta son las que casi nadie hace, y son las que explican por qué esto se llama PIXELEA.</p>
+</div>
+</div>
+<ul class="home-facts reveal" role="list">
+<li class="figure home-facts__item">
+<p class="figure__n"><em>6</em></p>
+<p class="figure__l">Etapas de proceso</p>
+<p class="figure__note">Definidas por escrito y aplicadas a todo proyecto.</p>
+</li>
+<li class="figure home-facts__item">
+<p class="figure__n"><em>AA</em></p>
+<p class="figure__l">Objetivo de accesibilidad</p>
+<p class="figure__note">WCAG 2.2 nivel AA como objetivo de entrega.</p>
+</li>
+<li class="figure home-facts__item">
+<p class="figure__n"><em>100 %</em></p>
+<p class="figure__l">Proyectos revisados</p>
+<p class="figure__note">Métrica de proceso: todos pasan por las etapas 4 y 5.</p>
+</li>
+</ul>
+<div class="method home-method__list">
+<details class="method__item" name="metodo" open>
+<summary>
+<span class="method__step">01</span>
+<h3 class="home-method__title">
+Entender                            <span class="home-method__code">Discover</span>
+</h3>
+<span class="method__sign" aria-hidden="true"></span>
+</summary>
+<div class="method__body">
+<dl class="home-method__pairs">
+<dt>Qué pasa</dt>
+<dd>Averiguamos qué tiene que conseguir la web, para quién, con qué contenido y con qué límites de tiempo y de dinero. Se inventaría lo que ya existe y se decide qué sobrevive.</dd>
+<dt>Qué se entrega</dt>
+<dd>Documento de alcance: objetivo, público, mapa de páginas, lista de lo que entra y de lo que no, y los riesgos que ya se ven.</dd>
+</dl>
+</div>
+</details>
+<details class="method__item" name="metodo">
+<summary>
+<span class="method__step">02</span>
+<h3 class="home-method__title">
+Diseñar                            <span class="home-method__code">Design</span>
+</h3>
+<span class="method__sign" aria-hidden="true"></span>
+</summary>
+<div class="method__body">
+<dl class="home-method__pairs">
+<dt>Qué pasa</dt>
+<dd>Se define el sistema —tipografía, color, espaciado, componentes— y se diseñan todas las pantallas en los dos temas, incluidas las de error y las que están vacías.</dd>
+<dt>Qué se entrega</dt>
+<dd>El sistema de diseño, todas las plantillas en claro y en oscuro, y la tabla de contraste de cada par de colores con su cifra.</dd>
+</dl>
+</div>
+</details>
+<details class="method__item" name="metodo">
+<summary>
+<span class="method__step">03</span>
+<h3 class="home-method__title">
+Construir                            <span class="home-method__code">Build</span>
+</h3>
+<span class="method__sign" aria-hidden="true"></span>
+</summary>
+<div class="method__body">
+<dl class="home-method__pairs">
+<dt>Qué pasa</dt>
+<dd>Se maqueta y se programa: plantillas, formularios, panel de edición y despliegue. La configuración de seguridad se instala el primer día, no el último.</dd>
+<dt>Qué se entrega</dt>
+<dd>El sitio en un entorno de pruebas con su panel, sus copias automáticas y su procedimiento de restauración.</dd>
+</dl>
+</div>
+</details>
+<details class="method__item" name="metodo">
+<summary>
+<span class="method__step">04</span>
+<h3 class="home-method__title">
+Probar                            <span class="home-method__code">Test</span>
+</h3>
+<span class="method__sign" aria-hidden="true"></span>
+</summary>
+<div class="method__body">
+<dl class="home-method__pairs">
+<dt>Qué pasa</dt>
+<dd>Se prueba lo construido: navegadores, un móvil de verdad, teclado, lector de pantalla, formularios que se hacen fallar a propósito y rendimiento medido.</dd>
+<dt>Qué se entrega</dt>
+<dd>Informe de pruebas con lo que falló, lo que se corrigió y lo que se propone dejar como está, con el motivo de cada decisión.</dd>
+</dl>
+</div>
+</details>
+<details class="method__item" name="metodo">
+<summary>
+<span class="method__step">05</span>
+<h3 class="home-method__title">
+Auditar                            <span class="home-method__code">Audit</span>
+</h3>
+<span class="method__sign" aria-hidden="true"></span>
+</summary>
+<div class="method__body">
+<dl class="home-method__pairs">
+<dt>Qué pasa</dt>
+<dd>Revisión técnica y de seguridad con el alcance acordado por escrito: configuración, dependencias, subidas, sesiones, permisos, accesibilidad y estructura.</dd>
+<dt>Qué se entrega</dt>
+<dd>Informe con alcance, fecha, responsable, resultado por área y caducidad, con los hallazgos priorizados. El informe es tuyo y no se publica en ninguna parte.</dd>
+</dl>
+</div>
+</details>
+<details class="method__item" name="metodo">
+<summary>
+<span class="method__step">06</span>
+<h3 class="home-method__title">
+Validar                            <span class="home-method__code">Validate</span>
+</h3>
+<span class="method__sign" aria-hidden="true"></span>
+</summary>
+<div class="method__body">
+<dl class="home-method__pairs">
+<dt>Qué pasa</dt>
+<dd>Se corrige lo acordado, se vuelve a verificar lo corregido sobre la web, y se emite el certificado. Quien ha auditado no firma: firma otra persona.</dd>
+<dt>Qué se entrega</dt>
+<dd>Certificado con su código, ficha pública, sello embebible y fecha de vigencia. Y un aviso antes de que caduque.</dd>
+</dl>
+</div>
+</details>
+</div>
+<p class="home-method__notice micro measure mt-lg">Las duraciones son orientativas y dependen del alcance. Ninguna es un compromiso hasta que está en el presupuesto firmado. Y ninguna etapa se salta: si un encargo empieza en la tercera porque el diseño ya existe, se escribe qué no se ha hecho y qué consecuencias tiene.</p>
+<p class="mt-lg">
+<a class="btn btn--ghost" href="metodo.html">
+Ver el método completo                    <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+</section>
+<section class="section section--raised home-verified" id="verified">
+<div class="wrap split-40">
+<div class="home-verified__text reveal">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Pixelea Verified</p>
+<h2 class="mt-md">Una ficha pública que se puede comprobar<span class="dot">.</span></h2>
+<p class="muted measure mt-md">Cada validación tiene un código, una página pública y un sello que puedes pegar en tu web. El sello no dice que tu web sea inexpugnable: dice qué se revisó, cuándo y hasta cuándo vale.</p>
+<dl class="home-keys mt-lg">
+<div class="home-keys__row">
+<dt>Alcance</dt>
+<dd>Qué se ha mirado, escrito en positivo.</dd>
+</div>
+<div class="home-keys__row">
+<dt>Fecha</dt>
+<dd>El día en que se completó la revisión.</dd>
+</div>
+<div class="home-keys__row">
+<dt>Responsable</dt>
+<dd>Quién la condujo y quién la firmó. No son la misma persona.</dd>
+</div>
+<div class="home-keys__row">
+<dt>Resultado</dt>
+<dd>Qué salió, sin el detalle de ningún fallo concreto.</dd>
+</div>
+<div class="home-keys__row">
+<dt>Vigencia</dt>
+<dd>Hasta cuándo vale. Cuando caduca, el sello cambia solo.</dd>
+</div>
+</dl>
+<p class="mt-lg"><span class="availability availability--soon">En construcción</span></p>
+<p class="availability__text measure mt-sm">La consulta pública todavía no está abierta. Hoy se puede contratar la auditoría y el ciclo de correcciones; la ficha se publica en cuanto abra el registro.</p>
+<div class="cluster mt-md">
+<a class="btn btn--quiet" href="servicios/validacion-web.html">
+Cómo se emite una validación                            <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</div>
+</div>
+<div class="home-verified__doc reveal">
+<div class="record">
+<div class="record__head">
+<p class="record__code">PXL-2026-00000</p>
+<p class="state state--validated">
+<svg class="v-icon" width="14" height="14" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+Validado                    </p>
+</div>
+<dl class="record__rows">
+<div class="record__row">
+<dt>Alcance</dt>
+<dd>Sitio público, formularios y panel de edición</dd>
+</div>
+<div class="record__row">
+<dt>Revisión</dt>
+<dd>Técnica y de seguridad</dd>
+</div>
+<div class="record__row">
+<dt>Fecha</dt>
+<dd>27 dic 2026</dd>
+</div>
+<div class="record__row">
+<dt>Responsable</dt>
+<dd>Auditoría y firma: dos personas distintas</dd>
+</div>
+<div class="record__row">
+<dt>Vigente hasta</dt>
+<dd>27 jun 2027</dd>
+</div>
+</dl>
+<p class="record__foot">Ficha de ejemplo: el código 00000 no se emite nunca. Una ficha real acredita que se completó una revisión con el alcance y en la fecha indicados. No constituye garantía de ausencia de vulnerabilidades.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--rule home-brand" id="brand">
+<div class="wrap home-brand__grid">
+<div class="home-brand__text reveal">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Pixelea Brand Studio</p>
+<h2 class="mt-md">Tu marca, guardada una sola vez<span class="dot">.</span></h2>
+<p class="muted mt-md">Guardas logotipo, colores y tipografías una vez. A partir de ahí se generan las piezas que siempre acabas pidiendo sueltas, con el mismo criterio en todas.</p>
+<p class="micro faint mt-md">Las ocho muestras son composiciones generadas por el propio sistema. No son piezas de ningún cliente.</p>
+<p class="mt-lg"><span class="availability availability--open">Disponible</span></p>
+<p class="availability__text mt-sm">Ya puedes usarlo: guardas el Brand Kit una vez y descargas las piezas sueltas o en un paquete.</p>
+<p class="mt-lg">
+<a class="btn btn--ghost" href="brand-studio.html">
+Abrir el Brand Studio                        <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<ul class="home-brand__sheet reveal" role="list">
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="16" y="78" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<circle class="home-art__ink" cx="40" cy="42" r="28" fill="currentColor" fill-opacity="0.13"></circle>
+<circle class="home-art__accent" cx="68" cy="66" r="18" fill="none" stroke="currentColor" stroke-opacity="0.85" stroke-width="5"></circle>
+</svg>
+</div>
+<p class="tile__label">Favicon</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="16" y="82" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<circle class="home-art__ink" cx="40" cy="42" r="28" fill="currentColor" fill-opacity="0.13"></circle>
+<path class="home-art__accent" d="M50 66 A18 18 0 0 1 86 66 Z" fill="currentColor" fill-opacity="0.85"></path>
+</svg>
+</div>
+<p class="tile__label">Iconos</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__accent" x="50" y="48" width="36" height="36" rx="2" fill="currentColor" fill-opacity="0.85"></rect>
+<rect class="home-art__ink" x="16" y="84" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<path class="home-art__ink" d="M40 14 L68 70 L12 70 Z" fill="currentColor" fill-opacity="0.13"></path>
+</svg>
+</div>
+<p class="tile__label">Firma de correo</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="16" y="78" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<path class="home-art__ink" d="M40 14 L68 70 L12 70 Z" fill="currentColor" fill-opacity="0.13"></path>
+<path class="home-art__accent" d="M68 48 L86 84 L50 84 Z" fill="currentColor" fill-opacity="0.85"></path>
+</svg>
+</div>
+<p class="tile__label">Post cuadrado</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="16" y="80" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<circle class="home-art__ink" cx="40" cy="42" r="28" fill="none" stroke="currentColor" stroke-opacity="0.13" stroke-width="5"></circle>
+<path class="home-art__accent" d="M68 48 L86 84 L50 84 Z" fill="currentColor" fill-opacity="0.85"></path>
+</svg>
+</div>
+<p class="tile__label">Banner</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="16" y="84" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<circle class="home-art__ink" cx="40" cy="42" r="28" fill="none" stroke="currentColor" stroke-opacity="0.13" stroke-width="5"></circle>
+<path class="home-art__accent" d="M68 48 L86 84 L50 84 Z" fill="currentColor" fill-opacity="0.85"></path>
+</svg>
+</div>
+<p class="tile__label">Fondo de videollamada</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="16" y="80" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<circle class="home-art__ink" cx="40" cy="42" r="28" fill="currentColor" fill-opacity="0.13"></circle>
+<circle class="home-art__accent" cx="68" cy="66" r="18" fill="currentColor" fill-opacity="0.85"></circle>
+</svg>
+</div>
+<p class="tile__label">Tarjeta</p>
+</li>
+<li class="tile">
+<div class="tile__art">
+<svg class="home-art home-art--shapes" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<rect class="home-art__ink" x="12" y="14" width="56" height="56" rx="2" fill="currentColor" fill-opacity="0.13"></rect>
+<rect class="home-art__ink" x="16" y="80" width="68" height="2" rx="1" fill="currentColor" fill-opacity="0.28"></rect>
+<path class="home-art__accent" d="M68 48 L86 84 L50 84 Z" fill="currentColor" fill-opacity="0.85"></path>
+</svg>
+</div>
+<p class="tile__label">Imagen OG</p>
+</li>
+</ul>
+</div>
+</section>
+<section class="section section--rule home-merch" id="merch">
+<div class="wrap split-70">
+<div class="home-merch__text reveal">
+<p class="label"><span class="label__dot" aria-hidden="true"></span>Merchandising</p>
+<h2 class="mt-md">Y lo que se imprime, también<span class="dot">.</span></h2>
+<p class="muted measure mt-md">Camisetas, tazas, libretas, bolsas y papelería con tu marca puesta donde toca. Subes el logotipo, eliges color y zona de impresión, y montas una solicitud de presupuesto.</p>
+<p class="small measure mt-md">Aquí no se paga online. Se pide presupuesto y se responde con un precio cerrado.</p>
+<ul class="cluster mt-lg" role="list">
+<li class="chip">Textil</li>
+<li class="chip">Papelería</li>
+<li class="chip">Oficina</li>
+<li class="chip">Eventos</li>
+<li class="chip">Packaging</li>
+</ul>
+<p class="mt-lg"><span class="availability availability--soon">En construcción</span></p>
+<p class="availability__text measure mt-sm">El catálogo se está montando. Si ya sabes lo que necesitas, se puede presupuestar hablando.</p>
+<p class="mt-lg">
+<a class="btn btn--ghost" href="contacto.html?asunto=merchandising">
+Pedir presupuesto de merchandising                        <svg class="v-icon btn__arrow" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<figure class="home-merch__figure reveal">
+<div class="home-merch__art">
+<svg class="home-art home-art--product" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+<path class="home-art__ink" d="M31 14 L43 10 Q50 18 57 10 L69 14 L84 24 L75 37 L67 32 L67 89 L33 89 L33 32 L25 37 L16 24 Z" fill="currentColor" fill-opacity="0.06"></path>
+<path class="home-art__edge" d="M31 14 L43 10 Q50 18 57 10 L69 14 L84 24 L75 37 L67 32 L67 89 L33 89 L33 32 L25 37 L16 24 Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"></path>
+<rect class="home-art__accent" x="39" y="38" width="22" height="27" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"></rect>
+</svg>
+</div>
+<figcaption class="label mt-sm">Área de personalización · ejemplo</figcaption>
+</figure>
+</div>
+</section>
+<section class="section section--rule home-close" id="contacto">
+<div class="wrap wrap--narrow">
+<div class="cta cta--center">
+<h2 class="cta__title reveal">
+<span class="l1">Cuéntanos qué tienes</span>
+<span class="l2">y qué falla<span class="dot">.</span></span>
+</h2>
+<p class="cta__lead measure--narrow reveal">Te respondemos con qué haríamos, en qué orden y qué se entrega en cada etapa. Sin compromiso y sin llamarte doce veces.</p>
+<div class="cta__actions reveal">
+<a class="btn btn--primary btn--lg" href="contacto.html?asunto=general">
+Contar qué necesitas                        <svg class="v-icon btn__arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</div>
+</div>
+<div class="home-close__doors">
+<p class="label home-close__doors-label">O empieza por donde estés</p>
+<ul class="index-list index-list--doors" role="list">
+<li class="index-list__row row--link">
+<h3 class="index-list__name">
+<a href="servicios/diseno-web.html">No tengo web todavía</a>
+</h3>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h3 class="index-list__name">
+<a href="servicios/reparacion-web.html">Tengo una y va mal</a>
+</h3>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+<li class="index-list__row row--link">
+<h3 class="index-list__name">
+<a href="servicios/auditoria-web.html">Quiero que alguien revise la mía</a>
+</h3>
+<span class="index-list__arrow">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<footer class="v-footer">
+<div class="l-shell">
+<div class="v-footer__cta">
+<p class="v-label v-label--accent">
+<span class="v-label__dot" aria-hidden="true"></span>Siguiente paso
+</p>
+<h2 class="v-footer__huge" lang="en">Ready to build something valid<span class="v-footer__mark">?</span></h2>
+<p class="v-footer__claim">Diseñamos. Construimos. Probamos. Validamos.</p>
+<p class="v-footer__lead">
+Cada proyecto pasa una revisión técnica y de seguridad antes de la
+entrega, con su alcance, su fecha, su responsable, su resultado y su
+caducidad por escrito.
+</p>
+<p class="v-footer__actions">
+<a class="v-btn v-btn--primary" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<nav class="v-footer__cols" aria-label="Pie">
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-0">Servicios</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-0">
+<li><a class="v-footer__link" href="servicios/accesibilidad-web.html">Accesibilidad web</a></li>
+<li><a class="v-footer__link" href="servicios/seguridad-web.html">Seguridad web</a></li>
+<li><a class="v-footer__link" href="servicios/auditoria-web.html">Auditoría web</a></li>
+<li><a class="v-footer__link" href="servicios/validacion-web.html">Validación</a></li>
+<li><a class="v-footer__link" href="servicios.html">Ver los doce</a></li>
+</ul>
+</div>
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-1">Estudio</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-1">
+<li><a class="v-footer__link" href="metodo.html">El método PIXELEA</a></li>
+<li><a class="v-footer__link" href="estudio.html">El estudio</a></li>
+<li><a class="v-footer__link" href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+<hr class="v-footer__rule">
+<div class="v-footer__meta">
+<p class="v-footer__legal">
+<span class="v-logo v-logo--footer">
+<span class="u-visually-hidden">PIXELEA.</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</span>
+<span class="v-footer__copy">&copy; 2026 · Diseño, desarrollo y validación web</span>
+</p>
+<ul class="v-footer__legal-links">
+<li><a class="v-footer__link" href="legal/aviso-legal.html">Aviso legal</a></li>
+<li><a class="v-footer__link" href="legal/privacidad.html">Privacidad</a></li>
+<li><a class="v-footer__link" href="legal/cookies.html">Cookies</a></li>
+<li><a class="v-footer__link" href="legal/condiciones.html">Condiciones</a></li>
+</ul>
+</div>
+<p class="v-footer__wordmark" aria-hidden="true">PIXELEA<span class="v-footer__wordmark-dot">.</span></p>
+</div>
+</footer>
+<aside class="v-cookies l-cookies no-print"
+id="v-cookies"
+aria-labelledby="v-cookies-title"
+data-cookie-panel
+data-cookie-banner
+data-cookie-version="2"
+hidden>
+<div class="v-cookies__panel card stack">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>Cookies
+</p>
+<h2 class="card__title" id="v-cookies-title">
+Aquí solo hay cookies técnicas
+</h2>
+<p class="card__text">
+Guardamos lo imprescindible en tu navegador: la sesión, el tema que
+elijas y, si montas un presupuesto, lo que has añadido. Todo es técnico
+y está exento de consentimiento, así que <strong>no te pedimos
+ninguno</strong>. No hay analítica, ni publicidad, ni seguimiento entre
+sitios.
+</p>
+<ul class="cluster" role="list">
+<li>
+<span class="chip">
+<span class="mono">pixelea_sid</span>
+<span class="micro faint">Sesión</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cookies</span>
+<span class="micro faint">Tu decisión sobre este aviso</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_theme</span>
+<span class="micro faint">Tema claro u oscuro</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cart</span>
+<span class="micro faint">Presupuesto, si lo montas</span>
+</span>
+</li>
+</ul>
+<form class="cluster cluster--md"
+method="post"
+action="cookies"
+data-cookie-form>
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--primary" name="decision" value="acknowledge">
+Entendido, ocultar el aviso
+</button>
+<a class="btn btn--ghost" href="legal/cookies.html">
+Leer la política            </a>
+</form>
+<p class="micro faint">
+Si algún día añadimos medición de uso, este aviso volverá a salir para
+preguntártelo.
+</p>
+<p class="sr-only" role="status" data-cookie-status></p>
+<div class="alert alert--danger" data-cookie-error hidden>
+<span class="alert__icon">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+</span>
+<span data-cookie-error-text>
+No se ha podido guardar tu decisión. Comprueba la conexión y vuelve a
+pulsar el botón.
+</span>
+</div>
+</div>
+</aside>
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script type="module" src="assets/js/modules/cookies.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/modules/nav.js"></script>
+</body>
+</html>

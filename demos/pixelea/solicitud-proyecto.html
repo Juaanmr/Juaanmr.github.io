@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Pedir un proyecto · PIXELEA.</title>
+<meta name="description" content="Cuéntanos qué proyecto tienes, con qué presupuesto orientativo y para cuándo. Te contestamos con qué haríamos, en qué orden y qué se entrega.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Manrope[wght].subset.woff2">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body data-pagina="solicitud-proyecto" data-raiz="">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<div class="v-header__sentinel" aria-hidden="true"></div>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<header class="v-header" data-header>
+<div class="l-shell">
+<div class="v-header__bar">
+<a class="v-logo" href="index.html">
+<span class="u-visually-hidden">PIXELEA. Inicio</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</a>
+<nav class="v-nav" aria-label="Principal">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<div class="v-header__actions">
+<div class="v-theme-toggle" role="radiogroup" aria-label="Tema de la interfaz" hidden>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="v-theme-toggle__opt" role="radio"
+data-theme-set="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+<span class="v-theme-toggle__thumb" aria-hidden="true"></span>
+</div>
+<p class="u-visually-hidden" role="status" id="v-theme-status"></p>
+<a class="v-btn v-btn--primary v-header__cta" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+<button type="button" class="v-btn v-btn--icon v-header__burger" hidden
+data-nav-toggle aria-expanded="false" aria-controls="v-nav-drawer"
+aria-label="Abrir el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+</div>
+</div>
+</div>
+<dialog class="v-nav__drawer" id="v-nav-drawer" aria-label="Menú de navegación">
+<div class="v-nav__drawer-head">
+<span class="v-logo v-logo--drawer" aria-hidden="true">
+<span class="v-logo__text">PIXELEA</span>
+<span class="v-logo__dot"></span>
+</span>
+<button type="button" class="v-btn v-btn--icon" data-nav-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<nav class="v-nav v-nav--drawer" aria-label="Navegación del menú">
+<ul class="v-nav__list">
+<li class="v-nav__item">
+<a class="v-nav__link" href="servicios.html">Servicios</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="demos.html">Demos</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="instalacion-software.html">Software</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="estudio.html">Estudio</a>
+</li>
+<li class="v-nav__item">
+<a class="v-nav__link" href="contacto.html">Contacto</a>
+</li>
+</ul>
+</nav>
+<a class="v-btn v-btn--primary v-nav__drawer-cta" href="contacto.html">
+Contar qué necesitas            <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</dialog>
+</header>
+<main id="contenido" tabindex="-1">
+<section class="section pagehead">
+<div class="wrap">
+<p class="label label--accent">
+<span class="label__dot" aria-hidden="true"></span>
+Solicitud de proyecto
+</p>
+<h1 class="pagehead__title mt-md">
+<span class="l1">Cuéntanos qué quieres</span>
+<span class="l2">y para cuándo<span class="dot">.</span></span>
+</h1>
+<p class="lead muted measure mt-lg">
+Con el tipo de proyecto, un presupuesto orientativo y el plazo que tienes en
+la cabeza ya podemos contestarte con algo útil: qué haríamos, en qué orden y
+qué se entrega en cada etapa.
+</p>
+<dl class="ledger mt-xl">
+<div class="ledger__row">
+<dt class="label">Cuánto lleva</dt>
+<dd>Unos minutos. Lo que todavía no sepas, déjalo en «Todavía no lo sé».</dd>
+</div>
+<div class="ledger__row">
+<dt class="label">Qué recibes</dt>
+<dd>Una propuesta por escrito, con el alcance acotado y el orden de trabajo.</dd>
+</div>
+<div class="ledger__row">
+<dt class="label">Qué no hacemos</dt>
+<dd>No abrimos tu web desde nuestro servidor. La dirección se guarda como texto.</dd>
+</div>
+</dl>
+</div>
+</section>
+<section class="section section--rule" id="formulario">
+<div class="wrap split-70">
+<div class="stack stack--lg">
+<form class="formshell l-form" method="post" action="envia-solicitud-proyecto" novalidate>
+<input type="hidden" name="_token" value="demo">
+<input type="hidden" name="_ts" value="demo">
+<div class="field field--trap" aria-hidden="true">
+<label for="sp-website">Deja este campo vacío</label>
+<input type="text" id="sp-website" name="website"
+value="" autocomplete="off" tabindex="-1">
+</div>
+<fieldset class="fieldset">
+<legend class="fieldset__legend">
+<span class="fieldset__num" aria-hidden="true">01</span>
+Qué proyecto es
+</legend>
+<div class="field">
+<label for="sp-servicio">
+Servicio <span class="field__opt">opcional</span>
+</label>
+<select id="sp-servicio" name="servicio"
+aria-describedby="sp-servicio-ayuda">
+<option value=""
+selected>
+Todavía no lo sé
+</option>
+<optgroup label="Construir">
+<option value="diseno-web" >
+Diseño web                                        </option>
+<option value="ux-ui" >
+UX/UI                                        </option>
+<option value="desarrollo-web" >
+Desarrollo web                                        </option>
+<option value="rediseno-web" >
+Rediseño web                                        </option>
+</optgroup>
+<optgroup label="Mejorar">
+<option value="reparacion-web" >
+Reparación web                                        </option>
+<option value="rendimiento-web" >
+Rendimiento web                                        </option>
+<option value="seo-tecnico" >
+SEO técnico                                        </option>
+<option value="mantenimiento-web" >
+Mantenimiento web                                        </option>
+</optgroup>
+<optgroup label="Probar y validar">
+<option value="accesibilidad-web" >
+Accesibilidad web                                        </option>
+<option value="seguridad-web" >
+Seguridad web                                        </option>
+<option value="auditoria-web" >
+Auditoría web                                        </option>
+<option value="validacion-web" >
+Validación                                        </option>
+</optgroup>
+</select>
+<p class="field__hint" id="sp-servicio-ayuda">
+Si vienes desde la ficha de un servicio ya viene marcado. Puedes cambiarlo.
+</p>
+</div>
+<div class="field">
+<label for="sp-tipo">Tipo de proyecto</label>
+<select id="sp-tipo" name="tipo" required aria-required="true"
+>
+<option value="" selected>Elige uno</option>
+<option value="new_site" >
+Web nueva                                </option>
+<option value="redesign" >
+Rediseño                                </option>
+<option value="repair" >
+Reparación                                </option>
+<option value="maintenance" >
+Mantenimiento                                </option>
+<option value="seo" >
+SEO técnico                                </option>
+<option value="accessibility" >
+Accesibilidad                                </option>
+<option value="security" >
+Seguridad                                </option>
+<option value="performance" >
+Rendimiento                                </option>
+<option value="other" >
+Otro                                </option>
+</select>
+</div>
+<div class="grid-2">
+<div class="field">
+<label for="sp-presupuesto">Presupuesto orientativo</label>
+<select id="sp-presupuesto" name="presupuesto"
+aria-describedby="sp-presupuesto-ayuda"                                    >
+<option value="lt1k" >
+Menos de 1.000 €                                    </option>
+<option value="1k_3k" >
+Entre 1.000 y 3.000 €                                    </option>
+<option value="3k_7k" >
+Entre 3.000 y 7.000 €                                    </option>
+<option value="7k_15k" >
+Entre 7.000 y 15.000 €                                    </option>
+<option value="gt15k" >
+Más de 15.000 €                                    </option>
+<option value="unknown" selected>
+Todavía no lo sé                                    </option>
+</select>
+<p class="field__hint" id="sp-presupuesto-ayuda">
+Un tramo, no una cifra cerrada. Nos sirve para proponerte algo que puedas pagar.
+</p>
+</div>
+<div class="field">
+<label for="sp-plazo">Para cuándo</label>
+<select id="sp-plazo" name="plazo"
+aria-describedby="sp-plazo-ayuda"                                    >
+<option value="asap" >
+Cuanto antes: ya vamos tarde                                    </option>
+<option value="one_month" >
+Este mes                                    </option>
+<option value="quarter" >
+En los próximos tres meses                                    </option>
+<option value="half_year" >
+En los próximos seis meses                                    </option>
+<option value="flexible" >
+Sin fecha: cuando esté bien hecho                                    </option>
+<option value="unknown" selected>
+Todavía no lo sé                                    </option>
+</select>
+<p class="field__hint" id="sp-plazo-ayuda">
+No pedimos una fecha: una fecha inventada acaba pareciendo un compromiso.
+</p>
+</div>
+</div>
+</fieldset>
+<fieldset class="fieldset">
+<legend class="fieldset__legend">
+<span class="fieldset__num" aria-hidden="true">02</span>
+Qué hace falta
+</legend>
+<div class="field">
+<label for="sp-paginas">
+Cuántas páginas, más o menos <span class="field__opt">opcional</span>
+</label>
+<input type="text" id="sp-paginas" name="paginas" value=""
+inputmode="numeric" autocomplete="off" maxlength="8"
+aria-describedby="sp-paginas-ayuda"                               >
+<p class="field__hint" id="sp-paginas-ayuda">
+Solo el número. Si no lo sabes, déjalo vacío y lo estimamos nosotros.
+</p>
+</div>
+<fieldset class="checkgroup"
+>
+<legend class="checkgroup__legend">
+Qué necesita el proyecto <span class="field__opt">opcional</span>
+</legend>
+<div class="checkgroup__list">
+<label class="check check--boxed" for="sp-necesidad-design">
+<input type="checkbox" id="sp-necesidad-design" name="necesidades[]"
+value="design"
+>
+<span class="check__text">Diseño nuevo</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-content">
+<input type="checkbox" id="sp-necesidad-content" name="necesidades[]"
+value="content"
+>
+<span class="check__text">Textos y contenido</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-ecommerce">
+<input type="checkbox" id="sp-necesidad-ecommerce" name="necesidades[]"
+value="ecommerce"
+>
+<span class="check__text">Tienda online</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-booking">
+<input type="checkbox" id="sp-necesidad-booking" name="necesidades[]"
+value="booking"
+>
+<span class="check__text">Reservas o citas</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-multilingual">
+<input type="checkbox" id="sp-necesidad-multilingual" name="necesidades[]"
+value="multilingual"
+>
+<span class="check__text">Varios idiomas</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-integration">
+<input type="checkbox" id="sp-necesidad-integration" name="necesidades[]"
+value="integration"
+>
+<span class="check__text">Conectar con otro sistema</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-migration">
+<input type="checkbox" id="sp-necesidad-migration" name="necesidades[]"
+value="migration"
+>
+<span class="check__text">Traer la web de otro sitio</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-accessibility">
+<input type="checkbox" id="sp-necesidad-accessibility" name="necesidades[]"
+value="accessibility"
+>
+<span class="check__text">Accesibilidad</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-analytics">
+<input type="checkbox" id="sp-necesidad-analytics" name="necesidades[]"
+value="analytics"
+>
+<span class="check__text">Medición y analítica</span>
+</label>
+<label class="check check--boxed" for="sp-necesidad-training">
+<input type="checkbox" id="sp-necesidad-training" name="necesidades[]"
+value="training"
+>
+<span class="check__text">Formación para gestionarla</span>
+</label>
+</div>
+</fieldset>
+</fieldset>
+<fieldset class="fieldset">
+<legend class="fieldset__legend">
+<span class="fieldset__num" aria-hidden="true">03</span>
+Lo que hay hoy
+</legend>
+<div class="grid-2">
+<div class="field">
+<label for="sp-web">
+Dirección de tu web <span class="field__opt">opcional</span>
+</label>
+<input type="url" id="sp-web" name="web" value=""
+autocomplete="url" inputmode="url" maxlength="255" placeholder="miempresa.es"
+aria-describedby="sp-web-ayuda"                                   >
+<p class="field__hint" id="sp-web-ayuda">
+La guardamos como texto. <strong>Nuestro servidor no la abre</strong>: la mira
+una persona, no un robot.
+</p>
+</div>
+<div class="field">
+<label for="sp-cms">Con qué está hecha</label>
+<select id="sp-cms" name="cms"
+>
+<option value="unknown" selected>
+No lo sé                                    </option>
+<option value="wordpress" >
+WordPress                                    </option>
+<option value="woocommerce" >
+WooCommerce                                    </option>
+<option value="prestashop" >
+PrestaShop                                    </option>
+<option value="shopify" >
+Shopify                                    </option>
+<option value="joomla" >
+Joomla                                    </option>
+<option value="drupal" >
+Drupal                                    </option>
+<option value="wix" >
+Wix                                    </option>
+<option value="squarespace" >
+Squarespace                                    </option>
+<option value="custom" >
+A medida / no lo sé seguro                                    </option>
+</select>
+</div>
+</div>
+<div class="field">
+<label for="sp-mensaje">Cuéntanos qué quieres hacer</label>
+<textarea id="sp-mensaje" name="mensaje" rows="7" maxlength="4000" required aria-required="true"
+                                                                     aria-describedby="sp-mensaje-ayuda"                                  ></textarea>
+<p class="field__hint" id="sp-mensaje-ayuda">
+Qué tienes hoy, qué te gustaría tener y qué te está costando. Con un par de
+párrafos podemos preparar una propuesta de verdad.
+</p>
+</div>
+</fieldset>
+<fieldset class="fieldset">
+<legend class="fieldset__legend">
+<span class="fieldset__num" aria-hidden="true">04</span>
+Dónde te escribimos
+</legend>
+<div class="grid-2">
+<div class="field">
+<label for="sp-nombre">Nombre</label>
+<input type="text" id="sp-nombre" name="nombre" value=""
+autocomplete="name" maxlength="120" required aria-required="true"
+>
+</div>
+<div class="field">
+<label for="sp-email">Correo</label>
+<input type="email" id="sp-email" name="email" value=""
+autocomplete="email" inputmode="email" maxlength="190" required aria-required="true"
+aria-describedby="sp-email-ayuda"                                   >
+<p class="field__hint" id="sp-email-ayuda">Aquí te mandamos la propuesta.</p>
+</div>
+<div class="field">
+<label for="sp-empresa">
+Empresa <span class="field__opt">opcional</span>
+</label>
+<input type="text" id="sp-empresa" name="empresa" value=""
+autocomplete="organization" maxlength="180"
+>
+</div>
+<div class="field">
+<label for="sp-telefono">
+Teléfono <span class="field__opt">opcional</span>
+</label>
+<input type="tel" id="sp-telefono" name="telefono" value=""
+autocomplete="tel" inputmode="tel" maxlength="32"
+aria-describedby="sp-telefono-ayuda"                                   >
+<p class="field__hint" id="sp-telefono-ayuda">Solo si prefieres que te llamemos.</p>
+</div>
+</div>
+</fieldset>
+<div class="formshell__foot">
+<div class="field">
+<label class="check" for="sp-privacidad">
+<input type="checkbox" id="sp-privacidad" name="privacidad" value="1"
+required aria-required="true"
+>
+<span class="check__text">
+He leído la
+<a href="legal/privacidad.html">política de privacidad</a>
+y acepto que PIXELEA. guarde estos datos para responderme.
+</span>
+</label>
+</div>
+<div class="cluster cluster--md mt-lg">
+<button type="submit" class="btn btn--primary btn--lg">
+Enviar la solicitud
+<svg class="v-icon icon btn__arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</button>
+<p class="micro muted">Te devolvemos una referencia para poder seguir la conversación.</p>
+</div>
+</div>
+</form>
+</div>
+<aside class="formaside stack" aria-labelledby="sp-datos">
+<p class="label" id="sp-datos">
+<span class="label__dot" aria-hidden="true"></span>
+Qué hacemos con tus datos
+</p>
+<div class="record">
+<div class="record__head">
+<p class="record__code">PRIVACIDAD</p>
+<p class="mono micro faint">v1.0</p>
+</div>
+<dl class="record__rows">
+<div class="record__row">
+<dt>Para qué</dt>
+<dd>Preparar tu propuesta y contestarte. Nada más.</dd>
+</div>
+<div class="record__row">
+<dt>Base</dt>
+<dd>Tu consentimiento: la casilla que marcas al enviar.</dd>
+</div>
+<div class="record__row">
+<dt>Quién lo ve</dt>
+<dd>El equipo de PIXELEA. No se cede ni se usa para publicidad.</dd>
+</div>
+<div class="record__row">
+<dt>Tu dirección web</dt>
+<dd>Se guarda como texto. Nuestro servidor no la abre en ningún momento.</dd>
+</div>
+<div class="record__row">
+<dt>De tu conexión</dt>
+<dd>Guardamos una huella de tu IP, no la IP, para frenar el envío automático.</dd>
+</div>
+<div class="record__row">
+<dt>Tus derechos</dt>
+<dd>Puedes pedir ver, corregir o borrar tus datos cuando quieras.</dd>
+</div>
+</dl>
+<p class="record__foot">
+El detalle completo está en la <a href="legal/privacidad.html">política de privacidad</a>.
+</p>
+</div>
+<p class="small muted mt-lg">
+¿Todavía no sabes qué servicio necesitas?
+<a href="servicios.html">Míralos todos</a>: cada uno dice qué incluye
+y qué se entrega.
+</p>
+<p class="small muted">
+¿Tu web falla y lo que quieres es que alguien la mire?
+<a href="diagnostico.html">Pide un diagnóstico</a>.
+</p>
+</aside>
+</div>
+</section>
+</main>
+<footer class="v-footer">
+<div class="l-shell">
+<div class="v-footer__cta">
+<p class="v-label v-label--accent">
+<span class="v-label__dot" aria-hidden="true"></span>Siguiente paso
+</p>
+<h2 class="v-footer__huge" lang="en">Ready to build something valid<span class="v-footer__mark">?</span></h2>
+<p class="v-footer__claim">Diseñamos. Construimos. Probamos. Validamos.</p>
+<p class="v-footer__lead">
+Cada proyecto pasa una revisión técnica y de seguridad antes de la
+entrega, con su alcance, su fecha, su responsable, su resultado y su
+caducidad por escrito.
+</p>
+<p class="v-footer__actions">
+<a class="v-btn v-btn--primary" href="contacto.html">
+Contar qué necesitas                    <svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+</a>
+</p>
+</div>
+<nav class="v-footer__cols" aria-label="Pie">
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-0">Servicios</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-0">
+<li><a class="v-footer__link" href="servicios/accesibilidad-web.html">Accesibilidad web</a></li>
+<li><a class="v-footer__link" href="servicios/seguridad-web.html">Seguridad web</a></li>
+<li><a class="v-footer__link" href="servicios/auditoria-web.html">Auditoría web</a></li>
+<li><a class="v-footer__link" href="servicios/validacion-web.html">Validación</a></li>
+<li><a class="v-footer__link" href="servicios.html">Ver los doce</a></li>
+</ul>
+</div>
+<div class="v-footer__col">
+<h3 class="v-footer__col-title" id="v-footer-col-1">Estudio</h3>
+<ul class="v-footer__list" aria-labelledby="v-footer-col-1">
+<li><a class="v-footer__link" href="metodo.html">El método PIXELEA</a></li>
+<li><a class="v-footer__link" href="estudio.html">El estudio</a></li>
+<li><a class="v-footer__link" href="contacto.html">Contacto</a></li>
+</ul>
+</div>
+</nav>
+<hr class="v-footer__rule">
+<div class="v-footer__meta">
+<p class="v-footer__legal">
+<span class="v-logo v-logo--footer">
+<span class="u-visually-hidden">PIXELEA.</span>
+<span class="v-logo__text" aria-hidden="true">PIXELEA</span>
+<span class="v-logo__dot" aria-hidden="true"></span>
+</span>
+<span class="v-footer__copy">&copy; 2026 · Diseño, desarrollo y validación web</span>
+</p>
+<ul class="v-footer__legal-links">
+<li><a class="v-footer__link" href="legal/aviso-legal.html">Aviso legal</a></li>
+<li><a class="v-footer__link" href="legal/privacidad.html">Privacidad</a></li>
+<li><a class="v-footer__link" href="legal/cookies.html">Cookies</a></li>
+<li><a class="v-footer__link" href="legal/condiciones.html">Condiciones</a></li>
+</ul>
+</div>
+<p class="v-footer__wordmark" aria-hidden="true">PIXELEA<span class="v-footer__wordmark-dot">.</span></p>
+</div>
+</footer>
+<aside class="v-cookies l-cookies no-print"
+id="v-cookies"
+aria-labelledby="v-cookies-title"
+data-cookie-panel
+data-cookie-banner
+data-cookie-version="2"
+hidden>
+<div class="v-cookies__panel card stack">
+<p class="label">
+<span class="label__dot" aria-hidden="true"></span>Cookies
+</p>
+<h2 class="card__title" id="v-cookies-title">
+Aquí solo hay cookies técnicas
+</h2>
+<p class="card__text">
+Guardamos lo imprescindible en tu navegador: la sesión, el tema que
+elijas y, si montas un presupuesto, lo que has añadido. Todo es técnico
+y está exento de consentimiento, así que <strong>no te pedimos
+ninguno</strong>. No hay analítica, ni publicidad, ni seguimiento entre
+sitios.
+</p>
+<ul class="cluster" role="list">
+<li>
+<span class="chip">
+<span class="mono">pixelea_sid</span>
+<span class="micro faint">Sesión</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cookies</span>
+<span class="micro faint">Tu decisión sobre este aviso</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_theme</span>
+<span class="micro faint">Tema claro u oscuro</span>
+</span>
+</li>
+<li>
+<span class="chip">
+<span class="mono">pixelea_cart</span>
+<span class="micro faint">Presupuesto, si lo montas</span>
+</span>
+</li>
+</ul>
+<form class="cluster cluster--md"
+method="post"
+action="cookies"
+data-cookie-form>
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--primary" name="decision" value="acknowledge">
+Entendido, ocultar el aviso
+</button>
+<a class="btn btn--ghost" href="legal/cookies.html">
+Leer la política            </a>
+</form>
+<p class="micro faint">
+Si algún día añadimos medición de uso, este aviso volverá a salir para
+preguntártelo.
+</p>
+<p class="sr-only" role="status" data-cookie-status></p>
+<div class="alert alert--danger" data-cookie-error hidden>
+<span class="alert__icon">
+<svg class="v-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+</span>
+<span data-cookie-error-text>
+No se ha podido guardar tu decisión. Comprueba la conexión y vuelve a
+pulsar el botón.
+</span>
+</div>
+</div>
+</aside>
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script type="module" src="assets/js/modules/cookies.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/modules/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+/* Autoescuela Vía — energía: ámbar y rojo, dinámico */
+:root{
+  --bg:#100c08; --bg-soft:#18110b; --panel:#1d150d; --line:rgba(245,158,11,.20);
+  --txt:#f7efe4; --txt-dim:#c4b39c;
+  --c1:#f59e0b; --c2:#ef4444;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:6px; --radius:12px;
+}
+.logo{font-weight:700;text-transform:uppercase;letter-spacing:1px;}
+.hero{background:linear-gradient(95deg,rgba(16,12,8,.95) 40%,rgba(16,12,8,.4)),url('../kit/img/autoescuela.jpg') center/cover;}
+.hero h1{text-transform:uppercase;}
+.btn-primary{color:#1a1206;box-shadow:0 8px 28px rgba(245,158,11,.3);}
+.stripe{background:var(--c1);color:#1a1206;text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.82rem;padding:12px;}
+.price-row .val{color:var(--c1);}

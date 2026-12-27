@@ -1,0 +1,17 @@
+/* Clínica Dental Sonrisa — tema CLARO, limpio y de confianza */
+:root{
+  --bg:#f4f9fd; --bg-soft:#e9f2f9; --panel:#ffffff; --line:rgba(15,45,75,.12);
+  --txt:#0e2742; --txt-dim:#5a6e84;
+  --c1:#0ea5e9; --c2:#22d3ee;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:999px; --radius:20px;
+}
+body{background:var(--bg);}
+.nav::before{background:rgba(255,255,255,.88);box-shadow:0 1px 0 var(--line);}
+.nav-links a:not(.btn){color:#5a6e84;}
+.btn-ghost{background:#fff;color:var(--txt);}
+.card{box-shadow:0 10px 30px rgba(15,45,75,.06);}
+.hero{background:radial-gradient(120% 90% at 85% 5%,rgba(34,211,238,.16),transparent 55%),var(--bg);}
+.hero-badge{background:#fff;color:var(--txt-dim);}
+.footer{background:var(--bg-soft);}
+.cookie-banner{background:rgba(255,255,255,.96);}
+@media(max-width:680px){.nav-links{background:rgba(255,255,255,.98);}}

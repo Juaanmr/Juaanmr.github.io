@@ -1,0 +1,12 @@
+/* Equilibrio Fisioterapia — bienestar: turquesa y cielo, calma */
+:root{
+  --bg:#0a1416; --bg-soft:#0e1b1e; --panel:#122327; --line:rgba(45,212,191,.18);
+  --txt:#eaf5f4; --txt-dim:#9cb4b3;
+  --c1:#2dd4bf; --c2:#38bdf8;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:999px; --radius:22px;
+}
+.logo{letter-spacing:1px;}
+.hero{background:radial-gradient(120% 90% at 80% 10%,rgba(56,189,248,.16),transparent 55%),linear-gradient(90deg,rgba(10,20,22,.92) 42%,rgba(10,20,22,.5)),url('../kit/img/fisio.jpg') center/cover;}
+.btn-primary{color:#03201c;box-shadow:0 8px 28px rgba(45,212,191,.28);}
+.card{border-radius:22px;}
+.card .ico{background:rgba(45,212,191,.12);}

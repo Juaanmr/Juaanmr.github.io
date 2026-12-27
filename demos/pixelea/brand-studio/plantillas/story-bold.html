@@ -1,0 +1,285 @@
+<section class="section section--rule" aria-labelledby="bs-ed-t">
+<div class="wrap">
+<div class="sechead">
+<p class="label">Editor</p>
+<div class="sechead__body">
+<h2 id="bs-ed-t">Instagram · Story rotunda</h2>
+<p class="muted u-pretty">
+Vertical a pantalla completa, campo de color entero y titular enorme. La píldora de llamada a la acción se mide sola y crece con su texto.                    Se compone a 1080×1920                    píxeles, que es la medida que pide
+Instagram.
+</p>
+</div>
+</div>
+<div class="bs-editor"
+data-bs-editor
+data-csrf="demo"
+data-store-url="../mi-marca/piezas.html"
+data-library-url="../mi-marca/piezas.html"
+data-engine="1"
+data-engine-ready="true"
+data-width="1080"
+data-height="1920"
+data-preset="ig.story"
+data-template="story-bold"
+data-template-version="1.0.0"
+data-channel="instagram">
+<figure class="bs-editor__stage bs-stage">
+<div class="bs-stage__frame">
+<canvas class="bs-stage__canvas"
+data-bs-canvas
+width="1080"
+height="1920"
+role="img"
+aria-describedby="bs-canvas-desc"
+hidden></canvas>
+<p class="bs-stage__caption" data-bs-canvas-fallback>
+La vista previa se compone en tu navegador. Aquí no aparece
+porque el JavaScript no se está ejecutando; abajo tienes escrito
+exactamente qué llevaría la pieza.
+</p>
+</div>
+<figcaption class="bs-stage__caption" id="bs-canvas-desc" data-bs-desc aria-live="polite">
+Instagram · Story rotunda,
+1080×1920 píxeles,
+con los colores y la tipografía de
+Café Aurora.
+</figcaption>
+<div class="bs-stage__bar">
+<span class="bs-color__lock">
+<input type="checkbox" id="bs-safe" data-bs-safe>
+<label for="bs-safe">Ver la zona segura</label>
+</span>
+</div>
+</figure>
+<div class="bs-panel" role="group" aria-labelledby="bs-controls-t">
+<h3 class="bs-panel__title" id="bs-controls-t">Tu contenido</h3>
+<p class="bs-panel__note">
+Se escribe aquí y se ve al lado. Nada de esto se envía a ningún
+sitio hasta que pulses guardar.
+</p>
+<div class="bs-block__body bs-fields">
+<div class="field">
+<label for="bs-piece-name">Nombre de la pieza</label>
+<input type="text"
+id="bs-piece-name"
+data-bs-field="__name"
+value="Instagram · Story rotunda · Café Aurora"
+maxlength="120"
+aria-describedby="bs-piece-name-hint">
+<span class="field__hint" id="bs-piece-name-hint">
+Con lo que la reconocerás en tu biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-eyebrow">
+Antetítulo                        </label>
+<input type="text"
+id="bs-slot-eyebrow"
+data-bs-field="eyebrow"
+value="Café Aurora"
+maxlength="24"                               >
+</div>
+<div class="field">
+<label for="bs-slot-title">
+Titular                            <span class="muted">· obligatorio</span>
+</label>
+<textarea id="bs-slot-title"
+                                  data-bs-field="title"
+                                  rows="2"
+                                  maxlength="80"                                  aria-describedby="bs-slot-title-hint">Tostado cada mañana</textarea>
+<span class="field__hint" id="bs-slot-title-hint">
+Pocas palabras y grandes. Una story se ve tres segundos.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-subtitle">
+Entradilla                        </label>
+<input type="text"
+id="bs-slot-subtitle"
+data-bs-field="subtitle"
+value=""
+maxlength="110"                               >
+</div>
+<div class="field">
+<label for="bs-slot-cta">
+Llamada a la acción                        </label>
+<input type="text"
+id="bs-slot-cta"
+data-bs-field="cta"
+value=""
+maxlength="28"                               aria-describedby="bs-slot-cta-hint">
+<span class="field__hint" id="bs-slot-cta-hint">
+La píldora se ajusta a lo que escribas.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-logo">
+Logotipo                            <span class="muted">· obligatorio</span>
+</label>
+<select id="bs-slot-logo"
+data-bs-field="logo"
+aria-describedby="bs-slot-logo-hint">
+<option value="auto">Automático, según el fondo</option>
+<option value="light">Variante para fondo claro</option>
+<option value="dark">Variante para fondo oscuro</option>
+<option value="mono">Monocromo</option>
+</select>
+<span class="field__hint" id="bs-slot-logo-hint">
+Sale de tu Brand Kit. Para cambiarlo, cámbialo allí una vez
+y cambia en todas las piezas nuevas.
+</span>
+</div>
+<div class="field">
+<label for="bs-align">Alineación del texto</label>
+<select id="bs-align" data-bs-field="__align">
+<option value="">Como la diseñó la plantilla</option>
+<option value="left">A la izquierda</option>
+<option value="center">Centrado</option>
+<option value="right">A la derecha</option>
+</select>
+</div>
+<div class="field">
+<label for="bs-type">Tipografía del titular</label>
+<select id="bs-type" data-bs-field="__type" aria-describedby="bs-type-hint">
+<option value="display">La de titulares de tu marca</option>
+<option value="body">La de texto</option>
+<option value="mono">La monoespaciada</option>
+</select>
+<span class="field__hint" id="bs-type-hint">
+Las tres salen de tu Brand Kit. Aquí no se sube ninguna fuente:
+una tipografía se elige una vez, en el kit, y vale para todo.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-surface">Color · Fondo</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-surface"
+data-bs-field="__color_surface"
+value="#7A2E1D"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-surface-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-surface"
+value="#7A2E1D"
+tabindex="-1"
+aria-label="Elegir el color «Fondo» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-surface-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-ink">Color · Tinta</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-ink"
+data-bs-field="__color_ink"
+value="#FFFFFF"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-ink-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-ink"
+value="#FFFFFF"
+tabindex="-1"
+aria-label="Elegir el color «Tinta» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-ink-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-logo-pos">Posición del logotipo</label>
+<select id="bs-logo-pos" data-bs-field="__logo_pos" aria-describedby="bs-logo-pos-hint">
+<option value="auto">Donde la puso la plantilla</option>
+<option value="top-left">Arriba a la izquierda</option>
+<option value="top-center">Arriba en el centro</option>
+<option value="top-right">Arriba a la derecha</option>
+<option value="middle-left">En medio a la izquierda</option>
+<option value="middle-center">En el centro</option>
+<option value="middle-right">En medio a la derecha</option>
+<option value="bottom-left">Abajo a la izquierda</option>
+<option value="bottom-center">Abajo en el centro</option>
+<option value="bottom-right">Abajo a la derecha</option>
+</select>
+<span class="field__hint" id="bs-logo-pos-hint">
+Conserva el margen que le dio la plantilla: se mueve de esquina,
+no se pega al borde.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-tags">Etiquetas</label>
+<input type="text"
+id="bs-piece-tags"
+data-bs-field="__tags"
+maxlength="120"
+placeholder="campaña, otoño"
+aria-describedby="bs-piece-tags-hint">
+<span class="field__hint" id="bs-piece-tags-hint">
+Separadas por comas. Es por lo que se busca en la biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-alt">Texto alternativo</label>
+<input type="text"
+id="bs-piece-alt"
+data-bs-field="__alt"
+maxlength="180"
+aria-describedby="bs-piece-alt-hint">
+<span class="field__hint" id="bs-piece-alt-hint">
+Lo que describirá la imagen cuando la publiques. Se guarda con
+la pieza para que no haya que reescribirlo cada vez.
+</span>
+</div>
+</div>
+<div class="bs-actions">
+<button type="button" class="btn btn--primary" data-bs-save hidden>
+Guardar en mi biblioteca
+</button>
+<button type="button" class="btn btn--ghost" data-bs-download hidden>
+Descargar el PNG
+</button>
+<a class="btn btn--quiet" href="../mi-marca/piezas.html">Ver mi biblioteca</a>
+</div>
+<p class="bs-panel__note" data-bs-save-note>
+Para componer y guardar una pieza hace falta JavaScript: la
+tipografía la mide el navegador, no el servidor. Es el coste de que
+el resultado tenga el texto bien compuesto, y preferimos decirlo
+aquí que enseñarte un botón que no hace nada. El catálogo, los
+filtros y esta ficha se leen igual sin él.
+</p>
+<p class="bs-panel__note" role="status" aria-live="polite" data-bs-status></p>
+<div class="bs-report" data-bs-notices role="status" aria-live="polite" hidden></div>
+</div>
+</div>
+<div class="mt-xl">
+<p class="bs-limit">
+<span class="bs-limit__title">La pieza se compone en tu navegador</span>
+No hay generación sin una pestaña abierta, y el mismo contenido puede
+dar ficheros que no son idénticos byte a byte en dos navegadores
+distintos. Lo que vale es el fichero que se guarda, no la receta.
+</p>
+<p class="bs-limit">
+<span class="bs-limit__title">Tu foto no sale de tu equipo</span>
+La imagen de fondo la lee el navegador y se dibuja en el lienzo. Al
+servidor llega la pieza ya compuesta, nunca el original.
+</p>
+</div>
+</div>
+</section><script type="application/json" id="bs-piece-data">{"engine":1,"catalog_version":1,"template":{"schema":1,"slug":"story-bold","name":"Instagram · Story rotunda","version":"1.0.0","preset":"ig.story","family":"social","summary":"Vertical a pantalla completa, campo de color entero y titular enorme. La píldora de llamada a la acción se mide sola y crece con su texto.","engine":{"min":1,"max":1},"tokens":{"surface":"{{brand.colors.primary}}","ink":"{{brand.colors.primary_on}}","meta":"{{brand.colors.primary_on}}","panel":"{{brand.colors.accent}}","onPanel":"{{brand.colors.accent_text}}","display":"{{brand.fonts.display.family}}","displayWeight":"{{brand.fonts.display.weight}}","body":"{{brand.fonts.body.family}}","mono":"{{brand.fonts.mono.family}}"},"slots":[{"id":"eyebrow","type":"text","label":"Antetítulo","required":false,"max_chars":24,"rows":0,"default":"{{brand.name}}","help":"","options":[]},{"id":"title","type":"textarea","label":"Titular","required":true,"max_chars":80,"rows":2,"default":"{{brand.claim}}","help":"Pocas palabras y grandes. Una story se ve tres segundos.","options":[]},{"id":"subtitle","type":"text","label":"Entradilla","required":false,"max_chars":110,"rows":0,"default":"","help":"","options":[]},{"id":"cta","type":"text","label":"Llamada a la acción","required":false,"max_chars":28,"rows":0,"default":"","help":"La píldora se ajusta a lo que escribas.","options":[]},{"id":"logo","type":"logo","label":"Logotipo","required":true,"max_chars":0,"rows":0,"default":"auto","help":"","options":[]}],"layers":[{"id":"bg","type":"rect","box":{"x":0,"y":0,"w":1080,"h":1920,"anchor":"top-left"},"style":{"fill":"{{tokens.surface}}"}},{"id":"glow","type":"ellipse","box":{"x":1080,"y":1920,"w":1500,"h":1500,"anchor":"middle-center"},"style":{"fill":"{{tokens.panel}}","alpha":"0.16"}},{"id":"rule-top","type":"rect","box":{"x":0,"y":0,"w":1080,"h":14,"anchor":"top-left"},"style":{"fill":"{{tokens.panel}}"}},{"id":"logo","type":"logo","slot":"logo","box":{"x":72,"y":300,"w":320,"h":92,"anchor":"top-left"},"style":{"fit":"contain","align":"left","variant":"auto"}},{"id":"eyebrow","type":"text","slot":"eyebrow","visible_if":"slot.eyebrow.present","box":{"x":72,"y":452,"w":800,"h":44,"anchor":"top-left"},"style":{"family":"{{tokens.mono}}","weight":"600","size":"28","tracking":"0.16","color":"{{tokens.meta}}","align":"left","baseline":"top","transform":"uppercase"},"fit":{"mode":"shrink","min_size":20,"max_size":28,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"title","type":"textblock","slot":"title","box":{"x":72,"y":1230,"w":936,"h":580,"anchor":"bottom-left"},"style":{"family":"{{tokens.display}}","weight":"{{tokens.displayWeight}}","size":"112","tracking":"-0.035","color":"{{tokens.ink}}","align":"left"},"fit":{"mode":"wrap-shrink","min_size":54,"max_size":124,"step":2,"max_lines":4,"line_height":1.02,"balance":true,"overflow":"ellipsis"}},{"id":"subtitle","type":"textblock","slot":"subtitle","visible_if":"slot.subtitle.present","box":{"x":72,"y":0,"w":860,"h":120,"anchor":"top-left","follows":"title","gap":28},"style":{"family":"{{tokens.body}}","weight":"500","size":"36","color":"{{tokens.meta}}","align":"left"},"fit":{"mode":"wrap-shrink","min_size":26,"max_size":36,"step":1,"max_lines":2,"line_height":1.26,"balance":false,"overflow":"ellipsis"}},{"id":"cta-pill","type":"roundrect","visible_if":"slot.cta.present","box":{"x":72,"y":1560,"w":0,"h":100,"anchor":"bottom-left","pad_x":46,"wraps":"cta-label"},"style":{"fill":"{{tokens.panel}}","radius":"50"}},{"id":"cta-label","type":"text","slot":"cta","visible_if":"slot.cta.present","box":{"x":118,"y":1560,"w":740,"h":100,"anchor":"bottom-left"},"style":{"family":"{{tokens.body}}","weight":"700","size":"36","tracking":"0.02","color":"{{tokens.onPanel}}","align":"left","baseline":"middle"},"fit":{"mode":"shrink","min_size":25,"max_size":36,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}}],"fingerprint":"b6abceb69c9523bd97f46e902c63811af429c61bde63313411908854ef411c4e","style":"bold","contrast":[{"id":"titular-sobre-principal","label":"Titular sobre el color principal","text":"ink","on":"surface","min":4.5,"alpha":1,"fallback":"auto","advice":"El botón morado con texto blanco es la trampa más repetida del sector: 4,06:1 no pasa AA. Si tu principal no admite tinta legible, oscurécelo."},{"id":"secundario-sobre-principal","label":"Antetítulo y entradilla sobre el color principal","text":"meta","on":"surface","min":4.5,"alpha":1,"fallback":"auto","advice":"En un campo de color saturado la jerarquía NO se hace con opacidad: un texto al 80 % sobre un principal medio pierde el poco contraste que le quedaba. Aquí se distingue por cuerpo y peso, y se dibuja opaco."},{"id":"llamada-sobre-acento","label":"Llamada a la acción sobre la píldora de acento","text":"onPanel","on":"panel","min":4.5,"alpha":1,"fallback":"auto","advice":"El acento suele ser muy claro y por eso lleva tinta oscura encima. Si tu acento es oscuro, la tinta se invierte sola."}]},"preset":{"key":"ig.story","rev":1,"name":"Instagram · Story","platform":"instagram","width":1080,"height":1920,"ratio":"9:16","safe":{"top":250,"right":72,"bottom":340,"left":72},"safe_shape":"rect","scale":1,"formats":["png","jpg"],"max_bytes":8000000,"notes":"La interfaz de la aplicación tapa 250 px arriba (avatar y nombre) y 340 px abajo (caja de respuesta y adhesivos de enlace)."},"limits":{"max_pixels_safe":16777216,"max_side_safe":4096,"max_pixels_hard":33554432,"export_scales":[1,2],"max_export_bytes":8000000},"guard":{"ok":true,"level":"ok","width":1080,"height":1920,"scale":1,"pixels":2073600,"side":1920,"megapixels":2.1,"message":"La pieza mide 1080×1920 (2,1 megapíxeles) y se dibuja sin problema."},"max_scale":2,"brand":null}</script>

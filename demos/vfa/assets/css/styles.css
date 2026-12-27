@@ -1,0 +1,465 @@
+/* =====================================================================
+   VISIÓN DE FE ALBACETE  ·  HOJA DE ESTILOS PRINCIPAL
+   ---------------------------------------------------------------------
+   Paleta: azul profundo + dorado suave + blanco + beige + gris elegante.
+   Tipografías: 'Playfair Display' (títulos) y 'Poppins' (texto).
+
+   ÍNDICE
+     1.  Variables y reset
+     2.  Tipografía y utilidades
+     3.  Botones
+     4.  Navbar
+     5.  Hero (portada)
+     6.  Secciones generales
+     7.  Tarjetas (ministerios / eventos / valores)
+     8.  Horarios
+     9.  Formularios
+     10. Footer + flotantes
+     11. Cabecera de páginas internas
+     12. Quiénes somos
+     13. Panel de administración
+     14. Animaciones
+     15. Responsive (móvil / tablet)
+   ===================================================================== */
+
+/* ============================ 1. VARIABLES ========================== */
+:root {
+    --azul:        #14243f;   /* azul profundo  */
+    --azul-2:      #1f3a64;   /* azul medio     */
+    --azul-3:      #2c4f87;
+    --dorado:      #c9a24b;   /* dorado suave   */
+    --dorado-2:    #e0c178;   /* dorado claro   */
+    --beige:       #f7f2e9;   /* beige claro    */
+    --beige-2:     #fbf8f1;
+    --blanco:      #ffffff;
+    --gris:        #6b7280;   /* gris elegante  */
+    --gris-claro:  #f4f5f7;
+    --texto:       #243044;
+    --texto-claro: #5b6470;   /* gris de textos secundarios */
+    --sombra:      0 10px 30px rgba(20, 36, 63, .10);
+    --sombra-fuerte: 0 18px 45px rgba(20, 36, 63, .18);
+    --radio:       18px;
+    --radio-sm:    12px;
+    --transicion:  .35s cubic-bezier(.25, .8, .25, 1);
+    --ancho:       1180px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    color: var(--texto);
+    background: var(--blanco);
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ===================== 2. TIPOGRAFÍA Y UTILIDADES =================== */
+h1, h2, h3, .titulo { font-family: 'Playfair Display', Georgia, serif; color: var(--azul); line-height: 1.2; font-weight: 700; }
+
+.container { width: 100%; max-width: var(--ancho); margin: 0 auto; padding: 0 22px; }
+
+.section { padding: 90px 0; }
+.section-sm { padding: 60px 0; }
+.bg-beige { background: var(--beige); }
+.bg-gris  { background: var(--gris-claro); }
+.bg-azul  { background: var(--azul); color: var(--beige-2); }
+.bg-azul h2, .bg-azul h3 { color: var(--blanco); }
+
+/* Encabezado de sección (etiqueta + título + texto) */
+.section-head { text-align: center; max-width: 720px; margin: 0 auto 55px; }
+.eyebrow {
+    display: inline-block; font-family: 'Poppins'; font-weight: 600; letter-spacing: 3px;
+    text-transform: uppercase; font-size: .78rem; color: var(--dorado);
+    margin-bottom: 14px; position: relative;
+}
+.eyebrow::before, .eyebrow::after {
+    content: ""; width: 28px; height: 2px; background: var(--dorado);
+    display: inline-block; vertical-align: middle; margin: 0 10px;
+}
+.section-head h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 16px; }
+.section-head p { color: var(--texto-claro); font-size: 1.05rem; }
+.text-center { text-align: center; }
+
+/* ============================ 3. BOTONES =========================== */
+.btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 30px; border-radius: 50px; font-weight: 600; font-size: .98rem;
+    cursor: pointer; border: 2px solid transparent; transition: var(--transicion);
+    font-family: 'Poppins'; line-height: 1;
+}
+.btn i { font-size: .95em; }
+.btn-primary { background: var(--dorado); color: var(--azul); box-shadow: 0 8px 20px rgba(201,162,75,.35); }
+.btn-primary:hover { background: var(--dorado-2); transform: translateY(-3px); box-shadow: 0 12px 26px rgba(201,162,75,.45); }
+.btn-dark { background: var(--azul); color: var(--blanco); }
+.btn-dark:hover { background: var(--azul-2); transform: translateY(-3px); }
+.btn-outline { background: transparent; color: var(--blanco); border-color: rgba(255,255,255,.7); }
+.btn-outline:hover { background: var(--blanco); color: var(--azul); transform: translateY(-3px); }
+.btn-outline-dark { background: transparent; color: var(--azul); border-color: var(--azul); }
+.btn-outline-dark:hover { background: var(--azul); color: var(--blanco); }
+.btn-block { width: 100%; justify-content: center; }
+
+/* ============================ 4. NAVBAR ============================ */
+.site-header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(20, 36, 63, .96); backdrop-filter: blur(8px);
+    transition: var(--transicion);
+}
+.site-header.scrolled { background: rgba(20, 36, 63, .99); box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.navbar { display: flex; align-items: center; justify-content: space-between;
+    max-width: var(--ancho); margin: 0 auto; padding: 14px 22px; }
+
+.navbar-brand { display: flex; align-items: center; gap: 12px; }
+.brand-logo { display: inline-flex; }
+.brand-img { height: 46px; width: auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-name { font-family: 'Playfair Display'; font-weight: 700; font-size: 1.25rem; color: var(--blanco); }
+.brand-sub { font-size: .68rem; letter-spacing: 4px; color: var(--dorado-2); font-weight: 500; }
+
+.nav-menu { display: flex; align-items: center; gap: 6px; }
+.nav-menu li a {
+    display: block; padding: 10px 16px; color: #dfe5ef; font-weight: 500; font-size: .95rem;
+    border-radius: 8px; transition: var(--transicion); position: relative;
+}
+.nav-menu li a:hover { color: var(--blanco); }
+.nav-menu li a.active { color: var(--dorado-2); }
+.nav-menu li a.active::after {
+    content: ""; position: absolute; left: 16px; right: 16px; bottom: 4px; height: 2px; background: var(--dorado);
+}
+.nav-cta a { background: var(--dorado); color: var(--azul) !important; padding: 10px 20px !important; font-weight: 600; }
+.nav-cta a:hover { background: var(--dorado-2); }
+.nav-cta a.active::after { display: none; }
+
+.nav-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 6px; }
+.nav-toggle span { width: 26px; height: 3px; background: var(--blanco); border-radius: 3px; transition: var(--transicion); }
+.nav-toggle.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* ============================== 5. HERO =========================== */
+.hero {
+    min-height: 100vh; display: flex; align-items: center; position: relative; color: var(--blanco);
+    /* Si NO existe la foto, se ve igualmente este degradado azul. */
+    background:
+        linear-gradient(rgba(15,26,46,.78), rgba(20,36,63,.82));
+    text-align: center;
+}
+.hero::after { /* brillo dorado sutil inferior */
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 120%, rgba(201,162,75,.25), transparent 55%);
+    pointer-events: none;
+}
+.hero-inner { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; padding: 120px 22px 80px; }
+.hero .eyebrow { color: var(--dorado-2); }
+.hero h1 { color: var(--blanco); font-size: clamp(2.4rem, 6vw, 4.3rem); margin-bottom: 22px; }
+.hero h1 .resalte { color: var(--dorado-2); }
+.hero p.lead { font-size: clamp(1.05rem, 2.4vw, 1.35rem); color: #e9edf4; max-width: 660px; margin: 0 auto 38px; }
+.hero-botones { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.scroll-down { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.7); font-size: 1.4rem; z-index: 2; animation: floatY 2s ease-in-out infinite; }
+@keyframes floatY { 0%,100%{ transform: translate(-50%,0);} 50%{ transform: translate(-50%,10px);} }
+
+/* ====================== 6. SECCIONES GENERALES ==================== */
+/* Bloque "split": texto a un lado, imagen al otro */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.split .media {
+    border-radius: var(--radio); min-height: 420px; box-shadow: var(--sombra-fuerte);
+    background: linear-gradient(135deg, var(--azul-2), var(--dorado)) center/cover;
+    position: relative; overflow: hidden;
+}
+.split .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.split .media .media-icon { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 4rem; color: rgba(255,255,255,.55); }
+.split h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: 18px; }
+.split p { color: var(--texto-claro); margin-bottom: 16px; }
+.split .firma { font-family: 'Playfair Display'; font-style: italic; color: var(--dorado); }
+
+/* Lista de chips/valores rápidos */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
+.chip { background: var(--beige); color: var(--azul); padding: 8px 16px; border-radius: 50px; font-weight: 500; font-size: .9rem; }
+.bg-azul .chip { background: rgba(255,255,255,.1); color: var(--beige-2); }
+
+/* ============================ 7. TARJETAS ========================= */
+.grid { display: grid; gap: 28px; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+
+/* Tarjeta de ministerio / evento */
+.card {
+    background: var(--blanco); border-radius: var(--radio); overflow: hidden;
+    box-shadow: var(--sombra); transition: var(--transicion); display: flex; flex-direction: column;
+    border: 1px solid rgba(20,36,63,.05);
+}
+.card:hover { transform: translateY(-8px); box-shadow: var(--sombra-fuerte); }
+
+/* Zona de imagen con fondo de respaldo (degradado + icono) */
+.card-media {
+    position: relative; height: 210px; overflow: hidden;
+    background: linear-gradient(135deg, var(--azul), var(--azul-3));
+    display: flex; align-items: center; justify-content: center;
+}
+.card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.card:hover .card-media img { transform: scale(1.08); }
+.card-media .ph-icon { font-size: 3.2rem; color: rgba(255,255,255,.55); }
+.card-media .badge {
+    position: absolute; top: 14px; left: 14px; z-index: 2; padding: 6px 14px; border-radius: 50px;
+    font-size: .76rem; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; color: #fff;
+}
+.badge-proximamente { background: var(--azul-3); }
+.badge-confirmado   { background: #2e7d54; }
+.badge-finalizado   { background: var(--gris); }
+.badge-cancelado    { background: #b3492f; }
+
+.card-body { padding: 26px 24px 28px; display: flex; flex-direction: column; flex: 1; }
+.card-body h3 { font-size: 1.32rem; margin-bottom: 10px; }
+.card-body .meta { display: flex; flex-direction: column; gap: 6px; margin: 6px 0 14px; font-size: .9rem; color: var(--texto-claro); }
+.card-body .meta i { color: var(--dorado); width: 18px; }
+.card-body p.desc { color: var(--texto-claro); font-size: .96rem; margin-bottom: 18px; flex: 1; }
+.card-body .card-foot { margin-top: auto; }
+
+/* Mini-tarjeta de ministerio destacado (home) */
+.mini-card { text-align: center; padding: 38px 26px; background: var(--blanco); border-radius: var(--radio);
+    box-shadow: var(--sombra); transition: var(--transicion); border: 1px solid rgba(20,36,63,.05); }
+.mini-card:hover { transform: translateY(-8px); box-shadow: var(--sombra-fuerte); }
+.mini-card .ic {
+    width: 76px; height: 76px; margin: 0 auto 20px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-size: 1.9rem; color: var(--azul);
+    background: linear-gradient(135deg, var(--dorado-2), var(--dorado)); box-shadow: 0 8px 18px rgba(201,162,75,.35);
+}
+.mini-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.mini-card p { color: var(--texto-claro); font-size: .94rem; }
+
+/* ============================ 8. HORARIOS ========================= */
+.horarios-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.horario-card {
+    text-align: center; padding: 36px 22px; border-radius: var(--radio);
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); transition: var(--transicion);
+}
+.horario-card:hover { background: rgba(255,255,255,.12); transform: translateY(-6px); }
+.horario-card .ic { font-size: 2.1rem; color: var(--dorado-2); margin-bottom: 14px; }
+.horario-card .dia { font-weight: 600; letter-spacing: 1px; text-transform: uppercase; font-size: .8rem; color: var(--dorado-2); }
+.horario-card .hora { font-family: 'Playfair Display'; font-size: 1.9rem; color: #fff; margin: 4px 0 8px; }
+.horario-card .tit { color: #d7deea; font-size: .95rem; }
+
+/* ============================ 9. FORMULARIOS ====================== */
+.form-card { background: var(--blanco); padding: 40px; border-radius: var(--radio); box-shadow: var(--sombra); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form-group { margin-bottom: 18px; display: flex; flex-direction: column; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label { font-weight: 500; font-size: .9rem; margin-bottom: 7px; color: var(--azul); }
+.form-group label .req { color: #b3492f; }
+.form-control {
+    padding: 13px 16px; border: 1.5px solid #e2e6ee; border-radius: var(--radio-sm); font-family: inherit;
+    font-size: .96rem; color: var(--texto); transition: var(--transicion); background: #fff; width: 100%;
+}
+.form-control:focus { outline: none; border-color: var(--dorado); box-shadow: 0 0 0 4px rgba(201,162,75,.15); }
+textarea.form-control { resize: vertical; min-height: 130px; }
+
+/* Mensajes de aviso (éxito / error) */
+.alert { padding: 15px 20px; border-radius: var(--radio-sm); margin-bottom: 22px; font-size: .95rem; display: flex; gap: 10px; align-items: flex-start; }
+.alert i { margin-top: 3px; }
+.alert-success { background: #e7f6ee; color: #1d6b43; border: 1px solid #b8e3cb; }
+.alert-error   { background: #fdecea; color: #97311d; border: 1px solid #f3c3b9; }
+.alert ul { margin: 6px 0 0 18px; list-style: disc; }
+
+/* Bloque de info de contacto */
+.contacto-info { display: flex; flex-direction: column; gap: 22px; }
+.contacto-item { display: flex; gap: 18px; align-items: flex-start; }
+.contacto-item .ic {
+    flex: 0 0 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, var(--azul), var(--azul-3)); color: var(--dorado-2); font-size: 1.25rem;
+}
+.contacto-item h4 { color: var(--azul); margin-bottom: 3px; font-family: 'Poppins'; font-weight: 600; }
+.contacto-item p, .contacto-item a { color: var(--texto-claro); }
+.contacto-item a:hover { color: var(--dorado); }
+
+.mapa-wrap { border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); line-height: 0; }
+.mapa-wrap iframe { width: 100%; height: 380px; border: 0; }
+
+/* ====================== 10. FOOTER + FLOTANTES ==================== */
+.site-footer { background: #0f1a2e; color: #c4cdda; padding: 70px 0 0; }
+.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1.4fr 1.4fr; gap: 40px; padding-bottom: 50px; }
+.footer-col h3 { color: #fff; font-size: 1.4rem; margin-bottom: 14px; }
+.footer-col h4 { color: #fff; font-family: 'Poppins'; font-weight: 600; font-size: 1.05rem; margin-bottom: 18px; }
+.footer-col p { color: #97a3b6; font-size: .95rem; }
+.footer-col ul li { margin-bottom: 10px; font-size: .93rem; }
+.footer-col ul li a:hover { color: var(--dorado-2); }
+.footer-contacto li, .footer-horarios li { display: flex; gap: 10px; align-items: flex-start; }
+.footer-contacto i { color: var(--dorado); margin-top: 4px; }
+.footer-social { display: flex; gap: 12px; margin-top: 18px; }
+.footer-social a {
+    width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.08);
+    display: flex; align-items: center; justify-content: center; color: #fff; transition: var(--transicion);
+}
+.footer-social a:hover { background: var(--dorado); color: var(--azul); transform: translateY(-3px); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding: 22px 0; text-align: center; font-size: .88rem; color: #8794a8; }
+.footer-bottom i { color: var(--dorado); }
+
+.whatsapp-float {
+    position: fixed; bottom: 26px; right: 26px; z-index: 999; width: 60px; height: 60px; border-radius: 50%;
+    background: #25d366; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.8rem;
+    box-shadow: 0 8px 22px rgba(37,211,102,.5); transition: var(--transicion);
+}
+.whatsapp-float:hover { transform: scale(1.1); }
+.to-top {
+    position: fixed; bottom: 26px; left: 26px; z-index: 999; width: 48px; height: 48px; border-radius: 50%;
+    background: var(--azul); color: #fff; border: 0; cursor: pointer; font-size: 1rem; opacity: 0; visibility: hidden;
+    transition: var(--transicion); box-shadow: var(--sombra);
+}
+.to-top.show { opacity: 1; visibility: visible; }
+.to-top:hover { background: var(--dorado); color: var(--azul); }
+
+/* =================== 11. CABECERA PÁGINAS INTERNAS ================ */
+.page-hero {
+    margin-top: 0; padding: 160px 0 80px; text-align: center; color: #fff; position: relative;
+    background: linear-gradient(rgba(15,26,46,.82), rgba(20,36,63,.86));
+}
+.page-hero h1 { color: #fff; font-size: clamp(2.1rem, 5vw, 3.4rem); }
+.page-hero p { color: #dde3ec; max-width: 640px; margin: 14px auto 0; }
+.breadcrumb { margin-top: 16px; font-size: .9rem; color: var(--dorado-2); }
+.breadcrumb a { color: #c9d2df; }
+.breadcrumb a:hover { color: #fff; }
+
+/* ======================== 12. QUIÉNES SOMOS ====================== */
+.vm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.vm-card { padding: 40px; border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); border-top: 4px solid var(--dorado); }
+.vm-card .ic { font-size: 2rem; color: var(--dorado); margin-bottom: 14px; }
+.vm-card h3 { font-size: 1.5rem; margin-bottom: 12px; }
+.vm-card p { color: var(--texto-claro); }
+
+.valores-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.valor {
+    text-align: center; padding: 32px 20px; border-radius: var(--radio); background: var(--beige-2);
+    transition: var(--transicion); border: 1px solid rgba(201,162,75,.18);
+}
+.valor:hover { transform: translateY(-6px); box-shadow: var(--sombra); background: #fff; }
+.valor .ic {
+    width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; font-size: 1.5rem; color: #fff; background: linear-gradient(135deg, var(--azul), var(--azul-3));
+}
+.valor h4 { color: var(--azul); font-family: 'Playfair Display'; font-size: 1.15rem; }
+
+.equipo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.persona { text-align: center; }
+.persona .foto {
+    width: 100%; aspect-ratio: 1/1; border-radius: var(--radio); overflow: hidden; margin-bottom: 18px;
+    background: linear-gradient(135deg, var(--azul-2), var(--dorado)); position: relative;
+    display: flex; align-items: center; justify-content: center; box-shadow: var(--sombra);
+}
+.persona .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.persona .foto .ph-icon { font-size: 3.5rem; color: rgba(255,255,255,.6); }
+.persona h4 { color: var(--azul); font-size: 1.2rem; }
+.persona .rol { color: var(--dorado); font-weight: 500; font-size: .92rem; }
+
+/* Cita / versículo destacado */
+.cita { text-align: center; max-width: 800px; margin: 0 auto; }
+.cita .comillas { font-size: 3rem; color: var(--dorado); line-height: 1; }
+.cita blockquote { font-family: 'Playfair Display'; font-size: clamp(1.4rem, 3vw, 2rem); font-style: italic; margin: 10px 0 18px; }
+.cita cite { color: var(--dorado-2); font-style: normal; font-weight: 600; letter-spacing: 1px; }
+
+/* ==================== 13. PANEL DE ADMINISTRACIÓN ================= */
+.admin-body { background: var(--gris-claro); min-height: 100vh; font-family: 'Poppins', sans-serif; }
+
+/* Login */
+.login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;
+    background: linear-gradient(135deg, var(--azul), var(--azul-3)); }
+.login-card { background: #fff; width: 100%; max-width: 410px; border-radius: var(--radio); padding: 44px 38px; box-shadow: var(--sombra-fuerte); }
+.login-card .logo-top { text-align: center; margin-bottom: 24px; }
+.login-card .logo-top .ic { font-size: 2.6rem; color: var(--dorado); }
+.login-card h1 { font-size: 1.6rem; text-align: center; margin-bottom: 4px; }
+.login-card .sub { text-align: center; color: var(--texto-claro); font-size: .9rem; margin-bottom: 26px; }
+
+/* Estructura del panel */
+.admin-layout { display: flex; min-height: 100vh; }
+.admin-sidebar { width: 250px; background: var(--azul); color: #cfd7e3; padding: 26px 0; position: fixed; top: 0; bottom: 0; left: 0; overflow-y: auto; }
+.admin-sidebar .brand { padding: 0 24px 22px; border-bottom: 1px solid rgba(255,255,255,.08); margin-bottom: 14px; }
+.admin-sidebar .brand b { color: #fff; font-family: 'Playfair Display'; font-size: 1.2rem; }
+.admin-sidebar .brand span { display: block; font-size: .72rem; letter-spacing: 3px; color: var(--dorado-2); }
+.admin-sidebar nav a { display: flex; align-items: center; gap: 12px; padding: 13px 24px; color: #cfd7e3; font-size: .94rem; transition: var(--transicion); }
+.admin-sidebar nav a i { width: 20px; text-align: center; color: var(--dorado-2); }
+.admin-sidebar nav a:hover, .admin-sidebar nav a.active { background: rgba(255,255,255,.07); color: #fff; border-right: 3px solid var(--dorado); }
+.admin-main { margin-left: 250px; flex: 1; padding: 26px 32px; }
+.admin-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; flex-wrap: wrap; gap: 12px; }
+.admin-topbar h1 { font-size: 1.7rem; }
+.admin-user { display: flex; align-items: center; gap: 14px; font-size: .9rem; color: var(--texto-claro); }
+
+/* Tarjetas resumen del dashboard */
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px; margin-bottom: 30px; }
+.stat-card { background: #fff; border-radius: var(--radio); padding: 26px; box-shadow: var(--sombra); display: flex; gap: 18px; align-items: center; }
+.stat-card .ic { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; color: #fff; }
+.stat-card .num { font-size: 1.9rem; font-weight: 700; font-family: 'Playfair Display'; color: var(--azul); line-height: 1; }
+.stat-card .lbl { color: var(--texto-claro); font-size: .9rem; }
+
+/* Tablas del panel */
+.panel { background: #fff; border-radius: var(--radio); box-shadow: var(--sombra); padding: 26px; margin-bottom: 26px; }
+.panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px; }
+.panel-head h2 { font-size: 1.3rem; }
+.tabla-wrap { overflow-x: auto; }
+table.tabla { width: 100%; border-collapse: collapse; font-size: .92rem; }
+table.tabla th, table.tabla td { padding: 13px 14px; text-align: left; border-bottom: 1px solid #eef0f4; vertical-align: middle; }
+table.tabla th { background: var(--beige); color: var(--azul); font-weight: 600; font-size: .82rem; text-transform: uppercase; letter-spacing: .5px; }
+table.tabla tr:hover td { background: #fafbfc; }
+.estado-pill { padding: 5px 12px; border-radius: 50px; font-size: .76rem; font-weight: 600; color: #fff; display: inline-block; }
+.btn-sm { padding: 8px 14px; font-size: .84rem; border-radius: 8px; }
+.acciones { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn-icon { width: 36px; height: 36px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; border: 0; cursor: pointer; transition: var(--transicion); color: #fff; }
+.btn-edit { background: var(--azul-3); } .btn-edit:hover { background: var(--azul-2); }
+.btn-del  { background: #b3492f; } .btn-del:hover { background: #97311d; }
+.btn-view { background: #2e7d54; } .btn-view:hover { background: #1d6b43; }
+
+/* Formularios admin reutilizan .form-control etc. */
+.admin-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 680px) { .admin-form-grid { grid-template-columns: 1fr; } }
+
+/* ============================ 14. ANIMACIONES ===================== */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: .08s; }
+.reveal.d2 { transition-delay: .16s; }
+.reveal.d3 { transition-delay: .24s; }
+.reveal.d4 { transition-delay: .32s; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* ============================ 15. RESPONSIVE ===================== */
+@media (max-width: 992px) {
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .horarios-grid { grid-template-columns: repeat(2, 1fr); }
+    .valores-grid { grid-template-columns: repeat(2, 1fr); }
+    .equipo-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    .split { grid-template-columns: 1fr; gap: 36px; }
+    .split .media { min-height: 320px; }
+}
+
+@media (max-width: 768px) {
+    .section { padding: 64px 0; }
+    /* Menú móvil desplegable */
+    .nav-toggle { display: flex; }
+    .nav-menu {
+        position: fixed; top: 70px; right: 0; width: 80%; max-width: 320px; height: calc(100vh - 70px);
+        background: var(--azul); flex-direction: column; align-items: stretch; gap: 0; padding: 18px;
+        transform: translateX(105%); transition: transform .35s ease; box-shadow: -10px 0 30px rgba(0,0,0,.3);
+    }
+    .nav-menu.open { transform: translateX(0); }
+    .nav-menu li a { padding: 14px 16px; border-radius: 10px; font-size: 1rem; }
+    .nav-menu li a.active::after { display: none; }
+    .nav-cta { margin-top: 10px; }
+    .nav-cta a { text-align: center; }
+
+    .grid-3, .grid-2, .grid-4, .vm-grid { grid-template-columns: 1fr; }
+    .form-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+    .horarios-grid, .valores-grid, .equipo-grid, .footer-grid { grid-template-columns: 1fr; }
+    .form-card { padding: 26px 20px; }
+    .hero-botones .btn { width: 100%; justify-content: center; }
+    .admin-sidebar { width: 100%; position: static; height: auto; }
+    .admin-main { margin-left: 0; padding: 20px 16px; }
+    .admin-layout { flex-direction: column; }
+}

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicita productos de repostería a AHM. Añade los que necesites y envía una sola solicitud; nuestro equipo te contactará.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#4E3120">
+    <title>Solicitar productos · AHM - Distribución de Repostería</title>
+
+    <!-- Favicon (cámbialo en assets/icons/) -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-pagina="solicitud" data-raiz="">
+<!-- Barra superior fina con datos de contacto -->
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__contact">
+            <a href="tel:+34967000000">📞 967 00 00 00</a>
+            <span class="topbar__sep">•</span>
+            <a href="mailto:hola@ejemplo.com">✉️ hola@ejemplo.com</a>
+        </div>
+        <div class="topbar__zone">🚚 Reparto en Albacete y alrededores</div>
+    </div>
+</div>
+
+<header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+        <!-- LOGO (cambia la imagen en assets/img/logo/logo-ahm.webp) -->
+        <a href="index.html" class="navbar__brand" aria-label="AHM - Distribución de Repostería">
+            <img src="assets/img/logo/logo-ahm.webp" alt="AHM - Distribución de Repostería"
+                 class="navbar__logo" data-fallback="logo">
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <!-- Enlaces -->
+        <nav class="navbar__menu" id="navMenu">
+            <ul class="navbar__links">
+                <li><a href="index.html"     class="">Inicio</a></li>
+                <li><a href="productos.html" class="">Productos</a></li>
+                <li><a href="marcas.html"    class="">Marcas</a></li>
+                <li><a href="solicitud.html" class="is-active">
+                    Solicitar productos                </a></li>
+                <li><a href="contacto.html"  class="">Contacto</a></li>
+            </ul>
+            <!-- Selector de idioma -->
+            <div class="lang-switch" aria-label="Idioma / Language">
+                                    <a href="solicitud.html" hreflang="es"
+                       class="is-active">ES</a>
+                                    <a href="en/solicitud.html" hreflang="en"
+                       class="">EN</a>
+                            </div>
+            <a href="tel:+34967000000" class="btn btn-primary navbar__phone">
+                📞 967 00 00 00            </a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Tu solicitud de productos</h1>
+        <p>Añade los productos que necesites desde el catálogo y envíanos una sola solicitud. Nuestro equipo te contactará para preparar tu pedido.</p>
+        <div class="breadcrumb"><a href="index.html">Inicio</a> / Solicitar productos</div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container" style="max-width:900px">
+
+
+        <!-- Productos añadidos (carrito) -->
+                    <div class="alert alert-info" style="margin-bottom:24px">
+                Aún no has añadido productos. Puedes añadirlos desde el                <a href="productos.html">catálogo</a> con el botón «🛒 Añadir», o escribir abajo el producto que necesitas.            </div>
+
+        <div class="form-card reveal">
+            <h3 style="margin-bottom:6px">Tus datos de contacto</h3>
+            <p style="color:var(--muted);margin-bottom:22px;font-size:15px">Los necesitamos para preparar tu pedido y contactarte.</p>
+            <form method="post" action="solicitud.html" data-validate novalidate>
+                <!-- Campo trampa anti-spam: invisible para las personas, lo rellenan los bots -->
+                <div class="hp-field" aria-hidden="true">
+                    <label>No rellenar este campo</label>
+                    <input type="text" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group ">
+                        <label>Nombre de la empresa / cliente <span class="req">*</span></label>
+                        <input type="text" name="nombre_cliente" required placeholder="Ej: Cafetería Buen Sabor"
+                               value="">
+                                            </div>
+
+                    <div class="form-group ">
+                        <label>Persona de contacto <span class="req">*</span></label>
+                        <input type="text" name="persona_contacto" required placeholder="Ej: Juan Pérez"
+                               value="">
+                                            </div>
+
+                    <div class="form-group ">
+                        <label>Teléfono <span class="req">*</span></label>
+                        <input type="tel" name="telefono" required placeholder="Ej: 600 123 456"
+                               value="">
+                                            </div>
+
+                    <div class="form-group ">
+                        <label>Correo electrónico <span class="req">*</span></label>
+                        <input type="email" name="email" required placeholder="Ej: contacto@empresa.com"
+                               value="">
+                                            </div>
+
+                    <div class="form-group full">
+                        <label>Dirección</label>
+                        <input type="text" name="direccion" placeholder="Ej: Calle Mayor, 25, Albacete"
+                               value="">
+                    </div>
+                </div>
+
+                <!-- Producto extra escrito a mano -->
+                <div class="form-extra-producto">
+                    <h4>Producto que necesitas                        <span class="req">*</span></h4>
+                    <div class="form-grid">
+                        <div class="form-group ">
+                            <label>Producto</label>
+                            <input type="text" name="producto_solicitado" placeholder="Ej: Galletas con Chips"
+                                   value="">
+                                                    </div>
+                        <div class="form-group">
+                            <label>Categoría</label>
+                            <select name="categoria">
+                                <option value="">Selecciona una categoría</option>
+                                                                    <option value="Bollería" >
+                                        Bollería                                    </option>
+                                                                    <option value="Chocolate" >
+                                        Chocolate                                    </option>
+                                                                    <option value="Cookies" >
+                                        Cookies                                    </option>
+                                                                    <option value="Galletas" >
+                                        Galletas                                    </option>
+                                                                    <option value="Oreo" >
+                                        Oreo                                    </option>
+                                                                    <option value="Otros" >
+                                        Otros                                    </option>
+                                                                    <option value="Sin azúcar" >
+                                        Sin azúcar                                    </option>
+                                                                    <option value="Sin gluten" >
+                                        Sin gluten                                    </option>
+                                                                                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Cantidad aproximada</label>
+                            <input type="text" name="cantidad" placeholder="Ej: 10 cajas"
+                                   value="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label>Comentarios adicionales</label>
+                        <textarea name="comentarios" placeholder="Escribe aquí cualquier información adicional..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Consentimiento RGPD -->
+                <div class="form-group full consent-group ">
+                    <label class="check-label">
+                        <input type="checkbox" name="consent" value="1" required>
+                        <span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>
+                              y el tratamiento de mis datos para gestionar esta solicitud. <span class="req">*</span></span>
+                    </label>
+                                    </div>
+
+                <div class="form-footer">
+                    <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+                    <p class="form-hint" style="text-align:center;margin-top:14px">
+                        Los campos marcados con <span style="color:#E5663B">*</span> son obligatorios.                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+</main><!-- /main -->
+
+<footer class="footer">
+    <div class="container footer__grid">
+        <!-- Columna marca -->
+        <div class="footer__col">
+            <div class="footer__brand">
+                <span><strong>AHM</strong><br>Distribución de Repostería</span>
+            </div>
+            <p class="footer__about">
+                Empresa familiar dedicada a la distribución de productos de repostería de alta calidad para cafeterías, panaderías y comercios.            </p>
+            <div class="footer__social">
+                <a href="#"  aria-label="Facebook"  target="_blank" rel="noopener">f</a>
+                <a href="#" aria-label="Instagram" target="_blank" rel="noopener">⌾</a>
+                <a href="#"   aria-label="Twitter"   target="_blank" rel="noopener">𝕏</a>
+            </div>
+        </div>
+
+        <!-- Columna enlaces -->
+        <div class="footer__col">
+            <h4>Navegación</h4>
+            <ul class="footer__links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="marcas.html">Marcas</a></li>
+                <li><a href="solicitud.html">Solicitar productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna categorías -->
+        <div class="footer__col">
+            <h4>Categorías</h4>
+            <ul class="footer__links">
+                <li><a href="productos.html">Galletas</a></li>
+                <li><a href="productos.html">Cookies</a></li>
+                <li><a href="productos.html">Chocolate</a></li>
+                <li><a href="productos.html">Oreo</a></li>
+                <li><a href="productos.html">Sin azúcar / Sin gluten</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna contacto -->
+        <div class="footer__col">
+            <h4>Contacto</h4>
+            <ul class="footer__contact">
+                <li>📞 <a href="tel:+34967000000">967 00 00 00</a></li>
+                <li>✉️ <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></li>
+                <li>📍 Polígono industrial · Albacete</li>
+                <li>🕒 Lunes a Viernes · 08:00 - 18:00</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <span>© 2026 AHM - Distribución de Repostería. Todos los derechos reservados.</span>
+            <nav class="footer__legal">
+                <a href="aviso-legal.html">Aviso legal</a>
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="admin/login.html" class="footer__admin">Acceso administración</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+<!-- Aviso de cookies (se recuerda al aceptar) -->
+<div class="cookie-banner is-hidden" id="cookieBanner" role="dialog" aria-label="Aviso de cookies">
+    <span class="cookie-banner__txt">
+        Usamos una cookie técnica necesaria y servicios de terceros (mapa y fuentes). Consulta la        <a href="privacidad.html">política de privacidad</a>.
+    </span>
+    <button type="button" class="btn btn-gold btn-sm" id="cookieAccept">Entendido</button>
+</div>
+
+<!-- Botón flotante de WhatsApp (el número se cambia en config/config.php) -->
+<a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20productos%20de%20reposter%C3%ADa." class="whatsapp-float" target="_blank" rel="noopener"
+   aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.5-3.4-1.5-5.3C4.9 9.5 9.9 4.9 16 4.9S27.1 9.5 27.1 15 22.1 24.8 16 24.8zm5.6-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0c-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+</a>
+
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

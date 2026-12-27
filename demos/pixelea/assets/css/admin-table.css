@@ -1,0 +1,347 @@
+
+@layer layout {
+  .alist { min-inline-size: 0; }
+  .alist__filter { min-inline-size: 0; }
+  .alist__table-wrap { min-inline-size: 0; }
+  .alist__table { inline-size: 100%; }
+  .alist__filter--range { grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); }
+  .alist__filter--range > .field { min-inline-size: 0; }
+  .alist__filter--range :is(input, select) { max-inline-size: 100%; }
+}
+@layer components {
+  .alist {
+    display: grid;
+    gap: var(--space-md);
+  }
+  .alist__status {
+    margin: 0;
+  }
+  .alist__filters {
+    display: grid;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+  }
+  .alist__filters-grid {
+    display: grid;
+    gap: var(--space-md);
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  @media (min-width: 48rem) {
+    .alist__filters-grid {
+      grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    }
+    .alist__filter--search { grid-column: span 2; }
+  }
+  .alist__filter--range,
+  .alist__filter--set {
+    display: grid;
+    gap: var(--space-xs);
+    padding: 0;
+    border: 0;
+  }
+  .alist__filter--range > legend,
+  .alist__filter--set > legend {
+    padding: 0;
+    font-size: var(--t-label);
+    font-weight: var(--fw-semibold);
+    letter-spacing: var(--ls-label);
+    text-transform: uppercase;
+    color: var(--text-faint);
+  }
+  .alist__filter--range { gap: var(--space-xs); }
+  .alist__filter--range > legend { grid-column: 1 / -1; }
+  .alist__checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs) var(--space-md);
+  }
+  .alist__filters-actions {
+    padding-block-start: var(--space-xs);
+    border-block-start: 1px solid var(--border);
+  }
+  .alist__chips-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+  }
+  .alist__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    text-decoration: none;
+    color: var(--text);
+    border-color: var(--border-strong);
+  }
+  .alist__chip-key { color: var(--text-faint); }
+  .alist__chip-value { font-weight: var(--fw-medium); }
+  @media (hover: hover) {
+    .alist__chip:hover {
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+  }
+  .alist__table-wrap {
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    overflow: hidden;
+  }
+  .alist__table-wrap--scroll {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+  .alist__table {
+    border-collapse: collapse;
+    font-size: var(--t-small);
+    text-align: start;
+  }
+  .alist__table :is(th, td) { overflow-wrap: break-word; }
+  .alist__caption {
+    padding: var(--space-sm) var(--space-md);
+    text-align: start;
+    font-size: var(--t-micro);
+    color: var(--text-muted);
+    border-block-end: 1px solid var(--border);
+  }
+  .alist__table th,
+  .alist__table td {
+    padding: var(--space-sm) var(--space-md);
+    text-align: start;
+    vertical-align: top;
+    border-block-end: 1px solid var(--border);
+  }
+  .alist__table thead th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: var(--z-base);
+    background: var(--surface-sunken);
+    font-size: var(--t-label);
+    font-weight: var(--fw-semibold);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    white-space: nowrap;
+  }
+  .alist__table tbody tr:last-child > * { border-block-end: 0; }
+  @media (hover: hover) {
+    .alist__table tbody tr:hover { background: var(--surface-hover); }
+  }
+  .alist__table tbody tr:has(input[type='checkbox']:checked) {
+    background: var(--surface-hover);
+    box-shadow: inset 3px 0 0 0 var(--accent);
+  }
+  .alist__cell-primary {
+    font-weight: var(--fw-semibold);
+    color: var(--text);
+  }
+  .alist__cell-primary a { color: inherit; }
+  .alist__cell-num {
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+  }
+  .alist__cell-check {
+    inline-size: 3rem;
+    white-space: nowrap;
+  }
+  .alist__check { gap: 0; }
+  .alist__tone--ok   { color: var(--success); }
+  .alist__tone--warn { color: var(--warning); }
+  .alist__tone--bad  { color: var(--danger); }
+  .alist__tone--info { color: var(--info); }
+  .alist__tone--mute { color: var(--text-faint); }
+  .alist__sort {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    color: inherit;
+    text-decoration: none;
+  }
+  @media (hover: hover) {
+    .alist__sort:hover { color: var(--text); }
+  }
+  .alist__table th[aria-sort='ascending'],
+  .alist__table th[aria-sort='descending'] {
+    color: var(--text);
+  }
+  .alist__bulk {
+    padding: var(--space-sm) var(--space-md);
+    background: var(--surface-sunken);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+  }
+  .alist__bulk-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-md);
+  }
+  .alist__bulk-count {
+    margin: 0;
+    color: var(--text);
+  }
+  .alist__bulk-note {
+    margin: 0;
+    flex-basis: 100%;
+  }
+  .alist__confirm {
+    display: grid;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background: var(--surface-raised);
+    border: 1px solid var(--danger);
+    border-inline-start-width: 4px;
+    border-radius: var(--r-md);
+  }
+  .alist__confirm:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+  .alist__confirm-title {
+    margin: 0;
+    font-size: var(--t-h3);
+    letter-spacing: var(--ls-h);
+  }
+  .alist__confirm-text {
+    margin: 0;
+    color: var(--text-muted);
+  }
+  .alist__pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-sm) var(--space-md);
+  }
+  .alist__pagination-count { margin: 0; }
+  .alist__pagination-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-xs);
+  }
+  .alist__pagination-list a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+  }
+  .alist__pagination-gap {
+    border: 0;
+    color: var(--text-faint);
+  }
+  .alist__pagination-note {
+    flex-basis: 100%;
+    margin: 0;
+  }
+  .alist__empty {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-2xl) var(--space-md);
+    text-align: center;
+    background: var(--surface-raised);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--r-md);
+  }
+  .alist__empty-mark { color: var(--text-faint); }
+  .alist__empty-title {
+    margin: 0;
+    font-size: var(--t-h3);
+    letter-spacing: var(--ls-h);
+  }
+  .alist__empty-text {
+    margin: 0;
+    color: var(--text-muted);
+    text-wrap: pretty;
+  }
+  .alist__empty-filters {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-xs);
+  }
+  @media (max-width: 40rem) {
+    .alist__table-wrap {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+    }
+    .alist__table,
+    .alist__table tbody,
+    .alist__table tr,
+    .alist__table td,
+    .alist__table th {
+      display: block;
+    }
+    .alist__caption {
+      display: block;
+      padding-inline: 0;
+      border: 0;
+    }
+    .alist__table thead {
+      position: absolute;
+      inset-inline-start: -9999px;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+    }
+    .alist__table tbody tr {
+      position: relative;
+      margin-block-end: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-raised);
+      border: 1px solid var(--border);
+      border-radius: var(--r-md);
+    }
+    .alist__table tbody tr:last-child { margin-block-end: 0; }
+    .alist__table tbody :is(td, th) {
+      display: grid;
+      grid-template-columns: minmax(6.5rem, 40%) 1fr;
+      gap: var(--space-sm);
+      padding: 0.35rem 0;
+      border-block-end: 0;
+      text-align: start;
+    }
+    .alist__table tbody :is(td, th)[data-label]::before {
+      content: attr(data-label);
+      font-size: var(--t-label);
+      font-weight: var(--fw-semibold);
+      letter-spacing: var(--ls-label);
+      text-transform: uppercase;
+      color: var(--text-faint);
+    }
+    .alist__table tbody .alist__cell-primary {
+      grid-template-columns: 1fr;
+      padding-block-end: var(--space-xs);
+      font-size: var(--t-body);
+    }
+    .alist__table tbody .alist__cell-primary::before { content: none; }
+    .alist__cell-num { text-align: start; }
+    .alist__cell-check {
+      inline-size: auto;
+      grid-template-columns: 1fr;
+    }
+    .alist__cell-check::before { content: none; }
+    .alist__bulk {
+      position: sticky;
+      inset-block-end: 0;
+      z-index: var(--z-sticky);
+      background: var(--surface-raised);
+      box-shadow: var(--shadow-2);
+    }
+    .alist__pagination { justify-content: center; }
+    .alist__pagination-count { flex-basis: 100%; text-align: center; }
+  }
+  .alist a:focus-visible,
+  .alist button:focus-visible,
+  .alist input:focus-visible,
+  .alist select:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+/* Ajustes: los filtros no se salen de su columna y las tablas anchas se desplazan dentro de su caja */
+.alist__filter :is(input, select) { inline-size: 100%; max-inline-size: 100%; }
+.alist__table-wrap { position: relative; overflow-x: auto; }

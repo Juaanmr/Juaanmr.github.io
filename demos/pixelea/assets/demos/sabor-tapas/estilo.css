@@ -1,0 +1,13 @@
+/* Sabor Tapas Bar — taberna española: cálido, granate y ámbar */
+:root{
+  --bg:#120a0a; --bg-soft:#1a0f0d; --panel:#21130f; --line:rgba(245,158,11,.18);
+  --txt:#f8ece0; --txt-dim:#cbb09a;
+  --c1:#e11d48; --c2:#f59e0b;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:999px; --radius:14px;
+}
+.logo{letter-spacing:1px;}
+.hero{background:linear-gradient(85deg,rgba(18,10,10,.95) 40%,rgba(18,10,10,.45)),url('../kit/img/restaurante.jpg') center/cover;}
+.hero h1{font-style:italic;}
+.btn-primary{box-shadow:0 8px 28px rgba(225,29,72,.3);}
+.price-row .val{color:var(--c2);}
+.gallery figcaption{font-style:italic;}

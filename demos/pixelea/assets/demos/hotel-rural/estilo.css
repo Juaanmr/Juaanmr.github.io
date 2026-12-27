@@ -1,0 +1,13 @@
+/* Casa Rural El Roble — naturaleza: verde bosque y oro cálido */
+:root{
+  --bg:#0c130d; --bg-soft:#111a12; --panel:#152016; --line:rgba(202,138,4,.20);
+  --txt:#f1f3ea; --txt-dim:#aebaa3;
+  --c1:#16a34a; --c2:#ca8a04;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:999px; --radius:20px;
+}
+.logo{letter-spacing:1px;font-style:italic;}
+.hero{background:linear-gradient(90deg,rgba(12,19,13,.92) 38%,rgba(12,19,13,.35)),url('../kit/img/hotel.jpg') center/cover;}
+.hero h1{font-style:italic;}
+.btn-primary{box-shadow:0 8px 28px rgba(22,163,74,.28);}
+.gallery figure{border-radius:20px;}
+.price-row .val{color:var(--c2);}

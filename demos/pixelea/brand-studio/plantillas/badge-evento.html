@@ -1,0 +1,314 @@
+<section class="section section--rule" aria-labelledby="bs-ed-t">
+<div class="wrap">
+<div class="sechead">
+<p class="label">Editor</p>
+<div class="sechead__body">
+<h2 id="bs-ed-t">Badge de evento · Credencial</h2>
+<p class="muted u-pretty">
+Credencial vertical con el nombre en la banda central, que es la parte que se ve recta cuando la tarjeta cuelga. A 300 ppp son 91 × 114 mm.                    Se compone a 1080×1350                    píxeles, que es la medida que pide
+Instagram.
+</p>
+</div>
+</div>
+<div class="bs-editor"
+data-bs-editor
+data-csrf="demo"
+data-store-url="../mi-marca/piezas.html"
+data-library-url="../mi-marca/piezas.html"
+data-engine="1"
+data-engine-ready="true"
+data-width="1080"
+data-height="1350"
+data-preset="ig.post.portrait"
+data-template="badge-evento"
+data-template-version="1.0.0"
+data-channel="instagram">
+<figure class="bs-editor__stage bs-stage">
+<div class="bs-stage__frame">
+<canvas class="bs-stage__canvas"
+data-bs-canvas
+width="1080"
+height="1350"
+role="img"
+aria-describedby="bs-canvas-desc"
+hidden></canvas>
+<p class="bs-stage__caption" data-bs-canvas-fallback>
+La vista previa se compone en tu navegador. Aquí no aparece
+porque el JavaScript no se está ejecutando; abajo tienes escrito
+exactamente qué llevaría la pieza.
+</p>
+</div>
+<figcaption class="bs-stage__caption" id="bs-canvas-desc" data-bs-desc aria-live="polite">
+Badge de evento · Credencial,
+1080×1350 píxeles,
+con los colores y la tipografía de
+Café Aurora.
+</figcaption>
+<div class="bs-stage__bar">
+<span class="bs-color__lock">
+<input type="checkbox" id="bs-safe" data-bs-safe>
+<label for="bs-safe">Ver la zona segura</label>
+</span>
+</div>
+</figure>
+<div class="bs-panel" role="group" aria-labelledby="bs-controls-t">
+<h3 class="bs-panel__title" id="bs-controls-t">Tu contenido</h3>
+<p class="bs-panel__note">
+Se escribe aquí y se ve al lado. Nada de esto se envía a ningún
+sitio hasta que pulses guardar.
+</p>
+<div class="bs-block__body bs-fields">
+<div class="field">
+<label for="bs-piece-name">Nombre de la pieza</label>
+<input type="text"
+id="bs-piece-name"
+data-bs-field="__name"
+value="Badge de evento · Credencial · Café Aurora"
+maxlength="120"
+aria-describedby="bs-piece-name-hint">
+<span class="field__hint" id="bs-piece-name-hint">
+Con lo que la reconocerás en tu biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-slot-person">
+Nombre                            <span class="muted">· obligatorio</span>
+</label>
+<input type="text"
+id="bs-slot-person"
+data-bs-field="person"
+value=""
+maxlength="34"                               aria-describedby="bs-slot-person-hint">
+<span class="field__hint" id="bs-slot-person-hint">
+Lo único que alguien busca en una credencial. Va en el centro.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-role">
+Puesto                        </label>
+<input type="text"
+id="bs-slot-role"
+data-bs-field="role"
+value=""
+maxlength="40"                               >
+</div>
+<div class="field">
+<label for="bs-slot-org">
+Organización                        </label>
+<input type="text"
+id="bs-slot-org"
+data-bs-field="org"
+value="Café Aurora"
+maxlength="40"                               >
+</div>
+<div class="field">
+<label for="bs-slot-event">
+Evento                        </label>
+<input type="text"
+id="bs-slot-event"
+data-bs-field="event"
+value=""
+maxlength="46"                               aria-describedby="bs-slot-event-hint">
+<span class="field__hint" id="bs-slot-event-hint">
+Nombre del evento o del pase. Va en la franja inferior.                        </span>
+</div>
+<div class="field">
+<label for="bs-slot-logo">
+Logotipo                            <span class="muted">· obligatorio</span>
+</label>
+<select id="bs-slot-logo"
+data-bs-field="logo"
+aria-describedby="bs-slot-logo-hint">
+<option value="auto">Automático, según el fondo</option>
+<option value="light">Variante para fondo claro</option>
+<option value="dark">Variante para fondo oscuro</option>
+<option value="mono">Monocromo</option>
+</select>
+<span class="field__hint" id="bs-slot-logo-hint">
+Sale de tu Brand Kit. Para cambiarlo, cámbialo allí una vez
+y cambia en todas las piezas nuevas.
+</span>
+</div>
+<div class="field">
+<label for="bs-align">Alineación del texto</label>
+<select id="bs-align" data-bs-field="__align">
+<option value="">Como la diseñó la plantilla</option>
+<option value="left">A la izquierda</option>
+<option value="center">Centrado</option>
+<option value="right">A la derecha</option>
+</select>
+</div>
+<div class="field">
+<label for="bs-type">Tipografía del titular</label>
+<select id="bs-type" data-bs-field="__type" aria-describedby="bs-type-hint">
+<option value="display">La de titulares de tu marca</option>
+<option value="body">La de texto</option>
+<option value="mono">La monoespaciada</option>
+</select>
+<span class="field__hint" id="bs-type-hint">
+Las tres salen de tu Brand Kit. Aquí no se sube ninguna fuente:
+una tipografía se elige una vez, en el kit, y vale para todo.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-surface">Color · Fondo</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-surface"
+data-bs-field="__color_surface"
+value="#F8F1E7"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-surface-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-surface"
+value="#F8F1E7"
+tabindex="-1"
+aria-label="Elegir el color «Fondo» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-surface-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-ink">Color · Tinta</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-ink"
+data-bs-field="__color_ink"
+value="#1D1512"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-ink-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-ink"
+value="#1D1512"
+tabindex="-1"
+aria-label="Elegir el color «Tinta» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-ink-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-color-accent">Color · Acento</label>
+<div class="bs-color__inputs">
+<input type="text"
+class="bs-color__hex"
+id="bs-color-accent"
+data-bs-field="__color_accent"
+value="#F2A63B"
+maxlength="7"
+pattern="#[0-9A-Fa-f]{6}"
+spellcheck="false"
+autocapitalize="off"
+autocomplete="off"
+aria-describedby="bs-color-accent-hint">
+<input type="color"
+class="bs-color__picker"
+data-bs-picker="bs-color-accent"
+value="#F2A63B"
+tabindex="-1"
+aria-label="Elegir el color «Acento» con el selector del sistema"
+hidden>
+</div>
+<span class="field__hint" id="bs-color-accent-hint">
+Sale de tu Brand Kit y aquí se cambia solo para esta pieza. Si el
+que pongas no se lee sobre el fondo de esta plantilla, se dibuja
+con el que sí y se te dice abajo con el número.
+</span>
+</div>
+<div class="field">
+<label for="bs-logo-pos">Posición del logotipo</label>
+<select id="bs-logo-pos" data-bs-field="__logo_pos" aria-describedby="bs-logo-pos-hint">
+<option value="auto">Donde la puso la plantilla</option>
+<option value="top-left">Arriba a la izquierda</option>
+<option value="top-center">Arriba en el centro</option>
+<option value="top-right">Arriba a la derecha</option>
+<option value="middle-left">En medio a la izquierda</option>
+<option value="middle-center">En el centro</option>
+<option value="middle-right">En medio a la derecha</option>
+<option value="bottom-left">Abajo a la izquierda</option>
+<option value="bottom-center">Abajo en el centro</option>
+<option value="bottom-right">Abajo a la derecha</option>
+</select>
+<span class="field__hint" id="bs-logo-pos-hint">
+Conserva el margen que le dio la plantilla: se mueve de esquina,
+no se pega al borde.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-tags">Etiquetas</label>
+<input type="text"
+id="bs-piece-tags"
+data-bs-field="__tags"
+maxlength="120"
+placeholder="campaña, otoño"
+aria-describedby="bs-piece-tags-hint">
+<span class="field__hint" id="bs-piece-tags-hint">
+Separadas por comas. Es por lo que se busca en la biblioteca.
+</span>
+</div>
+<div class="field">
+<label for="bs-piece-alt">Texto alternativo</label>
+<input type="text"
+id="bs-piece-alt"
+data-bs-field="__alt"
+maxlength="180"
+aria-describedby="bs-piece-alt-hint">
+<span class="field__hint" id="bs-piece-alt-hint">
+Lo que describirá la imagen cuando la publiques. Se guarda con
+la pieza para que no haya que reescribirlo cada vez.
+</span>
+</div>
+</div>
+<div class="bs-actions">
+<button type="button" class="btn btn--primary" data-bs-save hidden>
+Guardar en mi biblioteca
+</button>
+<button type="button" class="btn btn--ghost" data-bs-download hidden>
+Descargar el PNG
+</button>
+<a class="btn btn--quiet" href="../mi-marca/piezas.html">Ver mi biblioteca</a>
+</div>
+<p class="bs-panel__note" data-bs-save-note>
+Para componer y guardar una pieza hace falta JavaScript: la
+tipografía la mide el navegador, no el servidor. Es el coste de que
+el resultado tenga el texto bien compuesto, y preferimos decirlo
+aquí que enseñarte un botón que no hace nada. El catálogo, los
+filtros y esta ficha se leen igual sin él.
+</p>
+<p class="bs-panel__note" role="status" aria-live="polite" data-bs-status></p>
+<div class="bs-report" data-bs-notices role="status" aria-live="polite" hidden></div>
+</div>
+</div>
+<div class="mt-xl">
+<p class="bs-limit">
+<span class="bs-limit__title">La pieza se compone en tu navegador</span>
+No hay generación sin una pestaña abierta, y el mismo contenido puede
+dar ficheros que no son idénticos byte a byte en dos navegadores
+distintos. Lo que vale es el fichero que se guarda, no la receta.
+</p>
+<p class="bs-limit">
+<span class="bs-limit__title">Tu foto no sale de tu equipo</span>
+La imagen de fondo la lee el navegador y se dibuja en el lienzo. Al
+servidor llega la pieza ya compuesta, nunca el original.
+</p>
+</div>
+</div>
+</section><script type="application/json" id="bs-piece-data">{"engine":1,"catalog_version":1,"template":{"schema":1,"slug":"badge-evento","name":"Badge de evento · Credencial","version":"1.0.0","preset":"ig.post.portrait","family":"banner","summary":"Credencial vertical con el nombre en la banda central, que es la parte que se ve recta cuando la tarjeta cuelga. A 300 ppp son 91 × 114 mm.","engine":{"min":1,"max":1},"tokens":{"surface":"{{brand.colors.surface}}","ink":"{{brand.colors.ink}}","meta":"{{brand.colors.primary_ink}}","panel":"{{brand.colors.primary}}","accent":"{{brand.colors.accent}}","display":"{{brand.fonts.display.family}}","displayWeight":"{{brand.fonts.display.weight}}","body":"{{brand.fonts.body.family}}","mono":"{{brand.fonts.mono.family}}"},"slots":[{"id":"person","type":"text","label":"Nombre","required":true,"max_chars":34,"rows":0,"default":"","help":"Lo único que alguien busca en una credencial. Va en el centro.","options":[]},{"id":"role","type":"text","label":"Puesto","required":false,"max_chars":40,"rows":0,"default":"","help":"","options":[]},{"id":"org","type":"text","label":"Organización","required":false,"max_chars":40,"rows":0,"default":"{{brand.name}}","help":"","options":[]},{"id":"event","type":"text","label":"Evento","required":false,"max_chars":46,"rows":0,"default":"","help":"Nombre del evento o del pase. Va en la franja inferior.","options":[]},{"id":"logo","type":"logo","label":"Logotipo","required":true,"max_chars":0,"rows":0,"default":"auto","help":"","options":[]}],"layers":[{"id":"bg","type":"rect","box":{"x":0,"y":0,"w":1080,"h":1350,"anchor":"top-left"},"style":{"fill":"{{tokens.surface}}"}},{"id":"top-band","type":"rect","box":{"x":0,"y":0,"w":1080,"h":300,"anchor":"top-left"},"style":{"fill":"{{tokens.panel}}","alpha":"0.12"}},{"id":"top-edge","type":"rect","box":{"x":0,"y":296,"w":1080,"h":4,"anchor":"top-left"},"style":{"fill":"{{tokens.accent}}"}},{"id":"bottom-band","type":"rect","box":{"x":0,"y":1080,"w":1080,"h":270,"anchor":"top-left"},"style":{"fill":"{{tokens.panel}}","alpha":"0.08"}},{"id":"logo","type":"logo","slot":"logo","box":{"x":540,"y":170,"w":440,"h":130,"anchor":"middle-center"},"style":{"fit":"contain","align":"center","variant":"auto"}},{"id":"rule","type":"rect","box":{"x":540,"y":480,"w":120,"h":6,"anchor":"top-center"},"style":{"fill":"{{tokens.accent}}"}},{"id":"person","type":"textblock","slot":"person","box":{"x":540,"y":540,"w":920,"h":220,"anchor":"top-center"},"style":{"family":"{{tokens.display}}","weight":"{{tokens.displayWeight}}","size":"76","tracking":"-0.03","color":"{{tokens.ink}}","align":"center"},"fit":{"mode":"wrap-shrink","min_size":40,"max_size":80,"step":2,"max_lines":2,"line_height":1.06,"balance":true,"overflow":"ellipsis"}},{"id":"role","type":"text","slot":"role","visible_if":"slot.role.present","box":{"x":540,"y":0,"w":900,"h":50,"anchor":"top-left","follows":"person","gap":26},"style":{"family":"{{tokens.body}}","weight":"500","size":"34","color":"{{tokens.meta}}","alpha":"0.88","align":"center","baseline":"top"},"fit":{"mode":"shrink","min_size":24,"max_size":34,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"org","type":"text","slot":"org","visible_if":"slot.org.present","box":{"x":540,"y":0,"w":900,"h":46,"anchor":"top-left","follows":"role","gap":14},"style":{"family":"{{tokens.mono}}","weight":"500","size":"30","tracking":"0.08","color":"{{tokens.meta}}","alpha":"0.88","align":"center","baseline":"top","transform":"uppercase"},"fit":{"mode":"shrink","min_size":20,"max_size":30,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}},{"id":"event","type":"text","slot":"event","visible_if":"slot.event.present","box":{"x":540,"y":1200,"w":900,"h":52,"anchor":"bottom-center"},"style":{"family":"{{tokens.mono}}","weight":"600","size":"32","tracking":"0.12","color":"{{tokens.meta}}","alpha":"0.88","align":"center","baseline":"middle","transform":"uppercase"},"fit":{"mode":"shrink","min_size":21,"max_size":32,"step":1,"max_lines":1,"line_height":1.2,"balance":false,"overflow":"ellipsis"}}],"fingerprint":"2268a0169910f0bfb56f1b72bcbcaa04428fc998ac302cad95ca557f5f6e032f","style":"corporate","contrast":[{"id":"nombre-sobre-fondo","label":"Nombre sobre el fondo","text":"ink","on":"surface","min":4.5,"alpha":1,"fallback":"auto","advice":""},{"id":"datos-sobre-fondo","label":"Puesto, organización y evento sobre el fondo","text":"meta","on":"surface","min":4.5,"alpha":0.88,"fallback":"ink","advice":""},{"id":"bandas-sobre-fondo","label":"Bandas de marca sobre el fondo","text":"panel","on":"surface","min":3,"alpha":1,"fallback":"ink","advice":"Las bandas van teñidas: el fondo real del texto sigue siendo el claro y contra él se mide."},{"id":"filete-sobre-fondo","label":"Filete de acento sobre el fondo","text":"accent","on":"surface","min":3,"alpha":1,"fallback":"meta","advice":""}]},"preset":{"key":"ig.post.portrait","rev":1,"name":"Instagram · Post vertical","platform":"instagram","width":1080,"height":1350,"ratio":"4:5","safe":{"top":64,"right":64,"bottom":120,"left":64},"safe_shape":"rect","scale":1,"formats":["png","jpg"],"max_bytes":8000000,"notes":"Máximo alto admitido en el feed. En la rejilla del perfil se recorta al cuadrado central 1080×1080: nada esencial arriba ni abajo del todo."},"limits":{"max_pixels_safe":16777216,"max_side_safe":4096,"max_pixels_hard":33554432,"export_scales":[1,2],"max_export_bytes":8000000},"guard":{"ok":true,"level":"ok","width":1080,"height":1350,"scale":1,"pixels":1458000,"side":1350,"megapixels":1.5,"message":"La pieza mide 1080×1350 (1,5 megapíxeles) y se dibuja sin problema."},"max_scale":2,"brand":null}</script>

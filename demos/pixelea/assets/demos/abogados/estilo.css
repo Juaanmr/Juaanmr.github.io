@@ -1,0 +1,13 @@
+/* Vega & Asociados — despacho: sobrio, azul marino y oro discreto */
+:root{
+  --bg:#0b0f17; --bg-soft:#0f1420; --panel:#131a28; --line:rgba(192,160,98,.20);
+  --txt:#eef1f7; --txt-dim:#9aa4b6;
+  --c1:#c0a062; --c2:#64748b;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:4px; --radius:8px;
+}
+.logo{letter-spacing:1px;text-transform:uppercase;font-size:1.25rem;}
+.hero{background:linear-gradient(90deg,rgba(11,15,23,.96) 44%,rgba(11,15,23,.5)),url('../kit/img/abogados.jpg') center/cover;border-bottom:1px solid var(--line);}
+.btn-primary{background:var(--c1);color:#15110a;}
+.btn-primary:hover{background:#d4b574;}
+.card{border-top:2px solid var(--c1);}
+.kicker{letter-spacing:3px;}

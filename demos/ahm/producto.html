@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Deliciosas galletas con chips de chocolate.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#4E3120">
+    <title>Galletas con Chips · AHM - Distribución de Repostería</title>
+
+    <!-- Favicon (cámbialo en assets/icons/) -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-pagina="producto" data-raiz="">
+<!-- Barra superior fina con datos de contacto -->
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__contact">
+            <a href="tel:+34967000000">📞 967 00 00 00</a>
+            <span class="topbar__sep">•</span>
+            <a href="mailto:hola@ejemplo.com">✉️ hola@ejemplo.com</a>
+        </div>
+        <div class="topbar__zone">🚚 Reparto en Albacete y alrededores</div>
+    </div>
+</div>
+
+<header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+        <!-- LOGO (cambia la imagen en assets/img/logo/logo-ahm.webp) -->
+        <a href="index.html" class="navbar__brand" aria-label="AHM - Distribución de Repostería">
+            <img src="assets/img/logo/logo-ahm.webp" alt="AHM - Distribución de Repostería"
+                 class="navbar__logo" data-fallback="logo">
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <!-- Enlaces -->
+        <nav class="navbar__menu" id="navMenu">
+            <ul class="navbar__links">
+                <li><a href="index.html"     class="">Inicio</a></li>
+                <li><a href="productos.html" class="">Productos</a></li>
+                <li><a href="marcas.html"    class="">Marcas</a></li>
+                <li><a href="solicitud.html" class="">
+                    Solicitar productos                </a></li>
+                <li><a href="contacto.html"  class="">Contacto</a></li>
+            </ul>
+            <!-- Selector de idioma -->
+            <div class="lang-switch" aria-label="Idioma / Language">
+                                    <a href="producto.html" hreflang="es"
+                       class="is-active">ES</a>
+                                    <a href="en/producto.html" hreflang="en"
+                       class="">EN</a>
+                            </div>
+            <a href="tel:+34967000000" class="btn btn-primary navbar__phone">
+                📞 967 00 00 00            </a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<section class="section">
+    <div class="container">
+        <div class="breadcrumb" style="margin-bottom:26px;color:var(--muted)">
+            <a href="index.html">Inicio</a> / <a href="productos.html">Productos</a> / Galletas con Chips        </div>
+
+        <!-- Parte superior: foto + información -->
+        <div class="pd-top">
+            <div class="pd-media">
+                <img src="assets/img/productos/galletas/galletas-con-chips.webp" alt="Galletas con Chips">
+                <div class="pd-badges">
+                    <span class="badge badge--mas-vendido">Más vendido</span>                                                        </div>
+            </div>
+
+            <div class="pd-body">
+                <span class="product-card__cat">Galletas</span>
+                <h1 class="pd-title">Galletas con Chips</h1>
+                                    <p class="pd-desc">Deliciosas galletas con chips de chocolate.</p>
+
+                                    <div class="pd-facts">
+                                                    <div class="pd-fact">
+                                <span class="pd-fact__ic">🔥</span>
+                                <div><strong>Valor energético</strong><span>498 kcal / 2085 kJ</span></div>
+                            </div>
+                                            </div>
+
+                <div class="pd-actions">
+                    <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Galletas con Chips"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="1"><button type="submit" class="btn btn-primary" title="Añadir a tu solicitud">🛒 Añadir a la solicitud</button></form>                    <a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABGalletas%20con%20Chips%C2%BB%20%28Galletas%29.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn btn-whatsapp" target="_blank" rel="noopener">💬 Pedir por WhatsApp</a>
+                    <a href="productos.html" class="btn btn-outline">← Volver al catálogo</a>
+                </div>
+                <p class="pd-actions__hint">Añade los productos que quieras y envía una sola solicitud desde                   «<a href="solicitud.html">Mi solicitud</a>».</p>
+            </div>
+        </div>
+
+        <!-- Información nutricional (solo si hay datos) -->
+                    <div class="nutri">
+                <h2>Información Nutricional</h2>
+                <div class="nutri-grid">
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">498 kcal / 2085 kJ</span>
+                            <span class="nutri-lab">Valor energético</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">24 g</span>
+                            <span class="nutri-lab">Grasas</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">12 g</span>
+                            <span class="nutri-lab">De las cuales saturadas</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">5,8 g</span>
+                            <span class="nutri-lab">Proteínas</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">64 g</span>
+                            <span class="nutri-lab">Hidratos de carbono</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">34 g</span>
+                            <span class="nutri-lab">De los cuales azúcares</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">2,7 g</span>
+                            <span class="nutri-lab">Fibra</span>
+                        </div>
+                                            <div class="nutri-circle">
+                            <span class="nutri-val">0,6 g</span>
+                            <span class="nutri-lab">Sal</span>
+                        </div>
+                                    </div>
+            </div>
+
+        <!-- Ingredientes (solo si hay) -->
+                    <div class="ingredientes">
+                <h3>Ingredientes</h3>
+                <p>Harina de TRIGO, azúcar, pepitas de chocolate (16%) (azúcar, pasta de cacao, manteca de cacao, emulgente (lecitina de SOJA)), aceites vegetales (girasol, palma), jarabe de glucosa y fructosa, HUEVO, gasificantes (carbonato ácido de sodio, carbonato ácido de amonio), sal y aromas.</p>
+            </div>
+            </div>
+</section>
+
+</main><!-- /main -->
+
+<footer class="footer">
+    <div class="container footer__grid">
+        <!-- Columna marca -->
+        <div class="footer__col">
+            <div class="footer__brand">
+                <span><strong>AHM</strong><br>Distribución de Repostería</span>
+            </div>
+            <p class="footer__about">
+                Empresa familiar dedicada a la distribución de productos de repostería de alta calidad para cafeterías, panaderías y comercios.            </p>
+            <div class="footer__social">
+                <a href="#"  aria-label="Facebook"  target="_blank" rel="noopener">f</a>
+                <a href="#" aria-label="Instagram" target="_blank" rel="noopener">⌾</a>
+                <a href="#"   aria-label="Twitter"   target="_blank" rel="noopener">𝕏</a>
+            </div>
+        </div>
+
+        <!-- Columna enlaces -->
+        <div class="footer__col">
+            <h4>Navegación</h4>
+            <ul class="footer__links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="marcas.html">Marcas</a></li>
+                <li><a href="solicitud.html">Solicitar productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna categorías -->
+        <div class="footer__col">
+            <h4>Categorías</h4>
+            <ul class="footer__links">
+                <li><a href="productos.html">Galletas</a></li>
+                <li><a href="productos.html">Cookies</a></li>
+                <li><a href="productos.html">Chocolate</a></li>
+                <li><a href="productos.html">Oreo</a></li>
+                <li><a href="productos.html">Sin azúcar / Sin gluten</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna contacto -->
+        <div class="footer__col">
+            <h4>Contacto</h4>
+            <ul class="footer__contact">
+                <li>📞 <a href="tel:+34967000000">967 00 00 00</a></li>
+                <li>✉️ <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></li>
+                <li>📍 Polígono industrial · Albacete</li>
+                <li>🕒 Lunes a Viernes · 08:00 - 18:00</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <span>© 2026 AHM - Distribución de Repostería. Todos los derechos reservados.</span>
+            <nav class="footer__legal">
+                <a href="aviso-legal.html">Aviso legal</a>
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="admin/login.html" class="footer__admin">Acceso administración</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+<!-- Aviso de cookies (se recuerda al aceptar) -->
+<div class="cookie-banner is-hidden" id="cookieBanner" role="dialog" aria-label="Aviso de cookies">
+    <span class="cookie-banner__txt">
+        Usamos una cookie técnica necesaria y servicios de terceros (mapa y fuentes). Consulta la        <a href="privacidad.html">política de privacidad</a>.
+    </span>
+    <button type="button" class="btn btn-gold btn-sm" id="cookieAccept">Entendido</button>
+</div>
+
+<!-- Botón flotante de WhatsApp (el número se cambia en config/config.php) -->
+<a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20productos%20de%20reposter%C3%ADa." class="whatsapp-float" target="_blank" rel="noopener"
+   aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.5-3.4-1.5-5.3C4.9 9.5 9.9 4.9 16 4.9S27.1 9.5 27.1 15 22.1 24.8 16 24.8zm5.6-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0c-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+</a>
+
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Dashboard · Administración AHM</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-pagina="dashboard" data-raiz="../">
+<div class="admin-layout">
+    <aside class="admin-sidebar">
+    <div class="admin-sidebar__brand">
+        <strong>AHM</strong>
+        <small>Administración</small>
+    </div>
+    <nav class="admin-nav">
+        <a href="dashboard.html"        class="is-active"><span class="ico">📊</span> Dashboard</a>
+        <a href="productos_admin.html"  class=""><span class="ico">🍪</span> Productos</a>
+        <a href="solicitudes_admin.html" class="">
+            <span class="ico">📋</span> Solicitudes
+            <span class="nav-badge">1</span>        </a>
+        <a href="mensajes_admin.html"   class="">
+            <span class="ico">✉️</span> Mensajes
+                    </a>
+        <hr class="admin-nav__sep">
+        <a href="../index.html" target="_blank"><span class="ico">🌐</span> Ver sitio web</a>
+        <a href="logout.html"><span class="ico">🚪</span> Cerrar sesión</a>
+    </nav>
+</aside>
+    <div class="admin-main">
+        <div class="admin-topbar">
+            <h1>Dashboard</h1>
+            <div class="admin-topbar__user">
+                <span>Hola, Administrador AHM</span>
+                <div class="avatar">A</div>
+            </div>
+        </div>
+        <div class="admin-content">
+
+<!-- Tarjetas de estadísticas -->
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-card__label">Productos totales</div>
+        <div class="stat-card__value">55</div>
+    </div>
+    <div class="stat-card is-blue">
+        <div class="stat-card__label">Solicitudes totales</div>
+        <div class="stat-card__value">5</div>
+    </div>
+    <div class="stat-card is-amber">
+        <div class="stat-card__label">Solicitudes pendientes</div>
+        <div class="stat-card__value">1</div>
+    </div>
+    <a href="mensajes_admin.html?ver=no-leidos" class="stat-card is-green" style="text-decoration:none">
+        <div class="stat-card__label">Mensajes sin leer</div>
+        <div class="stat-card__value">0</div>
+    </a>
+</div>
+
+<!-- Últimas solicitudes -->
+<div class="panel">
+    <div class="panel__head">
+        <h2>Últimas solicitudes</h2>
+        <a href="solicitudes_admin.html" class="btn btn-soft btn-sm">Ver todas</a>
+    </div>
+    <div class="table-wrap">
+        <table class="data">
+            <thead>
+                <tr>
+                    <th>Cliente</th><th>Producto</th><th>Cantidad</th><th>Estado</th><th>Fecha</th><th></th>
+                </tr>
+            </thead>
+            <tbody>
+                                                            <tr>
+                            <td>Cafetería Buen Sabor</td>
+                            <td>Cookies Clásicas</td>
+                            <td>5 cajas</td>
+                            <td><span class="estado estado--pendiente">Pendiente</span></td>
+                            <td>28/05/2026</td>
+                            <td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon">Ver</a></td>
+                        </tr>
+                                            <tr>
+                            <td>Panadería Dulce Pan</td>
+                            <td>Galletas con Chips</td>
+                            <td>10 cajas</td>
+                            <td><span class="estado estado--en-revision">En revisión</span></td>
+                            <td>27/05/2026</td>
+                            <td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon">Ver</a></td>
+                        </tr>
+                                            <tr>
+                            <td>Tienda El Despacho</td>
+                            <td>Lazos de Chocolate</td>
+                            <td>3 cajas</td>
+                            <td><span class="estado estado--preparada">Preparada</span></td>
+                            <td>26/05/2026</td>
+                            <td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon">Ver</a></td>
+                        </tr>
+                                            <tr>
+                            <td>Cafetería Central</td>
+                            <td>Oreo Original</td>
+                            <td>8 cajas</td>
+                            <td><span class="estado estado--entregada">Entregada</span></td>
+                            <td>20/05/2026</td>
+                            <td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon">Ver</a></td>
+                        </tr>
+                                            <tr>
+                            <td>Supermercado Local</td>
+                            <td>Surtido de Galletas</td>
+                            <td>12 cajas</td>
+                            <td><span class="estado estado--entregada">Entregada</span></td>
+                            <td>18/05/2026</td>
+                            <td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon">Ver</a></td>
+                        </tr>
+                                                </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Acciones rápidas -->
+<div class="panel">
+    <div class="panel__head"><h2>Acciones rápidas</h2></div>
+    <div class="panel__body">
+        <div class="admin-actions">
+            <a href="productos_admin.html?nuevo=1" class="btn btn-primary">➕ Añadir producto</a>
+            <a href="productos_admin.html" class="btn btn-soft">🍪 Gestionar catálogo</a>
+            <a href="solicitudes_admin.html" class="btn btn-soft">📋 Ver solicitudes</a>
+            <a href="mensajes_admin.html" class="btn btn-soft">✉️ Ver mensajes</a>
+            <a href="../index.html" target="_blank" class="btn btn-soft">🌐 Ver sitio web</a>
+        </div>
+    </div>
+</div>
+
+        </div><!-- /admin-content -->
+    </div><!-- /admin-main -->
+</div><!-- /admin-layout -->
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

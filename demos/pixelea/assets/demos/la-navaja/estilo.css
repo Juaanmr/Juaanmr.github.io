@@ -1,0 +1,15 @@
+/* La Navaja Barbershop — barbería clásica: oro sobre carbón */
+:root{
+  --bg:#0d0b08; --bg-soft:#15110c; --panel:#1b160f; --line:rgba(212,166,74,.20);
+  --txt:#f3ece0; --txt-dim:#b3a892;
+  --c1:#d4a64a; --c2:#9a6b1c;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:4px; --radius:6px;
+}
+.logo{text-transform:uppercase;letter-spacing:3px;}
+.kicker{letter-spacing:4px;}
+.hero{background:linear-gradient(90deg,rgba(13,11,8,.96) 38%,rgba(13,11,8,.55)),url('../kit/img/barberia.jpg') center/cover;}
+.hero h1{text-transform:uppercase;letter-spacing:1px;}
+.btn-primary{background:var(--c1);color:#1a1308;box-shadow:0 8px 26px rgba(212,166,74,.25);}
+.btn-primary:hover{background:#e6bb63;}
+.stripe{background:var(--c1);color:#1a1308;text-align:center;font-family:var(--font-head);font-weight:700;letter-spacing:4px;text-transform:uppercase;font-size:.82rem;padding:12px;}
+.price-row .val{color:var(--c1);}

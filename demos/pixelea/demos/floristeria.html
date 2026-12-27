@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script src="../assets/demos/kit/js-on.js"></script>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pétalo · Floristería con entrega a domicilio</title>
+<meta name="description" content="Ramos, plantas y arreglos florales para cada ocasión. Entrega a domicilio. Pide en Pétalo Floristería.">
+<link rel="stylesheet" href="../assets/demos/kit/kit.css">
+<link rel="stylesheet" href="../assets/demos/floristeria/estilo.css">
+<link rel="icon" type="image/svg+xml" href="../assets/demos/floristeria/favicon.svg">
+<link rel="stylesheet" href="../assets/demos/floristeria/inline.css">
+<link rel="stylesheet" href="../assets/demos/kit/demo-bar.css">
+</head>
+<body data-pagina="demos/floristeria" data-raiz="../">
+<div class="pxd-bar" role="note"><span class="pxd-bar__tag">Demo</span><span class="pxd-bar__text">Web de demostración de <strong>PIXELEA.</strong> · negocio ficticio, imágenes de Unsplash</span><a class="pxd-bar__link" href="../demos.html">Ver todas las demos</a><a class="pxd-bar__cta" href="../contacto.html">Quiero una así</a></div>
+<header class="nav" id="nav">
+<div class="nav-inner">
+<a href="#inicio" class="logo">Pétalo</a>
+<nav class="nav-links" id="navLinks">
+<a href="#productos">Flores</a>
+<a href="#ocasiones">Ocasiones</a>
+<a href="#pedido" class="btn btn-sm btn-primary">Pedir ramo</a>
+</nav>
+<button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+</div>
+</header>
+<section class="hero" id="inicio">
+<div class="container">
+<div class="ds-1">
+<span class="hero-badge reveal"><svg class="pxi pxi--flower-2" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-flower-2"></use></svg> Entrega a domicilio en el día</span>
+<h1 class="reveal">Flores que<br><span class="grad-text">dicen mucho</span></h1>
+<p class="hero-sub reveal">Ramos y plantas frescas compuestos a mano para cada momento. Sorprende a quien quieras: nosotros lo llevamos por ti.</p>
+<div class="hero-cta reveal">
+<a href="#pedido" class="btn btn-primary btn-lg">Pedir un ramo</a>
+<a href="#productos" class="btn btn-ghost btn-lg">Ver flores</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="productos">
+<div class="container">
+<p class="kicker reveal">Nuestras flores</p>
+<h2 class="reveal">Para cada <span class="grad-text">gusto</span></h2>
+<div class="pricelist">
+<div class="price-row reveal"><span class="name">Ramo de temporada</span><span class="dots"></span><span class="val">desde 22€</span><span class="desc">Compuesto con las flores más bonitas del momento.</span></div>
+<div class="price-row reveal"><span class="name">Ramo de rosas</span><span class="dots"></span><span class="val">desde 28€</span><span class="desc">Clásico que nunca falla. Elige color y cantidad.</span></div>
+<div class="price-row reveal"><span class="name">Plantas de interior</span><span class="dots"></span><span class="val">desde 15€</span><span class="desc">Verde para tu casa, fáciles de cuidar.</span></div>
+<div class="price-row reveal"><span class="name">Centro para eventos</span><span class="dots"></span><span class="val">a medida</span><span class="desc">Bodas, bautizos y celebraciones.</span></div>
+<div class="price-row reveal"><span class="name">Coronas y condolencias</span><span class="dots"></span><span class="val">a medida</span><span class="desc">Con el respeto y el cariño que merece el momento.</span></div>
+</div>
+</div>
+</section>
+<section class="section section-soft" id="ocasiones">
+<div class="container">
+<p class="kicker reveal">Inspiración</p>
+<h2 class="reveal">Para toda <span class="grad-text">ocasión</span></h2>
+<div class="gallery">
+<figure class="reveal"><img src="../assets/demos/kit/img/floristeria.jpg" alt="Ramos" loading="lazy"><figcaption>Ramos a mano</figcaption></figure>
+<figure class="reveal"><img src="../assets/demos/kit/img/fruteria.jpg" alt="Plantas" loading="lazy"><figcaption>Plantas y verde</figcaption></figure>
+<figure class="reveal"><img src="../assets/demos/kit/img/cafeteria.jpg" alt="Tienda" loading="lazy"><figcaption>Nuestra tienda</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="section" id="pedido">
+<div class="container">
+<div class="contact-wrap">
+<div class="reveal">
+<p class="kicker">Pedido</p>
+<h2>Encarga tu<br><span class="grad-text">ramo</span></h2>
+<p class="ds-2">Dinos qué quieres, para quién y dónde lo llevamos. Entrega a domicilio el mismo día.</p>
+<ul class="contact-points">
+<li><svg class="pxi pxi--clock" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-clock"></use></svg> Lun – Sáb · 9:30–14:00 y 17:00–20:30</li>
+<li><svg class="pxi pxi--map-pin" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-map-pin"></use></svg> Calle de las Flores 6</li>
+<li><svg class="pxi pxi--phone" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-phone"></use></svg> <a href="floristeria.html#formulario" data-demo-link class="ds-3">+34 600 100 112</a></li>
+</ul>
+</div>
+<form class="form reveal" id="formulario" method="dialog" action="#" data-demo-form novalidate>
+<div class="form-row">
+<div class="field"><label for="nombre">Nombre *</label><input id="nombre" name="nombre" required maxlength="120" placeholder="Tu nombre"></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required maxlength="200" placeholder="tu@email.com"></div>
+</div>
+<div class="form-row">
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" maxlength="30" placeholder="600 000 000"></div>
+<div class="field"><label for="asunto">Tu pedido</label>
+<select id="asunto" name="asunto"><option value="" selected disabled>Elige…</option><option>Ramo de temporada</option><option>Ramo de rosas</option><option>Planta</option><option>Centro para evento</option><option>Condolencias</option></select>
+</div>
+</div>
+<div class="field"><label for="mensaje">Detalles y entrega</label><textarea id="mensaje" name="mensaje" rows="3" maxlength="3000" placeholder="P. ej. ramo de cumpleaños, entrega mañana en Calle X"></textarea></div>
+<label class="check"><input type="checkbox" name="rgpd" required><span>Acepto la <a href="floristeria/privacidad.html" target="_blank">política de privacidad</a>. *</span></label>
+<button class="btn btn-primary btn-lg btn-block" id="btnEnviar" type="submit">Pedir ramo <svg class="pxi pxi--flower-2" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-flower-2"></use></svg></button>
+<p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+<footer class="footer">
+<div class="container footer-grid">
+<div><a href="#inicio" class="logo">Pétalo</a><p>Floristería de barrio. Flores frescas y entrega a domicilio.</p></div>
+<div><h4>Horario</h4><p>Lun–Sáb<br>9:30–14 / 17–20:30h</p></div>
+<div><h4>Contacto</h4><a href="floristeria.html#formulario" data-demo-link>+34 600 100 112</a><a href="floristeria/aviso-legal.html">Aviso legal</a><a href="floristeria/privacidad.html">Privacidad</a><a href="floristeria/cookies.html">Cookies</a></div>
+</div>
+<div class="footer-bottom">© 2026 Pétalo Floristería · Demo de diseño</div>
+</footer>
+<script src="../assets/demos/kit/kit.js"></script>
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+</body>
+</html>

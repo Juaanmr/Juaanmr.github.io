@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="es" data-theme="light" data-vld-page="contacto">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="referrer" content="no-referrer">
+<title>Clínica Serena · Contacto · vista previa</title>
+<style>:root{--radius:14px;--radius-sm:10px;--brand:#0F6E63;--on-brand:#FFFFFF;--brand-edge:#0C564D;--brand-wash:#E7F1EF;--accent:#CFE8E3;--on-accent:#050505;--paper:#FFFFFF;--sunken:#F4F4F1;--ink:#16181B;--muted:#5B5F66;--line:#DFE1E4;--font-head:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;--font-body:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;}*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);
+font-size:clamp(1rem,0.98rem + 0.2vw,1.0625rem);line-height:1.62;
+-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;letter-spacing:-0.025em;margin:0 0 .6em}
+p{margin:0 0 1em}
+ol,ul,dl,dd,figure{margin:0;padding:0}
+li{list-style:none}
+:focus-visible{outline:2px solid var(--brand-edge);outline-offset:3px}
+
+/* Enlace de salto: fuera de pantalla con transform, nunca con display:none ni
+   visibility:hidden, que lo sacarian del orden de tabulacion. La tinta sale de
+   --on-brand, que `inkOn()` calcula contra el color del visitante. */
+.v-skip{position:fixed;inset-block-start:1rem;inset-inline-start:1rem;z-index:99;
+padding:.6rem 1.1rem;background:var(--brand);color:var(--on-brand);border-radius:var(--radius-sm);
+font-family:var(--font-body);font-size:.9375rem;font-weight:600;text-decoration:none;
+transform:translateY(calc(-100% - 3rem));transition:transform .18s ease}
+.v-skip:focus,.v-skip:focus-visible{transform:translateY(0)}
+main:focus{outline:none}
+@media (prefers-reduced-motion:reduce){.v-skip{transition:none}}
+
+/* Titular de pagina de reserva: solo aparece cuando ningun bloque puede llevar
+   el h1. Fuera de la vista pero DENTRO del arbol de accesibilidad, por eso
+   clip-path y no display:none ni visibility:hidden. */
+.v-page-title{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;
+overflow:hidden;white-space:nowrap;clip-path:inset(50%)}
+
+.v-flag{margin:0;padding:.7rem clamp(1rem,4vw,2.5rem);background:var(--brand);color:var(--on-brand);
+font-size:.8125rem;text-align:center}
+
+.top{border-bottom:1px solid var(--line)}
+.top__in,.s__in,.foot__in{max-width:72rem;margin-inline:auto;padding-inline:clamp(1.15rem,4vw,3rem)}
+.top__in{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:baseline;justify-content:space-between;
+padding-block:clamp(1rem,2.5vw,1.6rem)}
+.top__logo{max-height:2.4rem;width:auto;margin-block-end:.25rem}
+.top__name{margin:0;font-family:var(--font-head);font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+.top__tag{margin:0;color:var(--muted);font-size:.9375rem}
+.top__nav ul{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem}
+.top__nav a{text-decoration:none;color:var(--muted);font-size:.9375rem;padding-block:.25rem;
+border-bottom:2px solid transparent}
+.top__nav a:hover{color:var(--ink)}
+.top__nav a[aria-current='page']{color:var(--ink);border-bottom-color:var(--brand)}
+
+.s{padding-block:clamp(2.75rem,7vw,5.5rem)}
+.s+.s{border-top:1px solid var(--line)}
+.s--hero{padding-block:clamp(3rem,9vw,7rem)}
+.s--cta{background:var(--brand-wash)}
+.s+.s.s--cta{border-top:0}
+
+.title{font-size:clamp(1.7rem,3.2vw,2.7rem);max-width:22ch}
+.hero__title{font-size:clamp(2.2rem,6vw,4.2rem);letter-spacing:-.04em;max-width:16ch}
+.eyebrow{margin:0 0 1rem;font-family:var(--font-head);font-size:.75rem;font-weight:600;
+letter-spacing:.16em;text-transform:uppercase;color:var(--brand-edge)}
+.intro,.hero__body{max-width:60ch;color:var(--muted)}
+.hero__body{font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:46ch}
+.note{margin:1.25rem 0 0;color:var(--muted);font-size:.9375rem}
+
+.hero,.duo{display:grid;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+@media (min-width:56rem){.hero,.duo{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+figcaption{margin-top:.5rem;color:var(--muted);font-size:.875rem}
+
+/* El fondo va en la propia imagen, no en la figura: con `aspect-ratio` el
+   hueco queda reservado aunque el fichero no cargue, asi que una imagen que
+   falta se ve como un panel neutro con su texto alternativo dentro y no como
+   un icono roto ni como un salto de maquetacion. */
+.hero__media img,.duo__media img,.gallery__cell img,.show__media img,.person__media img
+{width:100%;border-radius:var(--radius);object-fit:cover;background:var(--sunken);color:var(--muted);
+font-size:.875rem}
+.hero__media img,.duo__media img{aspect-ratio:4/3}
+
+.points{display:grid;gap:.5rem;margin-top:1.25rem}
+.points li{padding-left:1.25rem;position:relative;color:var(--muted)}
+.points li::before{content:'';position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;
+background:var(--brand);border-radius:2px}
+
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.75rem 0 0}
+.btn{display:inline-block;background:var(--brand);color:var(--on-brand);text-decoration:none;
+font-family:var(--font-head);font-weight:600;padding:.85rem 1.6rem;border:1px solid var(--brand);
+border-radius:var(--radius-sm)}
+.btn:hover{background:var(--brand-edge);border-color:var(--brand-edge)}
+.btn--quiet{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn--quiet:hover{background:var(--sunken);border-color:var(--muted)}
+.cta__flat{color:var(--muted);font-style:italic}
+/* Un boton SIN destino. En modo ligadura el elemento es siempre un `<a>` y lo
+   que aparece y desaparece es el `href`, asi que hay que darle el mismo
+   aspecto apagado que tiene `.cta__flat` en la entrega. Sin esta regla, un
+   boton al que todavia no se le ha escrito la URL se veria como un boton
+   normal y nadie entenderia por que no lleva a ninguna parte. */
+a.btn:not([href]){background:transparent;color:var(--muted);border-color:var(--line);
+font-style:italic}
+a.btn:not([href]):hover{background:transparent;border-color:var(--line)}
+
+.cards{display:grid;gap:clamp(1rem,2vw,1.75rem);margin-top:2rem}
+@media (min-width:38rem){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:62rem){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--sunken);border:1px solid var(--line);border-radius:var(--radius);
+padding:clamp(1.15rem,2vw,1.6rem)}
+.card__title{font-size:1.15rem;letter-spacing:-.015em;margin-bottom:.35em}
+.card__text{margin:0;color:var(--muted)}
+.card__note{margin:.75rem 0 0;font-size:.875rem;color:var(--muted)}
+.card__mark{width:1.5rem;height:.25rem;background:var(--brand);border-radius:2px;margin:0 0 1rem}
+.cards--num .card__num{margin:0 0 .6rem;font-family:var(--font-head);font-size:.8125rem;
+font-weight:700;letter-spacing:.12em;color:var(--brand-edge)}
+
+.shows{display:grid;gap:clamp(1.5rem,3vw,2.5rem);margin-top:2rem}
+@media (min-width:52rem){.shows{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.show__media img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius);margin-bottom:1rem}
+.show__title{font-size:1.3rem;margin-bottom:.25em}
+.show__sub{margin:0 0 .75rem;color:var(--muted);font-size:.9375rem}
+.show__high{margin:0 0 .75rem;font-family:var(--font-head);font-weight:600;color:var(--brand-edge)}
+.show__text{color:var(--muted)}
+.show__meta{margin:0;font-size:.875rem;color:var(--muted)}
+.show__meta span{text-transform:uppercase;letter-spacing:.1em;font-size:.75rem}
+
+.price{display:grid;gap:clamp(1.5rem,3vw,2.5rem);margin-top:2rem}
+@media (min-width:52rem){.price{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.price__title{font-size:1.15rem;padding-bottom:.5rem;border-bottom:2px solid var(--brand)}
+.price__rows{display:grid}
+.price__row{display:grid;grid-template-columns:1fr auto;gap:.15rem 1.5rem;padding-block:.85rem;
+border-bottom:1px solid var(--line)}
+.price__name{margin:0;font-weight:600}
+.price__text{margin:0;grid-column:1;color:var(--muted);font-size:.9375rem}
+.price__value{margin:0;grid-column:2;grid-row:1;font-family:var(--font-head);font-weight:700;
+white-space:nowrap}
+
+.gallery{display:grid;gap:.75rem;margin-top:2rem}
+@media (min-width:38rem){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:62rem){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gallery__cell img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+
+.team{display:grid;gap:clamp(1.25rem,2.5vw,2rem);margin-top:2rem}
+@media (min-width:38rem){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:62rem){.team{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.person__media img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);margin-bottom:.85rem}
+.person__name{margin:0;font-family:var(--font-head);font-weight:700}
+.person__role{margin:0 0 .5rem;color:var(--brand-edge);font-size:.875rem}
+.person__text{margin:0;color:var(--muted);font-size:.9375rem}
+
+.quotes{display:grid;gap:clamp(1rem,2vw,1.75rem);margin-top:2rem}
+@media (min-width:52rem){.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.quote{border-left:3px solid var(--brand);padding:.25rem 0 .25rem 1.25rem}
+.quote blockquote{margin:0}
+.quote p{font-size:1.0625rem;line-height:1.5}
+.quote figcaption{font-weight:600;color:var(--ink);font-size:.9375rem}
+
+.faq{margin-top:1.75rem;border-top:1px solid var(--line);max-width:62rem}
+.faq__row{padding-block:1.15rem;border-bottom:1px solid var(--line)}
+@media (min-width:52rem){.faq__row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2rem}}
+.faq dt{font-family:var(--font-head);font-weight:600;letter-spacing:-.015em}
+.faq dd{margin:.4rem 0 0;color:var(--muted)}
+@media (min-width:52rem){.faq dd{margin-top:0}}
+.faq dd p:last-child{margin-bottom:0}
+
+.data{margin-top:1.75rem;border-top:1px solid var(--line);max-width:44rem}
+.data__row{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-block:.85rem;
+border-bottom:1px solid var(--line)}
+.data dt{min-width:8rem;color:var(--muted);font-size:.8125rem;letter-spacing:.1em;text-transform:uppercase}
+.data dd{margin:0;font-weight:500}
+
+.call{text-align:center;max-width:44rem;margin-inline:auto}
+.call__body{color:var(--muted)}
+.call .cta{justify-content:center}
+
+.foot{border-top:1px solid var(--line);background:var(--sunken)}
+.foot__in{padding-block:clamp(1.5rem,3vw,2.5rem);display:flex;flex-wrap:wrap;
+gap:.35rem 1.5rem;justify-content:space-between;align-items:baseline}
+.foot__name{margin:0;font-family:var(--font-head);font-weight:700}
+.foot__data{margin:0;color:var(--muted);font-size:.9375rem}
+/* El separador de los datos de contacto vive AQUI y no en el PHP.
+   Cada dato es un `<span class="foot__bit">` propio porque el configurador los
+   edita por separado; si el punto medio se concatenara al texto, vaciar el
+   telefono dejaria dos separadores seguidos entre el correo y la direccion.
+   Con `:not([hidden])` a los dos lados, el separador se va con su dato. */
+.foot__bit:not([hidden]) + .foot__bit:not([hidden])::before{content:" · "}
+
+/* Envoltorio de los campos de varios parrafos en modo ligadura.
+   `display:contents` saca la caja del envoltorio del arbol de maquetacion, asi
+   que los `<p>` de dentro siguen siendo hijos efectivos de la columna de texto
+   y el preview se maqueta EXACTAMENTE igual que la entrega, que no lo lleva.
+   Sin esto, cada bloque de texto ganaria una caja y los `gap` de los flex y
+   los grid dejarian de contar los parrafos uno a uno. */
+.vld-rich{display:contents}
+/* La nota del pie ocupa su propia linea: el pie es flex, asi que sin
+   `flex-basis:100%` se colocaria al lado del telefono y se leeria como si
+   fuera otro dato de contacto. */
+.foot__note{flex-basis:100%;margin:.35rem 0 0;color:var(--muted);font-size:.8125rem}
+
+/* Relleno declarado de las imagenes que faltan (`site.image_fill`). Ni una
+   fotografia de banco de imagenes: un panel con la paleta del cliente, o una
+   trama geometrica dibujada con degradados. Mismo hueco reservado que una
+   imagen de verdad, asi que subir la foto despues no mueve la maquetacion. */
+.fill{width:100%;aspect-ratio:4/3;border-radius:var(--radius);background:var(--brand-wash);
+border:1px solid var(--line)}
+.fill--trama{background-image:linear-gradient(var(--line) 1px,transparent 1px),
+linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:1.5rem 1.5rem}
+.show__media .fill{aspect-ratio:3/2;margin-bottom:1rem}
+.gallery__cell .fill{aspect-ratio:4/3}
+.person__media .fill{aspect-ratio:1/1;margin-bottom:.85rem}
+
+.v-notice{max-width:34rem;margin:0 auto;padding:clamp(3rem,10vw,7rem) clamp(1.25rem,5vw,2rem);
+min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.v-notice__mark{margin:0 0 2rem;font-family:var(--font-head);font-weight:800;letter-spacing:-.04em;
+font-size:1.5rem}
+.v-notice__mark span{color:var(--brand)}
+.v-notice h1{font-size:clamp(1.6rem,4vw,2.2rem)}
+.v-notice p{color:var(--muted)}
+.v-notice__hint{border-left:3px solid var(--brand);padding-left:1rem;font-size:.9375rem}
+
+@media print{.v-flag,.top__nav{display:none}}</style>
+</head>
+<body>
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="top__in"><div class="top__brand"><p class="top__name" data-vld-bind="marca.nombre" data-vld-empty="hide">Clínica Serena</p><p class="top__tag" data-vld-bind="marca.claim" data-vld-empty="hide">Odontología general y ortodoncia. Sin prisa.</p></div><nav class="top__nav" aria-label="Páginas"><ul><li><a href="serena.html">Inicio</a></li><li><a href="serena-tratamientos.html">Tratamientos</a></li><li><a href="serena-contacto.html" aria-current="page">Contacto</a></li></ul></nav></div></header>
+<main id="contenido" tabindex="-1">
+<section class="s s--contact" id="contacto-1"><div class="s__in"><h1 class="title" data-vld-empty="hide">Dónde estamos</h1><p class="intro">Llama, escribe o pásate. Si prefieres que te llamemos nosotros, mándanos un correo con tu teléfono y una franja horaria.</p><dl class="data"><div class="data__row"><dt>Correo</dt><dd><a href="mailto:cita@example.com">cita@example.com</a></dd></div><div class="data__row"><dt>Teléfono</dt><dd><a href="tel:+34600000000">+34 600 000 000</a></dd></div><div class="data__row"><dt>Dirección</dt><dd>Avenida de la Alameda, 3, bajo, 46003 Valencia</dd></div><div class="data__row"><dt>Cómo llegar</dt><dd>Planta baja, sin escalones. Parada de metro a 200 metros.</dd></div></dl><p class="cta"><a class="btn" href="tel:+34600000000" rel="noopener noreferrer nofollow ugc">Llamar ahora</a></p></div></section>
+<section class="s s--hours" id="contacto-2"><div class="s__in"><h2 class="title" data-vld-empty="hide">Horario</h2><dl class="data"><div class="data__row"><dt>Lunes, miércoles y viernes</dt><dd>9:00 a 14:00 y 16:00 a 20:00</dd></div><div class="data__row"><dt>Martes y jueves</dt><dd>9:00 a 15:00</dd></div><div class="data__row"><dt>Sábados</dt><dd>Solo urgencias</dd></div><div class="data__row"><dt>Domingos</dt><dd>Cerrado</dd></div></dl><p class="note">Cerramos los festivos de la ciudad. Las urgencias se atienden llamando antes.</p></div></section>
+</main>
+<footer class="foot"><div class="foot__in"><p class="foot__name">Clínica Serena</p><p class="foot__data"><span class="foot__bit" data-vld-bind="contacto.email" data-vld-empty="hide">cita@example.com</span><span class="foot__bit" data-vld-bind="contacto.telefono" data-vld-empty="hide">+34 600 000 000</span><span class="foot__bit" data-vld-bind="contacto.direccion" data-vld-empty="hide">Avenida de la Alameda, 3, bajo, 46003 Valencia</span></p><p class="foot__note" data-vld-bind="marca.footer" data-vld-empty="hide" hidden></p></div></footer>
+<script type="application/json" id="vld-boot">{"v":1,"ch":"vld-builder","channel":"c4f733f6dfeb1a2fc4cc19789d96b0c1","parentOrigin":"","theme":"light","brand":"#0F6E63","accent":"#CFE8E3","inks":["#050505","#FFFFFF"],"palettes":{"light":{"paper":"#FFFFFF","sunken":"#F4F4F1","ink":"#16181B","muted":"#5B5F66","line":"#DFE1E4"},"dark":{"paper":"#0B0C0D","sunken":"#131517","ink":"#F4F4F1","muted":"#A0A3AA","line":"#26292E"}},"shades":{"light":{"edge":-0.22,"wash":0.9},"dark":{"edge":0.25,"wash":-0.74}},"radii":{"0px":["0","0"],"6px":["6px","4px"],"12px":["14px","10px"],"24px":["24px","16px"]},"fonts":{"manrope":"\u0027Manrope\u0027, system-ui, -apple-system, \u0027Segoe UI\u0027, sans-serif","ibm-plex-mono":"\u0027IBM Plex Mono\u0027, \u0027Cascadia Mono\u0027, Consolas, monospace","system":"system-ui, -apple-system, \u0027Segoe UI\u0027, Roboto, \u0027Helvetica Neue\u0027, Arial, sans-serif"}}</script>
+<script>
+/* En Pixelea estas webs se sirven desde otro dominio y su puente solo acepta mensajes de la
+   aplicación. En la demo todo sale del mismo sitio: se le dice cuál es antes de que arranque. */
+{
+  const nodo = document.getElementById('vld-boot');
+  nodo.textContent = JSON.stringify({ ...JSON.parse(nodo.textContent), parentOrigin: location.origin });
+}
+</script>
+<script type="module">
+const CHANNEL = 'vld-builder';
+const PROTOCOL = 1;
+const HOST_TYPES = new Set(['hello', 'patch', 'tokens', 'theme', 'viewport', 'ping']);
+const KINDS = new Set(['text', 'attr:href', 'attr:alt', 'token']);
+const SLOTS = [
+  { selector: '[data-vld-bind]', key: 'vldBind', kind: 'text' },
+  { selector: '[data-vld-bind-href]', key: 'vldBindHref', kind: 'attr:href' },
+  { selector: '[data-vld-bind-alt]', key: 'vldBindAlt', kind: 'attr:alt' },
+];
+const MAX_VALUE = 4000;
+const SAFE_SCHEMES = ['http:', 'https:', 'mailto:', 'tel:'];
+let messageCounter = 0;
+function nextId() {
+  messageCounter += 1;
+  return 'g_' + messageCounter.toString(36);
+}
+function isHex(value) {
+  return typeof value === 'string' && /^#[0-9a-fA-F]{6}$/.test(value);
+}
+function channelValue(hex, index) {
+  const value = parseInt(hex.slice(1 + index * 2, 3 + index * 2), 16) / 255;
+  return value <= 0.03928 ? value / 12.92 : Math.pow((value + 0.055) / 1.055, 2.4);
+}
+function luminance(hex) {
+  return 0.2126 * channelValue(hex, 0) + 0.7152 * channelValue(hex, 1) + 0.0722 * channelValue(hex, 2);
+}
+function contrast(a, b) {
+  const la = luminance(a);
+  const lb = luminance(b);
+  return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
+}
+function inkOn(hex, inks) {
+  let best = inks[0];
+  let bestRatio = -1;
+  inks.forEach(function (ink) {
+    const ratio = contrast(hex, ink);
+    if (ratio > bestRatio) {
+      bestRatio = ratio;
+      best = ink;
+    }
+  });
+  return best;
+}
+function shade(hex, amount) {
+  let out = '#';
+  for (let offset = 1; offset < 7; offset += 2) {
+    const value = parseInt(hex.slice(offset, offset + 2), 16);
+    const moved = amount >= 0 ? value + (255 - value) * amount : value * (1 + amount);
+    const clamped = Math.round(Math.max(0, Math.min(255, moved)));
+    out += clamped.toString(16).padStart(2, '0');
+  }
+  return out.toUpperCase();
+}
+function readBoot() {
+  const node = document.getElementById('vld-boot');
+  if (!node) {
+    return null;
+  }
+  let data = null;
+  try {
+    data = JSON.parse(node.textContent || '');
+  } catch (error) {
+    return null;
+  }
+  if (!data || typeof data !== 'object') {
+    return null;
+  }
+  if (data.ch !== CHANNEL || data.v !== PROTOCOL) {
+    return null;
+  }
+  if (typeof data.parentOrigin !== 'string' || data.parentOrigin === '') {
+    return null;
+  }
+  if (typeof data.channel !== 'string' || !/^[a-f0-9]{16,64}$/.test(data.channel)) {
+    return null;
+  }
+  return data;
+}
+export function init() {
+  const boot = readBoot();
+  if (!boot) {
+    return;
+  }
+  const root = document.documentElement;
+  if (root.dataset.vldBridge === 'on') {
+    return;
+  }
+  root.dataset.vldBridge = 'on';
+  const parentOrigin = boot.parentOrigin;
+  const fonts = boot.fonts && typeof boot.fonts === 'object' ? boot.fonts : {};
+  const radii = boot.radii && typeof boot.radii === 'object' ? boot.radii : {};
+  const palettes = boot.palettes && typeof boot.palettes === 'object' ? boot.palettes : {};
+  const shades = boot.shades && typeof boot.shades === 'object' ? boot.shades : {};
+  const inks = Array.isArray(boot.inks) && boot.inks.every(isHex) ? boot.inks : ['#050505', '#FFFFFF'];
+  let theme = boot.theme === 'dark' ? 'dark' : 'light';
+  let brand = isHex(boot.brand) ? boot.brand : '#5B12B0';
+  let accent = isHex(boot.accent) ? boot.accent : brand;
+  const bound = new Map();
+  SLOTS.forEach(function (slot) {
+    document.querySelectorAll(slot.selector).forEach(function (node) {
+      const key = node.dataset[slot.key];
+      if (typeof key === 'string' && key !== '' && !bound.has(key)) {
+        bound.set(key, { node: node, kind: slot.kind });
+      }
+    });
+  });
+  function post(type, payload) {
+    try {
+      window.parent.postMessage(
+        { v: PROTOCOL, ch: CHANNEL, n: boot.channel, id: nextId(), type: type, payload: payload },
+        parentOrigin
+      );
+    } catch (error) {
+    }
+  }
+  function fail(code, id) {
+    post('error', { id: typeof id === 'string' ? id : null, code: code });
+  }
+  function toggleEmpty(node, value) {
+    if (node.dataset.vldEmpty === 'hide') {
+      node.hidden = value === '';
+    }
+  }
+  function applyText(node, value) {
+    node.textContent = value;
+    toggleEmpty(node, value.trim());
+  }
+  function applyRich(node, value) {
+    const paragraphClass = node.dataset.vldParagraph || '';
+    while (node.firstChild) {
+      node.removeChild(node.firstChild);
+    }
+    value.replace(/\r\n?/g, '\n').split(/\n{2,}/).forEach(function (chunk) {
+      const text = chunk.trim();
+      if (text === '') {
+        return;
+      }
+      const paragraph = document.createElement('p');
+      if (paragraphClass !== '') {
+        paragraph.className = paragraphClass;
+      }
+      text.split('\n').forEach(function (line, index) {
+        if (index > 0) {
+          paragraph.appendChild(document.createElement('br'));
+        }
+        paragraph.appendChild(document.createTextNode(line));
+      });
+      node.appendChild(paragraph);
+    });
+    toggleEmpty(node, value.trim());
+  }
+  function applyHref(node, value) {
+    let href = '';
+    if (/^#[A-Za-z0-9_-]{0,64}$/.test(value)) {
+      href = value;
+    } else {
+      try {
+        const parsed = new URL(value);
+        if (SAFE_SCHEMES.indexOf(parsed.protocol) !== -1) {
+          href = parsed.href;
+        }
+      } catch (error) {
+        href = '';
+      }
+    }
+    if (href === '') {
+      node.removeAttribute('href');
+      return;
+    }
+    node.setAttribute('href', href);
+  }
+  function applyOp(op) {
+    if (!op || typeof op !== 'object') {
+      return 'BAD_VALUE';
+    }
+    if (typeof op.bind !== 'string' || typeof op.kind !== 'string' || !KINDS.has(op.kind)) {
+      return 'BAD_VALUE';
+    }
+    if (typeof op.value !== 'string') {
+      return 'BAD_VALUE';
+    }
+    const entry = bound.get(op.bind);
+    if (!entry) {
+      return 'UNKNOWN_BIND';
+    }
+    if (entry.kind !== op.kind) {
+      return 'BAD_VALUE';
+    }
+    const value = op.value.slice(0, MAX_VALUE);
+    if (entry.kind === 'attr:href') {
+      applyHref(entry.node, value);
+      return null;
+    }
+    if (entry.kind === 'attr:alt') {
+      entry.node.setAttribute('alt', value);
+      return null;
+    }
+    if (entry.node.dataset.vldKind === 'rich') {
+      applyRich(entry.node, value);
+      return null;
+    }
+    applyText(entry.node, value);
+    return null;
+  }
+  function paintBrand() {
+    const amounts = shades[theme] && typeof shades[theme] === 'object' ? shades[theme] : {};
+    const edge = typeof amounts.edge === 'number' ? amounts.edge : 0;
+    const wash = typeof amounts.wash === 'number' ? amounts.wash : 0;
+    root.style.setProperty('--brand', brand);
+    root.style.setProperty('--on-brand', inkOn(brand, inks));
+    root.style.setProperty('--brand-edge', shade(brand, edge));
+    root.style.setProperty('--brand-wash', shade(brand, wash));
+    root.style.setProperty('--accent', accent);
+    root.style.setProperty('--on-accent', inkOn(accent, inks));
+  }
+  function paintTheme() {
+    const palette = palettes[theme] && typeof palettes[theme] === 'object' ? palettes[theme] : null;
+    if (palette !== null) {
+      Object.keys(palette).forEach(function (key) {
+        if (/^[a-z][a-z-]{0,19}$/.test(key) && isHex(palette[key])) {
+          root.style.setProperty('--' + key, palette[key]);
+        }
+      });
+    }
+    root.dataset.theme = theme;
+    paintBrand();
+  }
+  function applyToken(key, value) {
+    if (typeof value !== 'string') {
+      return false;
+    }
+    if (key === 'color.brand' && isHex(value)) {
+      brand = value.toUpperCase();
+      paintBrand();
+      return true;
+    }
+    if (key === 'color.accent' && isHex(value)) {
+      accent = value.toUpperCase();
+      paintBrand();
+      return true;
+    }
+    if (key === 'font.head' && typeof fonts[value] === 'string') {
+      root.style.setProperty('--font-head', fonts[value]);
+      return true;
+    }
+    if (key === 'font.body' && typeof fonts[value] === 'string') {
+      root.style.setProperty('--font-body', fonts[value]);
+      return true;
+    }
+    if (key === 'radius' && Array.isArray(radii[value]) && radii[value].length === 2) {
+      root.style.setProperty('--radius', String(radii[value][0]));
+      root.style.setProperty('--radius-sm', String(radii[value][1]));
+      return true;
+    }
+    return false;
+  }
+  function handleHost(message) {
+    const payload = message.payload;
+    if (message.type === 'ping') {
+      post('pong', {});
+      return;
+    }
+    if (message.type === 'hello' || message.type === 'theme' || message.type === 'viewport') {
+      if (!payload || typeof payload !== 'object') {
+        return;
+      }
+      if (payload.theme === 'dark' || payload.theme === 'light') {
+        theme = payload.theme;
+        paintTheme();
+      }
+      if (typeof payload.viewport === 'string' && /^[a-z]{1,16}$/.test(payload.viewport)) {
+        root.dataset.vldViewport = payload.viewport;
+      }
+      return;
+    }
+    if (message.type === 'tokens') {
+      if (!payload || typeof payload !== 'object') {
+        fail('BAD_ENVELOPE', message.id);
+        return;
+      }
+      let applied = 0;
+      Object.keys(payload).forEach(function (key) {
+        if (applyToken(key, payload[key])) {
+          applied += 1;
+        }
+      });
+      post('applied', { id: message.id, ok: true, appliedOps: applied });
+      return;
+    }
+    if (message.type === 'patch') {
+      if (!payload || !Array.isArray(payload.ops)) {
+        fail('BAD_ENVELOPE', message.id);
+        return;
+      }
+      let applied = 0;
+      let firstError = null;
+      payload.ops.forEach(function (op) {
+        const code = applyOp(op);
+        if (code === null) {
+          applied += 1;
+        } else if (firstError === null) {
+          firstError = code;
+        }
+      });
+      if (firstError !== null) {
+        fail(firstError, message.id);
+        return;
+      }
+      post('applied', { id: message.id, ok: true, appliedOps: applied });
+    }
+  }
+  function onMessage(event) {
+    if (event.source !== window.parent) {
+      return;
+    }
+    if (event.origin !== parentOrigin) {
+      return;
+    }
+    const message = event.data;
+    if (!message || typeof message !== 'object') {
+      return;
+    }
+    if (message.ch !== CHANNEL || message.v !== PROTOCOL) {
+      return;
+    }
+    if (typeof message.type !== 'string' || !HOST_TYPES.has(message.type)) {
+      return;
+    }
+    if (message.n !== boot.channel) {
+      return;
+    }
+    handleHost(message);
+  }
+  function onClick(event) {
+    const target = event.target;
+    if (!target || typeof target.closest !== 'function') {
+      return;
+    }
+    if (target.closest('a[href]')) {
+      return;
+    }
+    const node = target.closest('[data-vld-bind]');
+    if (!node) {
+      return;
+    }
+    post('sectionClick', { bind: node.dataset.vldBind });
+  }
+  window.addEventListener('message', onMessage);
+  document.addEventListener('click', onClick);
+  post('ready', {
+    page: root.dataset.vldPage || '',
+    binds: bound.size,
+  });
+}
+init();
+export default { init };
+</script>
+</body>
+</html>

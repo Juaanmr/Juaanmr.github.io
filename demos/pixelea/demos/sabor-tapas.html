@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script src="../assets/demos/kit/js-on.js"></script>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabor Tapas Bar · Cocina española de toda la vida</title>
+<meta name="description" content="Tapas, raciones y vinos en el centro. Reserva tu mesa en Sabor Tapas Bar.">
+<link rel="stylesheet" href="../assets/demos/kit/kit.css">
+<link rel="stylesheet" href="../assets/demos/sabor-tapas/estilo.css">
+<link rel="icon" type="image/svg+xml" href="../assets/demos/sabor-tapas/favicon.svg">
+<link rel="stylesheet" href="../assets/demos/sabor-tapas/inline.css">
+<link rel="stylesheet" href="../assets/demos/kit/demo-bar.css">
+</head>
+<body data-pagina="demos/sabor-tapas" data-raiz="../">
+<div class="pxd-bar" role="note"><span class="pxd-bar__tag">Demo</span><span class="pxd-bar__text">Web de demostración de <strong>PIXELEA.</strong> · negocio ficticio, imágenes de Unsplash</span><a class="pxd-bar__link" href="../demos.html">Ver todas las demos</a><a class="pxd-bar__cta" href="../contacto.html">Quiero una así</a></div>
+<header class="nav" id="nav">
+<div class="nav-inner">
+<a href="#inicio" class="logo">Sabor</a>
+<nav class="nav-links" id="navLinks">
+<a href="#carta">Carta</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#reserva" class="btn btn-sm btn-primary">Reservar mesa</a>
+</nav>
+<button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+</div>
+</header>
+<section class="hero" id="inicio">
+<div class="container">
+<div class="ds-1">
+<span class="hero-badge reveal"><svg class="pxi pxi--wine" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-wine"></use></svg> Tapas &amp; raciones</span>
+<h1 class="reveal">El sabor de<br><span class="grad-text">siempre</span></h1>
+<p class="hero-sub reveal">Producto de mercado, recetas de la abuela y vinos con alma. Ven a picar, a compartir y a quedarte un rato más.</p>
+<div class="hero-cta reveal">
+<a href="#reserva" class="btn btn-primary btn-lg">Reservar mesa</a>
+<a href="#carta" class="btn btn-ghost btn-lg">Ver la carta</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="carta">
+<div class="container">
+<p class="kicker reveal">Nuestra carta</p>
+<h2 class="reveal">Para <span class="grad-text">compartir</span></h2>
+<div class="pricelist">
+<div class="price-row reveal"><span class="name">Croquetas caseras de jamón</span><span class="dots"></span><span class="val">9€</span><span class="desc">Cremosas por dentro, crujientes por fuera. Media docena.</span></div>
+<div class="price-row reveal"><span class="name">Pulpo a la brasa</span><span class="dots"></span><span class="val">16€</span><span class="desc">Con parmentier y pimentón de la Vera.</span></div>
+<div class="price-row reveal"><span class="name">Tortilla de patata trufada</span><span class="dots"></span><span class="val">7€</span><span class="desc">Jugosa, poco cuajada, como debe ser.</span></div>
+<div class="price-row reveal"><span class="name">Tabla de ibéricos</span><span class="dots"></span><span class="val">18€</span><span class="desc">Jamón, lomo y chorizo de bellota con pan de cristal.</span></div>
+<div class="price-row reveal"><span class="name">Tarta de queso al horno</span><span class="dots"></span><span class="val">6€</span><span class="desc">Cremosa, con un toque de la casa.</span></div>
+</div>
+</div>
+</section>
+<section class="section section-soft" id="nosotros">
+<div class="container">
+<p class="kicker reveal">La casa</p>
+<h2 class="reveal">Cocina con <span class="grad-text">cariño</span></h2>
+<div class="gallery">
+<figure class="reveal"><img src="../assets/demos/kit/img/restaurante.jpg" alt="Sala" loading="lazy"><figcaption>Nuestra sala</figcaption></figure>
+<figure class="reveal"><img src="../assets/demos/kit/img/cafeteria.jpg" alt="Barra" loading="lazy"><figcaption>La barra</figcaption></figure>
+<figure class="reveal"><img src="../assets/demos/kit/img/panaderia.jpg" alt="Pan" loading="lazy"><figcaption>Pan del día</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="section" id="reserva">
+<div class="container">
+<div class="contact-wrap">
+<div class="reveal">
+<p class="kicker">Reserva</p>
+<h2>Te guardamos<br><span class="grad-text">la mesa</span></h2>
+<p class="ds-2">Dinos día, hora y cuántos sois. Te confirmamos enseguida.</p>
+<ul class="contact-points">
+<li><svg class="pxi pxi--clock" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-clock"></use></svg> Mar – Dom · 13:00–16:00 y 20:00–23:30</li>
+<li><svg class="pxi pxi--map-pin" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-map-pin"></use></svg> Plaza Mayor 3, Centro</li>
+<li><svg class="pxi pxi--phone" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-phone"></use></svg> <a href="sabor-tapas.html#formulario" data-demo-link class="ds-3">+34 600 100 104</a></li>
+</ul>
+</div>
+<form class="form reveal" id="formulario" method="dialog" action="#" data-demo-form novalidate>
+<div class="form-row">
+<div class="field"><label for="nombre">Nombre *</label><input id="nombre" name="nombre" required maxlength="120" placeholder="Tu nombre"></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required maxlength="200" placeholder="tu@email.com"></div>
+</div>
+<div class="form-row">
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" maxlength="30" placeholder="600 000 000"></div>
+<div class="field"><label for="asunto">Nº de personas</label><input id="asunto" name="asunto" maxlength="120" placeholder="P. ej. 4 personas"></div>
+</div>
+<div class="field"><label for="mensaje">Día, hora y peticiones</label><textarea id="mensaje" name="mensaje" rows="3" maxlength="3000" placeholder="P. ej. sábado a las 21:00, mesa en terraza"></textarea></div>
+<label class="check"><input type="checkbox" name="rgpd" required><span>Acepto la <a href="sabor-tapas/privacidad.html" target="_blank">política de privacidad</a>. *</span></label>
+<button class="btn btn-primary btn-lg btn-block" id="btnEnviar" type="submit">Reservar mesa <svg class="pxi pxi--wine" aria-hidden="true" focusable="false"><use href="../assets/demos/kit/icons.svg#i-wine"></use></svg></button>
+<p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+<footer class="footer">
+<div class="container footer-grid">
+<div><a href="#inicio" class="logo">Sabor</a><p>Tapas bar de barrio. Buen producto, raciones generosas y mejor ambiente.</p></div>
+<div><h4>Horario</h4><p>Mar–Dom<br>13–16h / 20–23:30h</p></div>
+<div><h4>Contacto</h4><a href="sabor-tapas.html#formulario" data-demo-link>+34 600 100 104</a><a href="sabor-tapas/aviso-legal.html">Aviso legal</a><a href="sabor-tapas/privacidad.html">Privacidad</a><a href="sabor-tapas/cookies.html">Cookies</a></div>
+</div>
+<div class="footer-bottom">© 2026 Sabor Tapas Bar · Demo de diseño</div>
+</footer>
+<script src="../assets/demos/kit/kit.js"></script>
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+</body>
+</html>

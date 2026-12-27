@@ -1,0 +1,1939 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(){var d=document.documentElement,c=null,r;
+d.setAttribute('data-js','1');
+try{c=localStorage.getItem('pixelea_theme');if(c===null&&(c=localStorage.getItem('valido_theme'))!==null){localStorage.removeItem('valido_theme');if(c==='light'||c==='dark')localStorage.setItem('pixelea_theme',c)}}catch(e){}
+if(c!=='light'&&c!=='dark')c='system';
+r=c==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):c;
+d.setAttribute('data-theme-choice',c);d.setAttribute('data-theme',r)}();
+</script>
+<meta name="color-scheme" content="light dark">
+<title>Catálogo · Panel · PIXELEA.</title>
+<meta name="referrer" content="same-origin">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
+<link rel="stylesheet" href="../../assets/css/app.css">
+<link rel="stylesheet" href="../../assets/css/admin-table.css">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head>
+<body data-pagina="admin/merch/productos" data-raiz="../../" class="a-body">
+<a class="v-skip" href="#contenido">Saltar al contenido</a>
+<svg class="u-sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.25M12 18.75V21M3 12h2.25M18.75 12H21M5.64 5.64l1.6 1.6M16.76 16.76l1.6 1.6M18.36 5.64l-1.6 1.6M7.24 16.76l-1.6 1.6"/></symbol>
+<symbol id="i-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.6 8.6 0 1 0 20.5 14.6Z"/></symbol>
+<symbol id="i-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="4" width="18.5" height="13" rx="2"/><path d="M8.25 20.5h7.5M12 17v3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.25h17M3.5 12h17M3.5 16.75h17"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 6.25l11.5 11.5M17.75 6.25 6.25 17.75"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12h16.5M14 5.75 20.25 12 14 18.25"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 12H3.75M10 5.75 3.75 12l6.25 6.25"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 17.5 6.5M8.75 6.5h8.75v8.75"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 9 12 15.75 18.75 9"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 15 12 8.25 18.75 15"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.25 15.75 12 9 18.75"/></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.25 8.25 12 15 18.75"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3.75h6.75v6.75M20.25 3.75 11.5 12.5"/><path d="M17.25 14v4.75a1.5 1.5 0 0 1-1.5 1.5h-10a1.5 1.5 0 0 1-1.5-1.5v-10a1.5 1.5 0 0 1 1.5-1.5h4.75"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9.5 17.5 20 7"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M8 12.25 10.9 15.15 16.2 9.85"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.4v5.4M12 16.3h.01"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 16.6v-5.4M12 7.7h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 6.9V12l3.4 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="6.75"/><path d="M15.55 15.55 20.5 20.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.25"/><path d="M3 9.25h18M6.4 6.9h.01M9.1 6.9h.01"/></symbol>
+<symbol id="i-builder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.75" width="8" height="7.5" rx="1.5"/><rect x="14" y="3.75" width="6.5" height="7.5" rx="1.5"/><rect x="3.5" y="13.75" width="17" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.65 4.25h6.7l4.4 4.4v6.7l-4.4 4.4h-6.7l-4.4-4.4v-6.7z"/><path d="M8.5 12.2 10.9 14.6 15.5 10"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9.6" r="5.4"/><circle cx="15" cy="9.6" r="5.4"/><circle cx="12" cy="14.9" r="5.4"/></symbol>
+<symbol id="i-merch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-design" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18c6.2 0 7.8-12 14-12"/><rect x="2.75" y="16.25" width="3.5" height="3.5" rx="1"/><rect x="17.75" y="4.25" width="3.5" height="3.5" rx="1"/></symbol>
+<symbol id="i-development" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-security" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.75 11V6.25a3 3 0 0 0-3-3H6.25a3 3 0 0 0-3 3v11.5a3 3 0 0 0 3 3H11"/><circle cx="16.25" cy="16.25" r="3.5"/><path d="M18.72 18.72 21 21"/></symbol>
+<symbol id="i-validation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.75 14.5 11 16.75 15.5 12.25"/></symbol>
+<symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.25" width="18" height="13.5" rx="2.25"/><path d="M3.9 7.4 12 13.1l8.1-5.7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.1 4.5H6A1.75 1.75 0 0 0 4.25 6.4C4.7 13.9 10.1 19.3 17.6 19.75A1.75 1.75 0 0 0 19.5 18v-3.1l-4.1-1.2-1.7 2.1a13.3 13.3 0 0 1-4.5-4.5l2.1-1.7z"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M7.9 10.6v6.2M7.9 7.6v.01M11.9 16.8v-6.2M11.9 13.35a2.6 2.6 0 0 1 5.2 0v3.45"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.1"/><path d="M16.65 7.35h.01"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.75"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.75"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.75"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.25" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.75" cy="8.25" r="3.5"/><path d="M3 20.25a6.75 6.75 0 0 1 13.5 0"/><path d="M16.25 5.35a3.5 3.5 0 0 1 0 5.8"/><path d="M17.75 14.6a6.75 6.75 0 0 1 3.25 5.65"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.75H6.75A1.75 1.75 0 0 0 5 6.5v12.25a1.75 1.75 0 0 0 1.75 1.75h10.5A1.75 1.75 0 0 0 19 18.75V6.5a1.75 1.75 0 0 0-1.75-1.75H15"/><rect x="9" y="2.75" width="6" height="4" rx="1.5"/><path d="M8.75 11.75h6.5M8.75 15.5h4"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.75H5.5A1.75 1.75 0 0 0 3.75 5.5v6.1c0 .47.19.91.51 1.24l7.4 7.4a1.75 1.75 0 0 0 2.48 0l6.1-6.1a1.75 1.75 0 0 0 0-2.48l-7.4-7.4a1.75 1.75 0 0 0-1.24-.51z"/><path d="M7.75 7.75h.01"/></symbol>
+<symbol id="i-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.25"/><path d="M3.5 9.25h17M10 9.25V20"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.25 20.25h8.25"/><path d="M16.4 4.6a1.98 1.98 0 0 1 2.8 2.8L8.6 18l-3.85 1.05L5.8 15.2z"/></symbol>
+<symbol id="i-favicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.25"/><path d="M3.5 9h17M6.5 6.75h.01"/><rect x="9.25" y="12" width="5.5" height="5.5" rx="1.5"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.25 3.5H6.75A1.75 1.75 0 0 0 5 5.25v13.5A1.75 1.75 0 0 0 6.75 20.5h10.5A1.75 1.75 0 0 0 19 18.75V9.25z"/><path d="M13.25 3.5v5.75H19"/><path d="M8.5 12.75h7M8.5 16.25h4.25"/></symbol>
+<symbol id="i-newsletter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12V6.75A1.75 1.75 0 0 0 18.75 5H5.25A1.75 1.75 0 0 0 3.5 6.75v10.5A1.75 1.75 0 0 0 5.25 19h6.5"/><path d="M3.75 7 12 12.75 20.25 7"/><path d="M14.5 18h6.25M18 15.25 20.75 18 18 20.75"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h7.75M17 7.5H20M4 16.5h2.75M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.25" cy="16.5" r="2.25"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 1 0 2.42-5.83"/><path d="M3.75 7.5V12H8.25"/><path d="M12 8v4l3 1.75"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.75v12M7.5 11.25 12 15.75l4.5-4.5"/><path d="M4.5 19.75h15"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="M3 16.5l5-5 4.5 4.5 3-3 5.5 5.5"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M3.25 12h17.5"/><path d="M12 3.25a13 13 0 0 1 0 17.5 13 13 0 0 1 0-17.5Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.75l2.25 2.25h8a1.5 1.5 0 0 1 1.5 1.5v9.75a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5Z"/><path d="M3 10.25h18"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H11l9.5 9.5-7.5 7.5L3.5 11Z"/><circle cx="7.75" cy="7.75" r="1.25"/></symbol>
+</svg>
+<div class="l-admin">
+<div class="l-admin__side">
+<a class="a-brand" href="../../index.html">
+<span class="u-visually-hidden">PIXELEA. Ir al sitio público</span>
+<span class="a-brand__text" aria-hidden="true">PIXELEA</span>
+<span class="a-brand__dot" aria-hidden="true"></span>
+<span class="a-brand__tag" aria-hidden="true">panel</span>
+</a>
+<nav class="a-nav" aria-label="Secciones del panel">
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g0">Panel</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g0">
+<li>
+<a class="a-nav__link"
+href="../index.html"
+data-section="dashboard">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg>
+<span class="a-nav__text">Resumen</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g1">Entrada</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g1">
+<li>
+<a class="a-nav__link"
+href="../leads.html"
+data-section="leads">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-email"></use></svg>
+<span class="a-nav__text">Contactos</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../solicitudes.html"
+data-section="project_requests">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-form"></use></svg>
+<span class="a-nav__text">Solicitudes de proyecto</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../diagnosticos.html"
+data-section="diagnoses">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+<span class="a-nav__text">Diagnósticos web</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../presupuestos.html"
+data-section="quotes">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-quote"></use></svg>
+<span class="a-nav__text">Presupuestos</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g2">Clientes y facturación</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g2">
+<li>
+<a class="a-nav__link"
+href="../clientes.html"
+data-section="customers">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-users"></use></svg>
+<span class="a-nav__text">Clientes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="invoices">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-invoice"></use></svg>
+<span class="a-nav__text">Facturación</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="reports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-validation"></use></svg>
+<span class="a-nav__text">Informes</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g3">Verified</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g3">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="validations">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-verified"></use></svg>
+<span class="a-nav__text">Validaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="badges">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-domain"></use></svg>
+<span class="a-nav__text">Sellos y dominios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g4">Builder</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g4">
+<li>
+<a class="a-nav__link"
+href="../builder/plantillas.html"
+data-section="builder_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../builder/borradores.html"
+data-section="drafts">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg>
+<span class="a-nav__text">Borradores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="generator">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-builder"></use></svg>
+<span class="a-nav__text">Generar web</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g5">Brand Studio</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g5">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_kits">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-brand"></use></svg>
+<span class="a-nav__text">Brand Kits</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../marca/plantillas-de-asset.html"
+data-section="asset_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas de asset</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="assets">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg>
+<span class="a-nav__text">Assets y packs</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_icons">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-favicon"></use></svg>
+<span class="a-nav__text">Iconos y favicons</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g6">Merchandising</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g6">
+<li>
+<a class="a-nav__link"
+href="productos.html"
+aria-current="page" data-section="products">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-merch"></use></svg>
+<span class="a-nav__text">Catálogo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="zonas-de-marcaje.html"
+data-section="variants">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>
+<span class="a-nav__text">Variantes y zonas</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g7">Contenido</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g7">
+<li>
+<a class="a-nav__link"
+href="../content/servicios.html"
+data-section="pages">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
+<span class="a-nav__text">Páginas y servicios</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="stories">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-design"></use></svg>
+<span class="a-nav__text">Casos y blog</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="media">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+<span class="a-nav__text">Medios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-rail-g8">Sistema</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-rail-g8">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="mail">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-newsletter"></use></svg>
+<span class="a-nav__text">Correo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="system_health">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check-circle"></use></svg>
+<span class="a-nav__text">Salud del sistema</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="jobs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+<span class="a-nav__text">Trabajos de la cola</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="logs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+<span class="a-nav__text">Registro de errores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="exports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+<span class="a-nav__text">Exportaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="users">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg>
+<span class="a-nav__text">Usuarios y roles</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="settings">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-settings"></use></svg>
+<span class="a-nav__text">Ajustes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="audit">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>
+<span class="a-nav__text">Registro de auditoría</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+<div class="l-admin__body">
+<header class="a-top">
+<button type="button" class="btn btn--icon btn--ghost a-top__burger" hidden
+data-admin-drawer-open aria-expanded="false" aria-controls="a-drawer"
+aria-label="Abrir el menú del panel">
+<svg class="v-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+</button>
+<p class="a-top__where">
+<span class="a-top__root">Panel</span>
+<span class="a-top__sep" aria-hidden="true">/</span>
+<span class="a-top__now">Catálogo</span>
+</p>
+<div class="a-top__tools">
+<div class="theme a-top__theme" data-theme-group role="radiogroup" aria-label="Tema de la interfaz">
+<button type="button" class="theme__opt" role="radio"
+data-theme-opt="light"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-light"></use></svg>
+<span class="u-visually-hidden">Tema claro</span>
+</button>
+<button type="button" class="theme__opt" role="radio"
+data-theme-opt="dark"
+aria-checked="false"
+tabindex="-1">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-dark"></use></svg>
+<span class="u-visually-hidden">Tema oscuro</span>
+</button>
+<button type="button" class="theme__opt" role="radio"
+data-theme-opt="system"
+aria-checked="true"
+tabindex="0">
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-system"></use></svg>
+<span class="u-visually-hidden">Seguir al sistema</span>
+</button>
+</div>
+<p class="u-visually-hidden" role="status" data-theme-status></p>
+<div class="a-who">
+<span class="a-who__disc" aria-hidden="true">A&lt;</span>
+<span class="a-who__text">
+<span class="a-who__name">Administración &lt;demo@pixelea.example&gt;</span>
+</span>
+</div>
+<form class="a-top__out" method="post" action="sale">
+<input type="hidden" name="_token" value="demo">
+<button type="submit" class="btn btn--sm btn--ghost">Cerrar sesión</button>
+</form>
+</div>
+</header>
+<main class="l-admin__main" id="contenido" tabindex="-1">
+<header class="stack stack--sm">
+<p class="label label--accent">
+<span class="label__dot" aria-hidden="true"></span>
+Merchandising
+</p>
+<h1 class="pagehead__title">Catálogo<span class="dot">.</span></h1>
+<p class="muted measure">
+Aquí se da de alta lo que se puede pedir. Los precios son orientativos y
+se cierran en el presupuesto: no hay pago en la web. Un producto no se
+borra nunca —hay presupuestos que lo citan—: se retira o se descataloga.
+</p>
+<p>
+<a class="btn btn--primary btn--sm" href="#" data-fuera>
+Nuevo producto
+</a>
+</p>
+</header>
+<div class="alist"
+id="products-region"
+data-admin-list
+data-modules="admin-list"
+data-list-id="products">
+<form class="alist__filters"
+method="get"
+action="productos.html"
+role="search"
+data-list-filters
+aria-labelledby="products-filtros-titulo">
+<h2 class="u-visually-hidden" id="products-filtros-titulo">Filtrar el listado</h2>
+<div class="alist__filters-grid">
+<div class="field alist__filter alist__filter--search">
+<label for="products-q">Buscar</label>
+<input type="search"
+id="products-q"
+name="q"
+value=""
+maxlength="120"
+autocomplete="off"
+spellcheck="false"
+aria-describedby="products-q-ayuda"
+>
+<p class="field__hint" id="products-q-ayuda">Busca en la referencia, el nombre y el resumen.</p>
+</div>
+<fieldset class="alist__filter alist__filter--set"
+data-list-set="estado">
+<legend>Estado</legend>
+<div class="alist__checks">
+<label class="check">
+<input type="checkbox"
+name="estado[]"
+value="draft"
+data-list-set-item
+>
+<span class="check__text">Borrador</span>
+</label>
+<label class="check">
+<input type="checkbox"
+name="estado[]"
+value="active"
+data-list-set-item
+>
+<span class="check__text">Publicado</span>
+</label>
+<label class="check">
+<input type="checkbox"
+name="estado[]"
+value="discontinued"
+data-list-set-item
+>
+<span class="check__text">Descatalogado</span>
+</label>
+</div>
+</fieldset>
+<div class="field alist__filter">
+<label for="products-f-destacado">Destacado</label>
+<select id="products-f-destacado" name="destacado">
+<option value="">Cualquiera</option>
+</select>
+</div>
+<div class="field alist__filter">
+<label for="products-f-categoria">Categoría</label>
+<select id="products-f-categoria" name="categoria">
+<option value="">Cualquiera</option>
+<option value="1">Textil</option>
+<option value="2">Oficina</option>
+<option value="3">Bebida</option>
+<option value="4">Tecnología</option>
+<option value="5">Eventos</option>
+</select>
+</div>
+<div class="field alist__filter alist__filter--per">
+<label for="products-por">Por página</label>
+<select id="products-por" name="por">
+<option value="25" selected>25</option>
+<option value="50">50</option>
+<option value="100">100</option>
+</select>
+</div>
+</div>
+<div class="alist__filters-actions cluster">
+<button type="submit" class="btn btn--sm btn--primary">Aplicar</button>
+</div>
+</form>
+<p class="alist__status micro muted" aria-live="polite">De 1 a 25 de 32 productos.</p>
+<div class="alist__table-wrap"
+>
+<table class="alist__table" role="table">
+<caption class="alist__caption" id="products-caption">Productos de merchandising, con su categoría, estado y precio orientativo</caption>
+<thead role="rowgroup">
+<tr role="row">
+<th scope="col"
+role="columnheader"
+aria-sort="none"
+>
+<a class="alist__sort" href="productos.html?dir=desc&amp;orden=nombre" data-list-sort>
+<span>Producto</span>
+<span class="u-visually-hidden">(activar para ordenar por esta columna)</span>
+</a>
+</th>
+<th scope="col"
+role="columnheader"
+>
+Referencia                </th>
+<th scope="col"
+role="columnheader"
+>
+Categoría                </th>
+<th scope="col"
+role="columnheader"
+aria-sort="none"
+>
+<a class="alist__sort" href="productos.html?dir=desc&amp;orden=estado" data-list-sort>
+<span>Estado</span>
+<span class="u-visually-hidden">(activar para ordenar por esta columna)</span>
+</a>
+</th>
+<th scope="col"
+role="columnheader"
+aria-sort="none"
+class="alist__cell-num"
+>
+<a class="alist__sort" href="productos.html?dir=desc&amp;orden=precio" data-list-sort>
+<span>Orientativo</span>
+<span class="u-visually-hidden">(activar para ordenar por esta columna)</span>
+</a>
+</th>
+<th scope="col"
+role="columnheader"
+class="alist__cell-num"
+>
+Mínimo                </th>
+<th scope="col"
+role="columnheader"
+aria-sort="descending"
+>
+<a class="alist__sort" href="productos.html?dir=asc&amp;orden=actualizado" data-list-sort>
+<span>Actualizado</span>
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg>
+<span class="u-visually-hidden">(ordenado de mayor a menor; activar para invertir)</span>
+</a>
+</th>
+</tr>
+</thead>
+<tbody role="rowgroup" id="products-cuerpo">
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Tarjetas de visita</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-10                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+250                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Pegatinas</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-09                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+250                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Llavero</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-08                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+100                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Mochila</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-07                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Paraguas</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-06                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+50                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Bolsa tote</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-05                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+50                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Acreditación</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-04                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+100                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Pulsera</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-03                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+200                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Pin de solapa</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-02                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+100                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Lanyard</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-EVE-01                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Eventos                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+100                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Alfombrilla de escritorio</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-TEC-05                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Tecnología                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Alfombrilla de ratón</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-TEC-04                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Tecnología                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+50                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Cargador inalámbrico</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-TEC-03                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Tecnología                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Batería externa</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-TEC-02                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Tecnología                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Memoria USB</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-TEC-01                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Tecnología                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Botella deportiva</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-BEB-05                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Bebida                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+50                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Vaso térmico de viaje</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-BEB-04                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Bebida                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Taza</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-BEB-03                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Bebida                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+36                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Termo</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-BEB-02                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Bebida                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Botella térmica</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-BEB-01                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Bebida                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Estuche</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-OFI-08                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Oficina                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+50                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Portadocumentos A4</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-OFI-07                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Oficina                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Carpeta</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-OFI-06                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Oficina                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+50                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Organizador de escritorio</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-OFI-05                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Oficina                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+25                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+<tr role="row">
+<th scope="row"
+role="rowheader"
+data-label="Producto"
+class="alist__cell-primary"
+>
+<a href="#" data-fuera>Calendario de sobremesa</a>
+</th>
+<td role="cell"
+data-label="Referencia"
+class="mono"
+>
+PXL-OFI-04                </td>
+<td role="cell"
+data-label="Categoría"
+>
+Oficina                </td>
+<td role="cell"
+data-label="Estado"
+class="alist__tone--ok"
+>
+Publicado                </td>
+<td role="cell"
+data-label="Orientativo"
+class="alist__cell-num mono"
+>
+A confirmar                </td>
+<td role="cell"
+data-label="Mínimo"
+class="alist__cell-num"
+>
+100                </td>
+<td role="cell"
+data-label="Actualizado"
+class="mono"
+>
+1 oct 2026                </td>
+</tr>
+</tbody>
+</table>
+</div>
+<nav class="alist__pagination" aria-label="Paginación del listado">
+<p class="alist__pagination-count micro muted">
+1–25        de 32        productos    </p>
+<ul class="pagination alist__pagination-list u-list-plain">
+<li><span aria-current="page">Página 1</span></li>
+<li>
+<a href="productos.html?pagina=2">
+<span class="u-visually-hidden">Página </span>2            </a>
+</li>
+<li>
+<a rel="next" href="productos.html?pagina=2">
+<span aria-hidden="true">Siguiente</span>
+<span class="u-visually-hidden">Página siguiente</span>
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-chevron-right"></use></svg>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</main>
+</div>
+</div>
+<dialog class="a-drawer" id="a-drawer" aria-label="Menú del panel" data-admin-drawer>
+<div class="a-drawer__panel">
+<div class="a-drawer__head">
+<span class="a-brand a-brand--drawer" aria-hidden="true">
+<span class="a-brand__text">PIXELEA</span>
+<span class="a-brand__dot"></span>
+<span class="a-brand__tag">panel</span>
+</span>
+<button type="button" class="btn btn--icon btn--ghost" data-admin-drawer-close aria-label="Cerrar el menú">
+<svg class="v-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+</button>
+</div>
+<div class="a-drawer__body">
+<nav class="a-nav a-nav--drawer" aria-label="Secciones del panel (menú)">
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g0">Panel</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g0">
+<li>
+<a class="a-nav__link"
+href="../index.html"
+data-section="dashboard">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg>
+<span class="a-nav__text">Resumen</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g1">Entrada</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g1">
+<li>
+<a class="a-nav__link"
+href="../leads.html"
+data-section="leads">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-email"></use></svg>
+<span class="a-nav__text">Contactos</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../solicitudes.html"
+data-section="project_requests">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-form"></use></svg>
+<span class="a-nav__text">Solicitudes de proyecto</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../diagnosticos.html"
+data-section="diagnoses">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+<span class="a-nav__text">Diagnósticos web</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../presupuestos.html"
+data-section="quotes">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-quote"></use></svg>
+<span class="a-nav__text">Presupuestos</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g2">Clientes y facturación</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g2">
+<li>
+<a class="a-nav__link"
+href="../clientes.html"
+data-section="customers">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-users"></use></svg>
+<span class="a-nav__text">Clientes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="invoices">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-invoice"></use></svg>
+<span class="a-nav__text">Facturación</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="reports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-validation"></use></svg>
+<span class="a-nav__text">Informes</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g3">Verified</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g3">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="validations">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-verified"></use></svg>
+<span class="a-nav__text">Validaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="badges">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-domain"></use></svg>
+<span class="a-nav__text">Sellos y dominios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g4">Builder</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g4">
+<li>
+<a class="a-nav__link"
+href="../builder/plantillas.html"
+data-section="builder_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../builder/borradores.html"
+data-section="drafts">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg>
+<span class="a-nav__text">Borradores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="generator">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-builder"></use></svg>
+<span class="a-nav__text">Generar web</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g5">Brand Studio</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g5">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_kits">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-brand"></use></svg>
+<span class="a-nav__text">Brand Kits</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="../marca/plantillas-de-asset.html"
+data-section="asset_templates">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-template"></use></svg>
+<span class="a-nav__text">Plantillas de asset</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="assets">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg>
+<span class="a-nav__text">Assets y packs</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="brand_icons">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-favicon"></use></svg>
+<span class="a-nav__text">Iconos y favicons</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g6">Merchandising</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g6">
+<li>
+<a class="a-nav__link"
+href="productos.html"
+aria-current="page" data-section="products">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-merch"></use></svg>
+<span class="a-nav__text">Catálogo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="zonas-de-marcaje.html"
+data-section="variants">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>
+<span class="a-nav__text">Variantes y zonas</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g7">Contenido</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g7">
+<li>
+<a class="a-nav__link"
+href="../content/servicios.html"
+data-section="pages">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
+<span class="a-nav__text">Páginas y servicios</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="stories">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-design"></use></svg>
+<span class="a-nav__text">Casos y blog</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="media">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+<span class="a-nav__text">Medios</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="a-nav__group">
+<p class="a-nav__title" id="a-nav-drawer-g8">Sistema</p>
+<ul class="a-nav__list" aria-labelledby="a-nav-drawer-g8">
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="mail">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-newsletter"></use></svg>
+<span class="a-nav__text">Correo</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="system_health">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-check-circle"></use></svg>
+<span class="a-nav__text">Salud del sistema</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="jobs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+<span class="a-nav__text">Trabajos de la cola</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="logs">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
+<span class="a-nav__text">Registro de errores</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="exports">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+<span class="a-nav__text">Exportaciones</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="users">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-user"></use></svg>
+<span class="a-nav__text">Usuarios y roles</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="settings">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-settings"></use></svg>
+<span class="a-nav__text">Ajustes</span>
+</a>
+</li>
+<li>
+<a class="a-nav__link"
+href="#" data-fuera
+data-section="audit">
+<span class="a-nav__mark" aria-hidden="true"></span>
+<svg class="v-icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>
+<span class="a-nav__text">Registro de auditoría</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+<div class="a-drawer__foot">
+<a class="a-drawer__out" href="../../index.html">
+Ir al sitio público
+<svg class="v-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+</a>
+</div>
+</div>
+</dialog>
+<script src="../../../motor.js"></script>
+<script src="../../datos.js"></script>
+<script src="../../servidor.js"></script>
+<script type="module" src="../../assets/js/app.js"></script>
+<script type="module" src="../../assets/js/modules/admin-nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* Garaje Centeno — taller mecánico: industrial, naranja sobre acero */
+:root{
+  --bg:#101317; --bg-soft:#161a20; --panel:#1a1f27; --line:rgba(255,255,255,.10);
+  --txt:#eef2f7; --txt-dim:#9aa6b4;
+  --c1:#ff6a00; --c2:#ffb020;
+  --font-head:'Space Grotesk',system-ui,sans-serif; --btn-radius:3px; --radius:8px;
+}
+.logo{font-weight:700;font-style:italic;text-transform:uppercase;letter-spacing:-.5px;}
+.hero{background:linear-gradient(100deg,rgba(16,19,23,.96) 42%,rgba(16,19,23,.5)),url('../kit/img/taller.jpg') center/cover;border-bottom:4px solid var(--c1);}
+.hero h1{text-transform:uppercase;font-style:italic;letter-spacing:-1px;}
+.btn-primary{background:var(--c1);color:#1a0e00;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%);}
+.btn-primary:hover{background:#ff8526;}
+.card{border-left:3px solid var(--c1);}
+.stripe{background:var(--c1);color:#1a0e00;text-align:center;font-family:var(--font-head);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.82rem;padding:12px;}
+.price-row .val{color:var(--c2);}

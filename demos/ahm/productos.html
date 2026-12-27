@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de productos de repostería de AHM: galletas, cookies, chocolate, Oreo, bollería y opciones sin azúcar o sin gluten.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#4E3120">
+    <title>Productos · AHM - Distribución de Repostería</title>
+
+    <!-- Favicon (cámbialo en assets/icons/) -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-pagina="productos" data-raiz="">
+<!-- Barra superior fina con datos de contacto -->
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__contact">
+            <a href="tel:+34967000000">📞 967 00 00 00</a>
+            <span class="topbar__sep">•</span>
+            <a href="mailto:hola@ejemplo.com">✉️ hola@ejemplo.com</a>
+        </div>
+        <div class="topbar__zone">🚚 Reparto en Albacete y alrededores</div>
+    </div>
+</div>
+
+<header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+        <!-- LOGO (cambia la imagen en assets/img/logo/logo-ahm.webp) -->
+        <a href="index.html" class="navbar__brand" aria-label="AHM - Distribución de Repostería">
+            <img src="assets/img/logo/logo-ahm.webp" alt="AHM - Distribución de Repostería"
+                 class="navbar__logo" data-fallback="logo">
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <!-- Enlaces -->
+        <nav class="navbar__menu" id="navMenu">
+            <ul class="navbar__links">
+                <li><a href="index.html"     class="">Inicio</a></li>
+                <li><a href="productos.html" class="is-active">Productos</a></li>
+                <li><a href="marcas.html"    class="">Marcas</a></li>
+                <li><a href="solicitud.html" class="">
+                    Solicitar productos                </a></li>
+                <li><a href="contacto.html"  class="">Contacto</a></li>
+            </ul>
+            <!-- Selector de idioma -->
+            <div class="lang-switch" aria-label="Idioma / Language">
+                                    <a href="productos.html" hreflang="es"
+                       class="is-active">ES</a>
+                                    <a href="en/productos.html" hreflang="en"
+                       class="">EN</a>
+                            </div>
+            <a href="tel:+34967000000" class="btn btn-primary navbar__phone">
+                📞 967 00 00 00            </a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<!-- Cabecera de la página -->
+<section class="page-hero">
+    <div class="container">
+        <h1>Nuestros productos</h1>
+        <p>Descubre nuestra selección de productos de repostería para tu negocio.</p>
+        <a href="catalogo-ahm.pdf" target="_blank" rel="noopener" class="btn btn-gold btn-sm" style="margin-top:4px">
+            ⬇️ Descargar catálogo en PDF        </a>
+        <div class="breadcrumb"><a href="index.html">Inicio</a> / Productos</div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <!-- Buscador + filtros del catálogo -->
+        <div class="catalog-tools reveal">
+            <!-- Buscador por nombre -->
+            <div class="search-box">
+                <span class="search-box__ico" aria-hidden="true">🔍</span>
+                <input type="search" id="searchProductos" class="search-box__input"
+                       placeholder="Buscar producto… (ej: galletas, oreo, chocolate)"
+                       aria-label="Buscar producto" autocomplete="off">
+                <button type="button" class="search-box__clear" id="searchClear" aria-label="Borrar búsqueda" hidden>&times;</button>
+            </div>
+
+            <!-- Filtros por categoría -->
+            <div class="filters" id="filtrosCategoria">
+                <button class="filter-btn is-active" data-filter="todos">Todos</button>
+                                    <button class="filter-btn" data-filter="galletas">
+                        Galletas                    </button>
+                                    <button class="filter-btn" data-filter="cookies">
+                        Cookies                    </button>
+                                    <button class="filter-btn" data-filter="chocolate">
+                        Chocolate                    </button>
+                                    <button class="filter-btn" data-filter="oreo">
+                        Oreo                    </button>
+                                    <button class="filter-btn" data-filter="bolleria">
+                        Bollería                    </button>
+                                    <button class="filter-btn" data-filter="sin-azucar">
+                        Sin azúcar                    </button>
+                                    <button class="filter-btn" data-filter="sin-gluten">
+                        Sin gluten                    </button>
+                                    <button class="filter-btn" data-filter="otros">
+                        Otros                    </button>
+                            </div>
+
+            <!-- Filtros por alérgenos / dieta (se combinan entre sí) -->
+            <div class="filters filters--alergenos" id="filtrosAlergenos">
+                <span class="filters__label">Filtrar por dieta:</span>
+                <button type="button" class="chip-toggle" data-alergeno="sin-azucar" aria-pressed="false">🍬 Sin azúcar</button>
+                <button type="button" class="chip-toggle" data-alergeno="sin-gluten" aria-pressed="false">🌾 Sin gluten</button>
+            </div>
+        </div>
+
+                    <div class="products__grid" data-d="catalogo">
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="galletas"
+                             data-busqueda="galletas con chips deliciosas galletas con chips de chocolate. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/galletas-con-chips.webp" alt="Galletas con Chips">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--mas-vendido">Más vendido</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Galletas con Chips</h3>
+                            <p class="product-card__desc">Deliciosas galletas con chips de chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=1">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Galletas con Chips"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="1"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABGalletas%20con%20Chips%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="cookies"
+                             data-busqueda="cookies clásicas cookies tradicionales con auténtico sabor a chocolate. cookies"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/cookies/cookies-clasicas.webp" alt="Cookies Clásicas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Cookies</span>
+                            <h3 class="product-card__title">Cookies Clásicas</h3>
+                            <p class="product-card__desc">Cookies tradicionales con auténtico sabor a chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=2">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Cookies Clásicas"><input type="hidden" name="categoria" value="Cookies"><input type="hidden" name="id" value="2"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABCookies%20Cl%C3%A1sicas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="chocolate"
+                             data-busqueda="lazos de chocolate crujientes lazos de hojaldre cubiertos de chocolate. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/lazos-de-chocolate.webp" alt="Lazos de Chocolate">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--novedad">Novedad</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Lazos de Chocolate</h3>
+                            <p class="product-card__desc">Crujientes lazos de hojaldre cubiertos de chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=3">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Lazos de Chocolate"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="3"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABLazos%20de%20Chocolate%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="oreo"
+                             data-busqueda="oreo original el clásico sabor de siempre en formato original. oreo"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/oreo/oreo-original.webp" alt="Oreo Original">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Oreo</span>
+                            <h3 class="product-card__title">Oreo Original</h3>
+                            <p class="product-card__desc">El clásico sabor de siempre en formato original.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=4">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Oreo Original"><input type="hidden" name="categoria" value="Oreo"><input type="hidden" name="id" value="4"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABOreo%20Original%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="sin-azucar"
+                             data-busqueda="galletas sin azúcar galletas deliciosas sin azúcar añadido. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/galletas-sin-azucar.webp" alt="Galletas Sin Azúcar">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Galletas Sin Azúcar</h3>
+                            <p class="product-card__desc">Galletas deliciosas sin azúcar añadido.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=5">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Galletas Sin Azúcar"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="5"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABGalletas%20Sin%20Az%C3%BAcar%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="sin-gluten"
+                             data-busqueda="galletas sin gluten galletas aptas para personas con intolerancia al gluten. sin gluten"
+                             data-sin-azucar="0"
+                             data-sin-gluten="1">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-gluten/galletas-sin-gluten.webp" alt="Galletas Sin Gluten">
+                            <div class="product-card__badges">
+                                                                                                <span class="badge badge--sin-gluten">Sin gluten</span>                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin gluten</span>
+                            <h3 class="product-card__title">Galletas Sin Gluten</h3>
+                            <p class="product-card__desc">Galletas aptas para personas con intolerancia al gluten.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=6">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Galletas Sin Gluten"><input type="hidden" name="categoria" value="Sin gluten"><input type="hidden" name="id" value="6"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABGalletas%20Sin%20Gluten%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="bolleria"
+                             data-busqueda="mini croissants mini croissants ideales para desayunos y cafeterías. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/mini-croissants.webp" alt="Mini Croissants">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Mini Croissants</h3>
+                            <p class="product-card__desc">Mini croissants ideales para desayunos y cafeterías.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=7">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Mini Croissants"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="7"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABMini%20Croissants%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="otros"
+                             data-busqueda="surtido de galletas surtido variado de galletas para todos los gustos. otros"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/otros/surtido-galletas.webp" alt="Surtido de Galletas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Otros</span>
+                            <h3 class="product-card__title">Surtido de Galletas</h3>
+                            <p class="product-card__desc">Surtido variado de galletas para todos los gustos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=8">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Surtido de Galletas"><input type="hidden" name="categoria" value="Otros"><input type="hidden" name="id" value="8"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABSurtido%20de%20Galletas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="bolleria"
+                             data-busqueda="palmeras palmeras de hojaldre crujiente, un clásico irresistible. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/palmeras.webp" alt="Palmeras">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--mas-vendido">Más vendido</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Palmeras</h3>
+                            <p class="product-card__desc">Palmeras de hojaldre crujiente, un clásico irresistible.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=9">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeras"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="9"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeras%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="chocolate"
+                             data-busqueda="milrayas de chocolate hojaldre milrayas bañado en chocolate. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/milrayas-de-chocolate.webp" alt="Milrayas de chocolate">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Milrayas de chocolate</h3>
+                            <p class="product-card__desc">Hojaldre milrayas bañado en chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=10">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Milrayas de chocolate"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="10"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABMilrayas%20de%20chocolate%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="bolleria"
+                             data-busqueda="minicanutillos minicanutillos de hojaldre, perfectos para picar. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/minicanutillos.webp" alt="Minicanutillos">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Minicanutillos</h3>
+                            <p class="product-card__desc">Minicanutillos de hojaldre, perfectos para picar.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=11">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Minicanutillos"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="11"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABMinicanutillos%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="otros"
+                             data-busqueda="surtido de hojaldre surtido variado de productos de hojaldre. otros"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/otros/surtido-de-hojaldre.webp" alt="Surtido de hojaldre">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Otros</span>
+                            <h3 class="product-card__title">Surtido de hojaldre</h3>
+                            <p class="product-card__desc">Surtido variado de productos de hojaldre.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=12">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Surtido de hojaldre"><input type="hidden" name="categoria" value="Otros"><input type="hidden" name="id" value="12"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABSurtido%20de%20hojaldre%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="bolleria"
+                             data-busqueda="palmeras 10 cereales palmeras de hojaldre elaboradas con 10 cereales. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/palmeras-10-cereales.webp" alt="Palmeras 10 cereales">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Palmeras 10 cereales</h3>
+                            <p class="product-card__desc">Palmeras de hojaldre elaboradas con 10 cereales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=13">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeras 10 cereales"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="13"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeras%2010%20cereales%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="bolleria"
+                             data-busqueda="barritas 10 cereales barritas de hojaldre con 10 cereales. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/barritas-10-cereales.webp" alt="Barritas 10 cereales">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Barritas 10 cereales</h3>
+                            <p class="product-card__desc">Barritas de hojaldre con 10 cereales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=14">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Barritas 10 cereales"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="14"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBarritas%2010%20cereales%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="otros"
+                             data-busqueda="vol-au-vent vol-au-vent de hojaldre listos para rellenar. otros"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/otros/vol-au-vent.webp" alt="Vol-au-vent">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Otros</span>
+                            <h3 class="product-card__title">Vol-au-vent</h3>
+                            <p class="product-card__desc">Vol-au-vent de hojaldre listos para rellenar.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=15">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Vol-au-vent"><input type="hidden" name="categoria" value="Otros"><input type="hidden" name="id" value="15"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABVol-au-vent%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="otros"
+                             data-busqueda="formato vending bollería en formato individual ideal para vending. otros"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/otros/formato-vending.webp" alt="Formato vending">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Otros</span>
+                            <h3 class="product-card__title">Formato vending</h3>
+                            <p class="product-card__desc">Bollería en formato individual ideal para vending.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=16">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Formato vending"><input type="hidden" name="categoria" value="Otros"><input type="hidden" name="id" value="16"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABFormato%20vending%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="chocolate"
+                             data-busqueda="palmeras de chocolate palmeras de hojaldre bañadas en chocolate. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/palmeras-de-chocolate.webp" alt="Palmeras de chocolate">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Palmeras de chocolate</h3>
+                            <p class="product-card__desc">Palmeras de hojaldre bañadas en chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=17">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeras de chocolate"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="17"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeras%20de%20chocolate%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="bolleria"
+                             data-busqueda="croissant bañado croissant de hojaldre bañado, recién horneado. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/croissant-banado.webp" alt="Croissant bañado">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--novedad">Novedad</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Croissant bañado</h3>
+                            <p class="product-card__desc">Croissant de hojaldre bañado, recién horneado.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=18">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Croissant bañado"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="18"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABCroissant%20ba%C3%B1ado%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="otros"
+                             data-busqueda="tartaletas tartaletas de hojaldre para rellenar al gusto. otros"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/otros/tartaletas.webp" alt="Tartaletas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Otros</span>
+                            <h3 class="product-card__title">Tartaletas</h3>
+                            <p class="product-card__desc">Tartaletas de hojaldre para rellenar al gusto.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=19">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Tartaletas"><input type="hidden" name="categoria" value="Otros"><input type="hidden" name="id" value="19"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABTartaletas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="chocolate"
+                             data-busqueda="panettone de chocolate panettone esponjoso con chocolate. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/panettone-de-chocolate.webp" alt="Panettone de chocolate">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--novedad">Novedad</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Panettone de chocolate</h3>
+                            <p class="product-card__desc">Panettone esponjoso con chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=20">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Panettone de chocolate"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="20"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPanettone%20de%20chocolate%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="chocolate"
+                             data-busqueda="palmeras de avellana palmeras de hojaldre con avellana. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/palmeras-de-avellana.webp" alt="Palmeras de avellana">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Palmeras de avellana</h3>
+                            <p class="product-card__desc">Palmeras de hojaldre con avellana.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=21">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeras de avellana"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="21"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeras%20de%20avellana%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="bolleria"
+                             data-busqueda="lazos lazos de hojaldre crujiente. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/lazos.webp" alt="Lazos">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Lazos</h3>
+                            <p class="product-card__desc">Lazos de hojaldre crujiente.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=22">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Lazos"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="22"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABLazos%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="galletas"
+                             data-busqueda="maninas maninas de hojaldre, dulces y crujientes. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/maninas.webp" alt="Maninas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Maninas</h3>
+                            <p class="product-card__desc">Maninas de hojaldre, dulces y crujientes.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=23">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Maninas"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="23"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABManinas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="galletas"
+                             data-busqueda="pastas de té surtido de pastas de té variadas. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/pastas-de-te.webp" alt="Pastas de té">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Pastas de té</h3>
+                            <p class="product-card__desc">Surtido de pastas de té variadas.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=24">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Pastas de té"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="24"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPastas%20de%20t%C3%A9%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="bolleria"
+                             data-busqueda="palmeras de mantequilla palmeras de hojaldre de mantequilla. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/palmeras-de-mantequilla.webp" alt="Palmeras de mantequilla">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Palmeras de mantequilla</h3>
+                            <p class="product-card__desc">Palmeras de hojaldre de mantequilla.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=25">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeras de mantequilla"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="25"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeras%20de%20mantequilla%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="bolleria"
+                             data-busqueda="lazos 10 cereales lazos de hojaldre con 10 cereales. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/lazos-10-cereales.webp" alt="Lazos 10 cereales">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Lazos 10 cereales</h3>
+                            <p class="product-card__desc">Lazos de hojaldre con 10 cereales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=26">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Lazos 10 cereales"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="26"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABLazos%2010%20cereales%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="bolleria"
+                             data-busqueda="maninas 10 cereales maninas de hojaldre con 10 cereales. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/maninas-10-cereales.webp" alt="Maninas 10 cereales">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Maninas 10 cereales</h3>
+                            <p class="product-card__desc">Maninas de hojaldre con 10 cereales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=27">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Maninas 10 cereales"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="27"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABManinas%2010%20cereales%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="bolleria"
+                             data-busqueda="pantxineta pantxineta de hojaldre rellena de crema. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/pantxineta.webp" alt="Pantxineta">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Pantxineta</h3>
+                            <p class="product-card__desc">Pantxineta de hojaldre rellena de crema.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=28">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Pantxineta"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="28"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPantxineta%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="chocolate"
+                             data-busqueda="arruchoc hojaldre con chocolate, especialidad arruchoc. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/arruchoc.webp" alt="Arruchoc">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--novedad">Novedad</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Arruchoc</h3>
+                            <p class="product-card__desc">Hojaldre con chocolate, especialidad Arruchoc.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=29">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Arruchoc"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="29"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABArruchoc%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="cookies"
+                             data-busqueda="mini cookies mini cookies con pepitas de chocolate. cookies"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/cookies/mini-cookies.webp" alt="Mini cookies">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--mas-vendido">Más vendido</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Cookies</span>
+                            <h3 class="product-card__title">Mini cookies</h3>
+                            <p class="product-card__desc">Mini cookies con pepitas de chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=30">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Mini cookies"><input type="hidden" name="categoria" value="Cookies"><input type="hidden" name="id" value="30"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABMini%20cookies%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="sin-azucar"
+                             data-busqueda="rollo de almendra sin azúcar rollos de almendra sin azúcar añadido. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/rollo-de-almendra-sin-azucar.webp" alt="Rollo de almendra sin azúcar">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Rollo de almendra sin azúcar</h3>
+                            <p class="product-card__desc">Rollos de almendra sin azúcar añadido.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=31">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Rollo de almendra sin azúcar"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="31"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABRollo%20de%20almendra%20sin%20az%C3%BAcar%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="galletas"
+                             data-busqueda="rollito de vino blanco rollitos de vino blanco, receta tradicional. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/rollito-de-vino-blanco.webp" alt="Rollito de vino blanco">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Rollito de vino blanco</h3>
+                            <p class="product-card__desc">Rollitos de vino blanco, receta tradicional.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=32">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Rollito de vino blanco"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="32"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABRollito%20de%20vino%20blanco%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="sin-azucar"
+                             data-busqueda="rollo de naranja sin azúcar rollos de naranja sin azúcar añadido. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/rollo-de-naranja-sin-azucar.webp" alt="Rollo de naranja sin azúcar">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Rollo de naranja sin azúcar</h3>
+                            <p class="product-card__desc">Rollos de naranja sin azúcar añadido.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=33">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Rollo de naranja sin azúcar"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="33"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABRollo%20de%20naranja%20sin%20az%C3%BAcar%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="galletas"
+                             data-busqueda="rollo de naranja rollos de naranja tradicionales. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/rollo-de-naranja.webp" alt="Rollo de naranja">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Rollo de naranja</h3>
+                            <p class="product-card__desc">Rollos de naranja tradicionales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=34">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Rollo de naranja"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="34"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABRollo%20de%20naranja%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="sin-azucar"
+                             data-busqueda="galleta 8 cereales sin azúcar galletas de 8 cereales sin azúcar añadido. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/galleta-8-cereales-sin-azucar.webp" alt="Galleta 8 cereales sin azúcar">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Galleta 8 cereales sin azúcar</h3>
+                            <p class="product-card__desc">Galletas de 8 cereales sin azúcar añadido.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=35">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Galleta 8 cereales sin azúcar"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="35"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABGalleta%208%20cereales%20sin%20az%C3%BAcar%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="bolleria"
+                             data-busqueda="conchas conchas codan, bizcocho esponjoso tradicional. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/conchas.webp" alt="Conchas">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--mas-vendido">Más vendido</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Conchas</h3>
+                            <p class="product-card__desc">Conchas Codan, bizcocho esponjoso tradicional.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=36">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Conchas"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="36"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABConchas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="bolleria"
+                             data-busqueda="sobaos sobaos esponjosos y jugosos. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/sobaos.webp" alt="Sobaos">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Sobaos</h3>
+                            <p class="product-card__desc">Sobaos esponjosos y jugosos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=37">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Sobaos"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="37"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABSobaos%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="bolleria"
+                             data-busqueda="palmeritas palmeritas de hojaldre crujiente. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/palmeritas.webp" alt="Palmeritas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Palmeritas</h3>
+                            <p class="product-card__desc">Palmeritas de hojaldre crujiente.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=38">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeritas"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="38"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeritas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="chocolate"
+                             data-busqueda="palmeritas al cacao palmeritas de hojaldre con cacao. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/palmeritas-al-cacao.webp" alt="Palmeritas al cacao">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Palmeritas al cacao</h3>
+                            <p class="product-card__desc">Palmeritas de hojaldre con cacao.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=39">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeritas al cacao"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="39"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeritas%20al%20cacao%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="chocolate"
+                             data-busqueda="croichoco hojaldre relleno de chocolate. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/croichoco.webp" alt="Croichoco">
+                            <div class="product-card__badges">
+                                                                    <span class="badge badge--novedad">Novedad</span>
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Croichoco</h3>
+                            <p class="product-card__desc">Hojaldre relleno de chocolate.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=40">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Croichoco"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="40"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABCroichoco%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="chocolate"
+                             data-busqueda="brownies brownies de chocolate jugosos. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/brownies.webp" alt="Brownies">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Brownies</h3>
+                            <p class="product-card__desc">Brownies de chocolate jugosos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=41">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Brownies"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="41"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBrownies%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="chocolate"
+                             data-busqueda="blondies blondies, brownie de chocolate blanco. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/blondies.webp" alt="Blondies">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Blondies</h3>
+                            <p class="product-card__desc">Blondies, brownie de chocolate blanco.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=42">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Blondies"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="42"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBlondies%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="chocolate"
+                             data-busqueda="mini brownies mini brownies de chocolate, formato individual. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/mini-brownies.webp" alt="Mini Brownies">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Mini Brownies</h3>
+                            <p class="product-card__desc">Mini brownies de chocolate, formato individual.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=43">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Mini Brownies"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="43"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABMini%20Brownies%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="bolleria"
+                             data-busqueda="bizcochos bizcochos codan tradicionales. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/bizcochos.webp" alt="Bizcochos">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Bizcochos</h3>
+                            <p class="product-card__desc">Bizcochos Codan tradicionales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=44">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Bizcochos"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="44"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBizcochos%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="chocolate"
+                             data-busqueda="bizcocho al cacao bizcocho jugoso al cacao. chocolate"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/chocolate/bizcocho-al-cacao.webp" alt="Bizcocho al cacao">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Chocolate</span>
+                            <h3 class="product-card__title">Bizcocho al cacao</h3>
+                            <p class="product-card__desc">Bizcocho jugoso al cacao.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=45">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Bizcocho al cacao"><input type="hidden" name="categoria" value="Chocolate"><input type="hidden" name="id" value="45"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBizcocho%20al%20cacao%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="bolleria"
+                             data-busqueda="roscas roscas de azúcar tradicionales. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/roscas.webp" alt="Roscas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Roscas</h3>
+                            <p class="product-card__desc">Roscas de azúcar tradicionales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=46">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Roscas"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="46"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABRoscas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="bolleria"
+                             data-busqueda="ensaimada ensaimada de hojaldre. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/ensaimada.webp" alt="Ensaimada">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Ensaimada</h3>
+                            <p class="product-card__desc">Ensaimada de hojaldre.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=47">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Ensaimada"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="47"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABEnsaimada%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="bolleria"
+                             data-busqueda="cañas de crema cañas de hojaldre rellenas de crema. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/canas-de-crema.webp" alt="Cañas de crema">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Cañas de crema</h3>
+                            <p class="product-card__desc">Cañas de hojaldre rellenas de crema.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=48">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Cañas de crema"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="48"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABCa%C3%B1as%20de%20crema%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="bolleria"
+                             data-busqueda="croissant gigante croissant gigante de mantequilla. bollería"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/bolleria/croissant-gigante.webp" alt="Croissant gigante">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Bollería</span>
+                            <h3 class="product-card__title">Croissant gigante</h3>
+                            <p class="product-card__desc">Croissant gigante de mantequilla.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=49">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Croissant gigante"><input type="hidden" name="categoria" value="Bollería"><input type="hidden" name="id" value="49"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABCroissant%20gigante%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="galletas"
+                             data-busqueda="artesanas galletas artesanas tradicionales. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/artesanas.webp" alt="Artesanas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Artesanas</h3>
+                            <p class="product-card__desc">Galletas artesanas tradicionales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=50">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Artesanas"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="50"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABArtesanas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="galletas"
+                             data-busqueda="riojanas galletas riojanas tradicionales. galletas"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/galletas/riojanas.webp" alt="Riojanas">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Galletas</span>
+                            <h3 class="product-card__title">Riojanas</h3>
+                            <p class="product-card__desc">Galletas riojanas tradicionales.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=51">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Riojanas"><input type="hidden" name="categoria" value="Galletas"><input type="hidden" name="id" value="51"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABRiojanas%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="3"
+                             data-categoria="sin-azucar"
+                             data-busqueda="bizcochos de limón 0% azúcares bizcochos de limón sin azúcares añadidos. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/bizcochos-de-limon-0-azucares.webp" alt="Bizcochos de limón 0% azúcares">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Bizcochos de limón 0% azúcares</h3>
+                            <p class="product-card__desc">Bizcochos de limón sin azúcares añadidos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=52">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Bizcochos de limón 0% azúcares"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="52"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBizcochos%20de%20lim%C3%B3n%200%25%20az%C3%BAcares%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="0"
+                             data-categoria="sin-azucar"
+                             data-busqueda="sobaos 0% azúcares sobaos sin azúcares añadidos. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/sobaos-0-azucares.webp" alt="Sobaos 0% azúcares">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Sobaos 0% azúcares</h3>
+                            <p class="product-card__desc">Sobaos sin azúcares añadidos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=53">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Sobaos 0% azúcares"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="53"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABSobaos%200%25%20az%C3%BAcares%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="1"
+                             data-categoria="sin-azucar"
+                             data-busqueda="palmeras 0% azúcares palmeras de hojaldre sin azúcares añadidos. sin azúcar"
+                             data-sin-azucar="1"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/sin-azucar/palmeras-0-azucares.webp" alt="Palmeras 0% azúcares">
+                            <div class="product-card__badges">
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Sin azúcar</span>
+                            <h3 class="product-card__title">Palmeras 0% azúcares</h3>
+                            <p class="product-card__desc">Palmeras de hojaldre sin azúcares añadidos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=54">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Palmeras 0% azúcares"><input type="hidden" name="categoria" value="Sin azúcar"><input type="hidden" name="id" value="54"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABPalmeras%200%25%20az%C3%BAcares%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                                    <article class="product-card reveal" data-delay="2"
+                             data-categoria="otros"
+                             data-busqueda="bocaditos de coco bocaditos de coco tiernos. otros"
+                             data-sin-azucar="0"
+                             data-sin-gluten="0">
+                        <div class="product-card__media">
+                            <img src="assets/img/productos/otros/bocaditos-de-coco.webp" alt="Bocaditos de coco">
+                            <div class="product-card__badges">
+                                                                                                                            </div>
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__cat">Otros</span>
+                            <h3 class="product-card__title">Bocaditos de coco</h3>
+                            <p class="product-card__desc">Bocaditos de coco tiernos.</p>
+                                                        <a class="btn btn-primary btn-block" href="producto.html?id=55">
+                                Ver detalles                            </a>
+                            <div class="product-card__actions">
+                                <form method="post" action="carrito.html" class="add-cart-form"><input type="hidden" name="accion" value="add"><input type="hidden" name="producto" value="Bocaditos de coco"><input type="hidden" name="categoria" value="Otros"><input type="hidden" name="id" value="55"><button type="submit" class="btn btn-soft btn-block" title="Añadir a tu solicitud">🛒 Añadir</button></form>                                <a class="btn btn-whatsapp btn-icon" href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20interesa%20el%20producto%20%C2%ABBocaditos%20de%20coco%C2%BB.%20%C2%BFMe%20pod%C3%A9is%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   title="Pedir por WhatsApp" aria-label="Pedir por WhatsApp">💬</a>
+                            </div>
+                        </div>
+                    </article>
+                            </div>
+
+            <!-- Mensaje cuando el buscador/filtros no encuentran nada -->
+            <div class="empty-state" id="sinResultados" hidden>
+                <h3>No se han encontrado productos</h3>
+                <p>Prueba con otra palabra o quita algún filtro.</p>
+                <button type="button" class="btn btn-outline" id="resetFiltros">Quitar filtros</button>
+            </div>
+
+    </div>
+</section>
+
+<!-- Llamada a la acción -->
+<section class="section section--cream">
+    <div class="container">
+        <div class="cta reveal">
+            <h2>¿No encuentras lo que buscas?</h2>
+            <p>Trabajamos con muchas marcas. Cuéntanos qué producto necesitas y te lo conseguimos.</p>
+            <div class="cta__buttons">
+                <a href="solicitud.html" class="btn btn-gold">Solicitar productos</a>
+                <a href="contacto.html" class="btn btn-outline-light">Contactar</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main><!-- /main -->
+
+<footer class="footer">
+    <div class="container footer__grid">
+        <!-- Columna marca -->
+        <div class="footer__col">
+            <div class="footer__brand">
+                <span><strong>AHM</strong><br>Distribución de Repostería</span>
+            </div>
+            <p class="footer__about">
+                Empresa familiar dedicada a la distribución de productos de repostería de alta calidad para cafeterías, panaderías y comercios.            </p>
+            <div class="footer__social">
+                <a href="#"  aria-label="Facebook"  target="_blank" rel="noopener">f</a>
+                <a href="#" aria-label="Instagram" target="_blank" rel="noopener">⌾</a>
+                <a href="#"   aria-label="Twitter"   target="_blank" rel="noopener">𝕏</a>
+            </div>
+        </div>
+
+        <!-- Columna enlaces -->
+        <div class="footer__col">
+            <h4>Navegación</h4>
+            <ul class="footer__links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="marcas.html">Marcas</a></li>
+                <li><a href="solicitud.html">Solicitar productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna categorías -->
+        <div class="footer__col">
+            <h4>Categorías</h4>
+            <ul class="footer__links">
+                <li><a href="productos.html">Galletas</a></li>
+                <li><a href="productos.html">Cookies</a></li>
+                <li><a href="productos.html">Chocolate</a></li>
+                <li><a href="productos.html">Oreo</a></li>
+                <li><a href="productos.html">Sin azúcar / Sin gluten</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna contacto -->
+        <div class="footer__col">
+            <h4>Contacto</h4>
+            <ul class="footer__contact">
+                <li>📞 <a href="tel:+34967000000">967 00 00 00</a></li>
+                <li>✉️ <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></li>
+                <li>📍 Polígono industrial · Albacete</li>
+                <li>🕒 Lunes a Viernes · 08:00 - 18:00</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <span>© 2026 AHM - Distribución de Repostería. Todos los derechos reservados.</span>
+            <nav class="footer__legal">
+                <a href="aviso-legal.html">Aviso legal</a>
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="admin/login.html" class="footer__admin">Acceso administración</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+<!-- Aviso de cookies (se recuerda al aceptar) -->
+<div class="cookie-banner is-hidden" id="cookieBanner" role="dialog" aria-label="Aviso de cookies">
+    <span class="cookie-banner__txt">
+        Usamos una cookie técnica necesaria y servicios de terceros (mapa y fuentes). Consulta la        <a href="privacidad.html">política de privacidad</a>.
+    </span>
+    <button type="button" class="btn btn-gold btn-sm" id="cookieAccept">Entendido</button>
+</div>
+
+<!-- Botón flotante de WhatsApp (el número se cambia en config/config.php) -->
+<a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20productos%20de%20reposter%C3%ADa." class="whatsapp-float" target="_blank" rel="noopener"
+   aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.5-3.4-1.5-5.3C4.9 9.5 9.9 4.9 16 4.9S27.1 9.5 27.1 15 22.1 24.8 16 24.8zm5.6-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0c-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+</a>
+
+<script src="../motor.js"></script>
+<script src="datos.js"></script>
+<script src="servidor.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

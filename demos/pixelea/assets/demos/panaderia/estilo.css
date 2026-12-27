@@ -1,0 +1,21 @@
+/* La Campana Panadería — tema CLARO cálido, pan y trigo */
+:root{
+  --bg:#fbf6ee; --bg-soft:#f3e9d8; --panel:#ffffff; --line:rgba(120,80,30,.16);
+  --txt:#3a2a14; --txt-dim:#7a6448;
+  --c1:#f59e0b; --c2:#d97706;
+  --font-head:'Space Grotesk',Georgia,serif; --btn-radius:999px; --radius:18px;
+}
+body{background:var(--bg);}
+.nav::before{background:rgba(251,246,238,.9);box-shadow:0 1px 0 var(--line);}
+.nav-links a:not(.btn){color:#7a6448;}
+.btn-primary{color:#3a2a14;}
+.btn-ghost{background:#fff;color:var(--txt);}
+.hero{background:linear-gradient(88deg,rgba(251,246,238,.92) 38%,rgba(251,246,238,.35)),url('../kit/img/panaderia.jpg') center/cover;}
+.hero h1{font-style:italic;}
+.hero-badge{background:#fff;color:var(--txt-dim);}
+.card{box-shadow:0 10px 30px rgba(120,80,30,.07);}
+.price-row .val{color:var(--c2);}
+.footer{background:var(--bg-soft);}
+.cookie-banner{background:rgba(255,255,255,.96);}
+.stripe{background:var(--c1);color:#3a2a14;text-align:center;font-family:var(--font-head);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:.8rem;padding:12px;}
+@media(max-width:680px){.nav-links{background:rgba(251,246,238,.98);}}

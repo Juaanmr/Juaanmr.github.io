@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Productos · Administración AHM</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-pagina="productos_admin" data-raiz="../">
+<div class="admin-layout">
+    <aside class="admin-sidebar">
+    <div class="admin-sidebar__brand">
+        <strong>AHM</strong>
+        <small>Administración</small>
+    </div>
+    <nav class="admin-nav">
+        <a href="dashboard.html"        class=""><span class="ico">📊</span> Dashboard</a>
+        <a href="productos_admin.html"  class="is-active"><span class="ico">🍪</span> Productos</a>
+        <a href="solicitudes_admin.html" class="">
+            <span class="ico">📋</span> Solicitudes
+            <span class="nav-badge">1</span>        </a>
+        <a href="mensajes_admin.html"   class="">
+            <span class="ico">✉️</span> Mensajes
+                    </a>
+        <hr class="admin-nav__sep">
+        <a href="../index.html" target="_blank"><span class="ico">🌐</span> Ver sitio web</a>
+        <a href="logout.html"><span class="ico">🚪</span> Cerrar sesión</a>
+    </nav>
+</aside>
+    <div class="admin-main">
+        <div class="admin-topbar">
+            <h1>Productos</h1>
+            <div class="admin-topbar__user">
+                <span>Hola, Administrador AHM</span>
+                <div class="avatar">A</div>
+            </div>
+        </div>
+        <div class="admin-content">
+
+
+<!-- ===================== LISTADO DE PRODUCTOS ===================== -->
+<div class="panel">
+    <div class="panel__head">
+        <h2>Catálogo de productos (55)</h2>
+                    <a href="productos_admin.html?nuevo=1" class="btn btn-primary btn-sm">➕ Añadir producto</a>
+            </div>
+    <div class="table-wrap">
+        <table class="data">
+            <thead>
+                <tr><th>Imagen</th><th>Nombre</th><th>Categoría</th><th>Etiquetas</th><th>Estado</th><th>Acciones</th></tr>
+            </thead>
+            <tbody>
+                                                            <tr>
+                            <td><img src="../assets/img/productos/otros/bocaditos-de-coco.webp" alt="Bocaditos de coco" class="thumb"></td>
+                            <td><strong>Bocaditos de coco</strong></td>
+                            <td>Otros</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=55" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Bocaditos de coco»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="55">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/palmeras-0-azucares.webp" alt="Palmeras 0% azúcares" class="thumb"></td>
+                            <td><strong>Palmeras 0% azúcares</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=54" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeras 0% azúcares»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="54">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/sobaos-0-azucares.webp" alt="Sobaos 0% azúcares" class="thumb"></td>
+                            <td><strong>Sobaos 0% azúcares</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=53" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Sobaos 0% azúcares»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="53">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/bizcochos-de-limon-0-azucares.webp" alt="Bizcochos de limón 0% azúcares" class="thumb"></td>
+                            <td><strong>Bizcochos de limón 0% azúcares</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=52" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Bizcochos de limón 0% azúcares»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="52">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/riojanas.webp" alt="Riojanas" class="thumb"></td>
+                            <td><strong>Riojanas</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=51" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Riojanas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="51">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/artesanas.webp" alt="Artesanas" class="thumb"></td>
+                            <td><strong>Artesanas</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=50" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Artesanas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="50">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/croissant-gigante.webp" alt="Croissant gigante" class="thumb"></td>
+                            <td><strong>Croissant gigante</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=49" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Croissant gigante»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="49">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/canas-de-crema.webp" alt="Cañas de crema" class="thumb"></td>
+                            <td><strong>Cañas de crema</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=48" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Cañas de crema»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="48">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/ensaimada.webp" alt="Ensaimada" class="thumb"></td>
+                            <td><strong>Ensaimada</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=47" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Ensaimada»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="47">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/roscas.webp" alt="Roscas" class="thumb"></td>
+                            <td><strong>Roscas</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=46" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Roscas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="46">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/bizcocho-al-cacao.webp" alt="Bizcocho al cacao" class="thumb"></td>
+                            <td><strong>Bizcocho al cacao</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=45" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Bizcocho al cacao»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="45">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/bizcochos.webp" alt="Bizcochos" class="thumb"></td>
+                            <td><strong>Bizcochos</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=44" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Bizcochos»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="44">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/mini-brownies.webp" alt="Mini Brownies" class="thumb"></td>
+                            <td><strong>Mini Brownies</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=43" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Mini Brownies»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="43">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/blondies.webp" alt="Blondies" class="thumb"></td>
+                            <td><strong>Blondies</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=42" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Blondies»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="42">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/brownies.webp" alt="Brownies" class="thumb"></td>
+                            <td><strong>Brownies</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=41" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Brownies»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="41">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/croichoco.webp" alt="Croichoco" class="thumb"></td>
+                            <td><strong>Croichoco</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                <span class="badge badge--novedad">Novedad</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=40" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Croichoco»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="40">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/palmeritas-al-cacao.webp" alt="Palmeritas al cacao" class="thumb"></td>
+                            <td><strong>Palmeritas al cacao</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=39" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeritas al cacao»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="39">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/palmeritas.webp" alt="Palmeritas" class="thumb"></td>
+                            <td><strong>Palmeritas</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=38" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeritas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="38">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/sobaos.webp" alt="Sobaos" class="thumb"></td>
+                            <td><strong>Sobaos</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=37" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Sobaos»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="37">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/conchas.webp" alt="Conchas" class="thumb"></td>
+                            <td><strong>Conchas</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                <span class="badge badge--mas-vendido">Más vendido</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=36" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Conchas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="36">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/galleta-8-cereales-sin-azucar.webp" alt="Galleta 8 cereales sin azúcar" class="thumb"></td>
+                            <td><strong>Galleta 8 cereales sin azúcar</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=35" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Galleta 8 cereales sin azúcar»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="35">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/rollo-de-naranja.webp" alt="Rollo de naranja" class="thumb"></td>
+                            <td><strong>Rollo de naranja</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=34" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Rollo de naranja»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="34">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/rollo-de-naranja-sin-azucar.webp" alt="Rollo de naranja sin azúcar" class="thumb"></td>
+                            <td><strong>Rollo de naranja sin azúcar</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=33" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Rollo de naranja sin azúcar»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="33">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/rollito-de-vino-blanco.webp" alt="Rollito de vino blanco" class="thumb"></td>
+                            <td><strong>Rollito de vino blanco</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=32" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Rollito de vino blanco»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="32">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/rollo-de-almendra-sin-azucar.webp" alt="Rollo de almendra sin azúcar" class="thumb"></td>
+                            <td><strong>Rollo de almendra sin azúcar</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=31" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Rollo de almendra sin azúcar»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="31">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/cookies/mini-cookies.webp" alt="Mini cookies" class="thumb"></td>
+                            <td><strong>Mini cookies</strong></td>
+                            <td>Cookies</td>
+                            <td>
+                                <span class="badge badge--mas-vendido">Más vendido</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=30" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Mini cookies»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="30">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/arruchoc.webp" alt="Arruchoc" class="thumb"></td>
+                            <td><strong>Arruchoc</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                <span class="badge badge--novedad">Novedad</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=29" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Arruchoc»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="29">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/pantxineta.webp" alt="Pantxineta" class="thumb"></td>
+                            <td><strong>Pantxineta</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=28" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Pantxineta»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="28">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/maninas-10-cereales.webp" alt="Maninas 10 cereales" class="thumb"></td>
+                            <td><strong>Maninas 10 cereales</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=27" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Maninas 10 cereales»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="27">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/lazos-10-cereales.webp" alt="Lazos 10 cereales" class="thumb"></td>
+                            <td><strong>Lazos 10 cereales</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=26" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Lazos 10 cereales»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="26">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/palmeras-de-mantequilla.webp" alt="Palmeras de mantequilla" class="thumb"></td>
+                            <td><strong>Palmeras de mantequilla</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=25" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeras de mantequilla»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="25">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/pastas-de-te.webp" alt="Pastas de té" class="thumb"></td>
+                            <td><strong>Pastas de té</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=24" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Pastas de té»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="24">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/maninas.webp" alt="Maninas" class="thumb"></td>
+                            <td><strong>Maninas</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=23" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Maninas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="23">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/lazos.webp" alt="Lazos" class="thumb"></td>
+                            <td><strong>Lazos</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=22" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Lazos»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="22">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/palmeras-de-avellana.webp" alt="Palmeras de avellana" class="thumb"></td>
+                            <td><strong>Palmeras de avellana</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=21" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeras de avellana»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="21">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/panettone-de-chocolate.webp" alt="Panettone de chocolate" class="thumb"></td>
+                            <td><strong>Panettone de chocolate</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                <span class="badge badge--novedad">Novedad</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=20" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Panettone de chocolate»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="20">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/otros/tartaletas.webp" alt="Tartaletas" class="thumb"></td>
+                            <td><strong>Tartaletas</strong></td>
+                            <td>Otros</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=19" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Tartaletas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="19">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/croissant-banado.webp" alt="Croissant bañado" class="thumb"></td>
+                            <td><strong>Croissant bañado</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                <span class="badge badge--novedad">Novedad</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=18" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Croissant bañado»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="18">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/palmeras-de-chocolate.webp" alt="Palmeras de chocolate" class="thumb"></td>
+                            <td><strong>Palmeras de chocolate</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=17" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeras de chocolate»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="17">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/otros/formato-vending.webp" alt="Formato vending" class="thumb"></td>
+                            <td><strong>Formato vending</strong></td>
+                            <td>Otros</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=16" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Formato vending»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="16">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/otros/vol-au-vent.webp" alt="Vol-au-vent" class="thumb"></td>
+                            <td><strong>Vol-au-vent</strong></td>
+                            <td>Otros</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=15" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Vol-au-vent»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="15">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/barritas-10-cereales.webp" alt="Barritas 10 cereales" class="thumb"></td>
+                            <td><strong>Barritas 10 cereales</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=14" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Barritas 10 cereales»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="14">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/palmeras-10-cereales.webp" alt="Palmeras 10 cereales" class="thumb"></td>
+                            <td><strong>Palmeras 10 cereales</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=13" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeras 10 cereales»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="13">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/otros/surtido-de-hojaldre.webp" alt="Surtido de hojaldre" class="thumb"></td>
+                            <td><strong>Surtido de hojaldre</strong></td>
+                            <td>Otros</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=12" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Surtido de hojaldre»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="12">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/minicanutillos.webp" alt="Minicanutillos" class="thumb"></td>
+                            <td><strong>Minicanutillos</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=11" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Minicanutillos»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="11">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/milrayas-de-chocolate.webp" alt="Milrayas de chocolate" class="thumb"></td>
+                            <td><strong>Milrayas de chocolate</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=10" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Milrayas de chocolate»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="10">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/palmeras.webp" alt="Palmeras" class="thumb"></td>
+                            <td><strong>Palmeras</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                <span class="badge badge--mas-vendido">Más vendido</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=9" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Palmeras»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="9">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/otros/surtido-galletas.webp" alt="Surtido de Galletas" class="thumb"></td>
+                            <td><strong>Surtido de Galletas</strong></td>
+                            <td>Otros</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=8" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Surtido de Galletas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="8">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/bolleria/mini-croissants.webp" alt="Mini Croissants" class="thumb"></td>
+                            <td><strong>Mini Croissants</strong></td>
+                            <td>Bollería</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=7" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Mini Croissants»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="7">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-gluten/galletas-sin-gluten.webp" alt="Galletas Sin Gluten" class="thumb"></td>
+                            <td><strong>Galletas Sin Gluten</strong></td>
+                            <td>Sin gluten</td>
+                            <td>
+                                                                                                <span class="badge badge--sin-gluten">Sin gluten</span>                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=6" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Galletas Sin Gluten»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="6">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/sin-azucar/galletas-sin-azucar.webp" alt="Galletas Sin Azúcar" class="thumb"></td>
+                            <td><strong>Galletas Sin Azúcar</strong></td>
+                            <td>Sin azúcar</td>
+                            <td>
+                                                                <span class="badge badge--sin-azucar">Sin azúcar</span>                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=5" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Galletas Sin Azúcar»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="5">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/oreo/oreo-original.webp" alt="Oreo Original" class="thumb"></td>
+                            <td><strong>Oreo Original</strong></td>
+                            <td>Oreo</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=4" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Oreo Original»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="4">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/chocolate/lazos-de-chocolate.webp" alt="Lazos de Chocolate" class="thumb"></td>
+                            <td><strong>Lazos de Chocolate</strong></td>
+                            <td>Chocolate</td>
+                            <td>
+                                <span class="badge badge--novedad">Novedad</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=3" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Lazos de Chocolate»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="3">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/cookies/cookies-clasicas.webp" alt="Cookies Clásicas" class="thumb"></td>
+                            <td><strong>Cookies Clásicas</strong></td>
+                            <td>Cookies</td>
+                            <td>
+                                                                                                                            </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=2" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Cookies Clásicas»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="2">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                            <tr>
+                            <td><img src="../assets/img/productos/galletas/galletas-con-chips.webp" alt="Galletas con Chips" class="thumb"></td>
+                            <td><strong>Galletas con Chips</strong></td>
+                            <td>Galletas</td>
+                            <td>
+                                <span class="badge badge--mas-vendido">Más vendido</span>                                                                                             </td>
+                            <td><span class="estado estado--entregada">Visible</span></td>
+                            <td>
+                                <div class="row-actions">
+                                    <a href="productos_admin.html?edit=1" class="btn btn-soft btn-icon">Editar</a>
+                                    <form method="post" action="productos_admin.html" data-confirm="¿Seguro que quieres eliminar «Galletas con Chips»?" style="display:inline">                                        <input type="hidden" name="accion" value="eliminar">
+                                        <input type="hidden" name="id" value="1">
+                                        <button type="submit" class="btn btn-danger btn-icon">Eliminar</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                                                </tbody>
+        </table>
+    </div>
+</div>
+
+        </div><!-- /admin-content -->
+    </div><!-- /admin-main -->
+</div><!-- /admin-layout -->
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

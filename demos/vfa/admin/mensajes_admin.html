@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Mensajes y solicitudes · Panel VFA</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="admin-body" data-pagina="mensajes_admin" data-raiz="../">
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+        <div class="brand">
+            <b>Visión de Fe</b>
+            <span>ALBACETE · ADMIN</span>
+        </div>
+        <nav>
+            <a class=""        href="dashboard.html"><i class="fa-solid fa-gauge-high"></i> Inicio</a>
+            <a class="" href="ministerios_admin.html"><i class="fa-solid fa-people-group"></i> Ministerios</a>
+            <a class=""     href="eventos_admin.html"><i class="fa-solid fa-calendar-days"></i> Eventos</a>
+            <a class="active"    href="mensajes_admin.html"><i class="fa-solid fa-envelope"></i> Mensajes</a>
+            <a href="../index.html" target="_blank"><i class="fa-solid fa-globe"></i> Ver la web</a>
+            <a href="logout.html"><i class="fa-solid fa-right-from-bracket"></i> Cerrar sesión</a>
+        </nav>
+    </aside>
+
+    <main class="admin-main">
+        <div class="admin-topbar">
+            <h1>Mensajes y solicitudes</h1>
+            <div class="admin-user">
+                <i class="fa-solid fa-user-circle" style="font-size:1.6rem;color:var(--azul);"></i>
+                <span>Hola, <strong>Administrador VFA</strong></span>
+            </div>
+        </div>
+
+
+<div class="panel-head" style="background:#fff;border-radius:var(--radio);padding:8px;box-shadow:var(--sombra);display:flex;gap:8px;margin-bottom:24px;">
+    <a href="mensajes_admin.html?tab=mensajes" class="btn btn-sm btn-primary">
+        <i class="fa-solid fa-envelope"></i> Mensajes de contacto (3)
+    </a>
+    <a href="mensajes_admin.html?tab=solicitudes" class="btn btn-sm btn-outline-dark">
+        <i class="fa-solid fa-bell"></i> Solicitudes de eventos (2)
+    </a>
+</div>
+
+    <div class="panel">
+        <div class="panel-head"><h2>Mensajes del formulario de contacto</h2></div>
+        <div class="tabla-wrap">
+            <table class="tabla">
+                <thead><tr><th>Fecha</th><th>Nombre</th><th>Contacto</th><th>Asunto / Mensaje</th><th>Estado</th><th>Acciones</th></tr></thead>
+                <tbody>
+                                                                        <tr>
+                                <td>26/12/2026 18:20</td>
+                                <td><strong>Raquel Soto</strong></td>
+                                <td style="font-size:.85rem;">
+                                    <div><i class="fa-solid fa-envelope"></i> <a href="mailto:raquel@ejemplo.com">raquel@ejemplo.com</a></div>                                    <div><i class="fa-solid fa-phone"></i> 600 123 456</div>                                </td>
+                                <td style="max-width:300px;">
+                                    <strong>Quiero participar en: Alabanza</strong>
+                                    <details><summary style="cursor:pointer;color:var(--azul-3);">Ver mensaje</summary><p style="margin-top:8px;">Hola, toco la guitarra desde hace años.<br />
+¿Qué días ensayáis?</p></details>
+                                </td>
+                                <td><span class="estado-pill" style="background:#b3492f;">Nuevo</span></td>
+                                <td>
+                                    <div class="acciones">
+                                                                                    <a class="btn-icon btn-edit" title="Marcar leído" href="mensajes_admin.html?accion=leer&amp;id=1&amp;tab=mensajes"><i class="fa-solid fa-envelope-open"></i></a>
+                                                                                                                            <a class="btn-icon btn-view" title="Marcar respondido" href="mensajes_admin.html?accion=responder&amp;id=1&amp;tab=mensajes"><i class="fa-solid fa-reply"></i></a>
+                                                                                <a class="btn-icon btn-del confirmar" title="Eliminar" href="mensajes_admin.html?accion=del_mensaje&amp;id=1&amp;tab=mensajes"><i class="fa-solid fa-trash"></i></a>
+                                    </div>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>23/12/2026 10:05</td>
+                                <td><strong>Marcos Peña</strong></td>
+                                <td style="font-size:.85rem;">
+                                    <div><i class="fa-solid fa-envelope"></i> <a href="mailto:marcos@ejemplo.com">marcos@ejemplo.com</a></div>                                                                    </td>
+                                <td style="max-width:300px;">
+                                    <strong>Horario del domingo</strong>
+                                    <details><summary style="cursor:pointer;color:var(--azul-3);">Ver mensaje</summary><p style="margin-top:8px;">¿Hay actividades para niños durante el culto?</p></details>
+                                </td>
+                                <td><span class="estado-pill" style="background:#6b7280;">Leido</span></td>
+                                <td>
+                                    <div class="acciones">
+                                                                                                                            <a class="btn-icon btn-view" title="Marcar respondido" href="mensajes_admin.html?accion=responder&amp;id=2&amp;tab=mensajes"><i class="fa-solid fa-reply"></i></a>
+                                                                                <a class="btn-icon btn-del confirmar" title="Eliminar" href="mensajes_admin.html?accion=del_mensaje&amp;id=2&amp;tab=mensajes"><i class="fa-solid fa-trash"></i></a>
+                                    </div>
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td>18/12/2026 21:40</td>
+                                <td><strong>Noelia Cano</strong></td>
+                                <td style="font-size:.85rem;">
+                                    <div><i class="fa-solid fa-envelope"></i> <a href="mailto:noelia@ejemplo.com">noelia@ejemplo.com</a></div>                                    <div><i class="fa-solid fa-phone"></i> 600 654 321</div>                                </td>
+                                <td style="max-width:300px;">
+                                    <strong>(Sin asunto)</strong>
+                                    <details><summary style="cursor:pointer;color:var(--azul-3);">Ver mensaje</summary><p style="margin-top:8px;">Gracias por la acogida del domingo pasado.</p></details>
+                                </td>
+                                <td><span class="estado-pill" style="background:#2e7d54;">Respondido</span></td>
+                                <td>
+                                    <div class="acciones">
+                                                                                                                        <a class="btn-icon btn-del confirmar" title="Eliminar" href="mensajes_admin.html?accion=del_mensaje&amp;id=3&amp;tab=mensajes"><i class="fa-solid fa-trash"></i></a>
+                                    </div>
+                                </td>
+                            </tr>
+                                                            </tbody>
+            </table>
+        </div>
+    </div>
+
+    </main></div><script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script>
+// Confirmación antes de eliminar (para los enlaces con clase .confirmar)
+document.querySelectorAll('.confirmar').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+        if (!confirm('¿Seguro que quieres eliminar este elemento? Esta acción no se puede deshacer.')) {
+            e.preventDefault();
+        }
+    });
+});
+</script>
+</body>
+</html>

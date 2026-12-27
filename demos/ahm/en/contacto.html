@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con AHM - Distribución de Repostería. Teléfono, correo, horario y zona de reparto.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#4E3120">
+    <title>Contacto · AHM - Distribución de Repostería</title>
+
+    <!-- Favicon (cámbialo en assets/icons/) -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-pagina="contacto" data-raiz="../">
+<!-- Barra superior fina con datos de contacto -->
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__contact">
+            <a href="tel:+34967000000">📞 967 00 00 00</a>
+            <span class="topbar__sep">•</span>
+            <a href="mailto:hola@ejemplo.com">✉️ hola@ejemplo.com</a>
+        </div>
+        <div class="topbar__zone">🚚 Delivery in Albacete y alrededores</div>
+    </div>
+</div>
+
+<header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+        <!-- LOGO (cambia la imagen en assets/img/logo/logo-ahm.webp) -->
+        <a href="index.html" class="navbar__brand" aria-label="AHM - Distribución de Repostería">
+            <img src="../assets/img/logo/logo-ahm.webp" alt="AHM - Distribución de Repostería"
+                 class="navbar__logo" data-fallback="logo">
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <!-- Enlaces -->
+        <nav class="navbar__menu" id="navMenu">
+            <ul class="navbar__links">
+                <li><a href="index.html"     class="">Home</a></li>
+                <li><a href="productos.html" class="">Products</a></li>
+                <li><a href="marcas.html"    class="">Brands</a></li>
+                <li><a href="solicitud.html" class="">
+                    Request products                </a></li>
+                <li><a href="contacto.html"  class="is-active">Contact</a></li>
+            </ul>
+            <!-- Selector de idioma -->
+            <div class="lang-switch" aria-label="Idioma / Language">
+                                    <a href="../contacto.html" hreflang="es"
+                       class="">ES</a>
+                                    <a href="contacto.html" hreflang="en"
+                       class="is-active">EN</a>
+                            </div>
+            <a href="tel:+34967000000" class="btn btn-primary navbar__phone">
+                📞 967 00 00 00            </a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Contact</h1>
+        <p>We’re here to help. Get in touch with us.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+
+        <div class="contact-grid">
+
+            <!-- Columna izquierda: información de contacto -->
+            <div class="reveal">
+                <div class="info-card">
+                    <h3>Contact information</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span class="ico">📞</span>
+                            <div><strong>Phone</strong><a href="tel:+34967000000">967 00 00 00</a></div>
+                        </li>
+                        <li>
+                            <span class="ico">✉️</span>
+                            <div><strong>Email</strong><a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></div>
+                        </li>
+                        <li>
+                            <span class="ico">📍</span>
+                            <div><strong>Delivery area</strong><span>Albacete y alrededores</span></div>
+                        </li>
+                        <li>
+                            <span class="ico">🕒</span>
+                            <div><strong>Opening hours</strong><span>Lunes a Viernes · 08:00 - 18:00</span></div>
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20productos%20de%20reposter%C3%ADa." class="btn btn-whatsapp btn-block" target="_blank" rel="noopener"
+                       style="margin-top:24px">
+                        💬 Message us on WhatsApp                    </a>
+                </div>
+
+                <!-- Mapa de la zona de reparto -->
+                <div class="map-box">
+                    <iframe title="Zona de reparto AHM"
+                            src="https://www.google.com/maps?q=Albacete%20y%20alrededores&output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <!-- Columna derecha: formulario + flota -->
+            <div class="reveal" data-delay="1">
+                <div class="form-card">
+                    <h3 style="margin-bottom:22px">Send us a message</h3>
+                    <form method="post" action="contacto.html" data-validate novalidate>                        <!-- Campo trampa anti-spam -->
+                        <div class="hp-field" aria-hidden="true">
+                            <label>No rellenar este campo</label>
+                            <input type="text" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="form-grid">
+                            <div class="form-group full ">
+                                <label>Name <span class="req">*</span></label>
+                                <input type="text" name="nombre" required placeholder="Tu nombre"
+                                       value="">
+                                                            </div>
+                            <div class="form-group full ">
+                                <label>Email <span class="req">*</span></label>
+                                <input type="email" name="email" required placeholder="tu@correo.com"
+                                       value="">
+                                                            </div>
+                            <div class="form-group full ">
+                                <label>Message <span class="req">*</span></label>
+                                <textarea name="mensaje" required placeholder="Escribe tu mensaje..."></textarea>
+                                                            </div>
+                        </div>
+                        <div class="form-group full consent-group ">
+                            <label class="check-label">
+                                <input type="checkbox" name="consent" value="1" required>
+                                <span>I have read and accept the <a href="privacidad.html" target="_blank" rel="noopener">privacy policy</a>. <span class="req">*</span></span>
+                            </label>
+                                                    </div>
+                        <div class="form-footer">
+                            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Flota -->
+                <div class="info-card" style="margin-top:24px">
+                    <div class="split__media" style="aspect-ratio:16/8;margin-bottom:18px">
+                        <!-- Cambia la imagen en: assets/img/flota/volkswagen-crafter/furgoneta-ahm.webp -->
+                        <img src="../assets/img/flota/volkswagen-crafter/furgoneta-ahm.webp" alt="Furgoneta de AHM">
+                    </div>
+                    <h3 style="font-size:18px;margin-bottom:8px">Our fleet</h3>
+                    <p style="color:var(--muted);font-size:15px">We have a modern, branded fleet —including our Volkswagen Crafter— to ensure fast, efficient delivery.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</main><!-- /main -->
+
+<footer class="footer">
+    <div class="container footer__grid">
+        <!-- Columna marca -->
+        <div class="footer__col">
+            <div class="footer__brand">
+                <span><strong>AHM</strong><br>Pastry Distribution</span>
+            </div>
+            <p class="footer__about">
+                Family business dedicated to distributing high-quality pastry products for cafés, bakeries and shops.            </p>
+            <div class="footer__social">
+                <a href="#"  aria-label="Facebook"  target="_blank" rel="noopener">f</a>
+                <a href="#" aria-label="Instagram" target="_blank" rel="noopener">⌾</a>
+                <a href="#"   aria-label="Twitter"   target="_blank" rel="noopener">𝕏</a>
+            </div>
+        </div>
+
+        <!-- Columna enlaces -->
+        <div class="footer__col">
+            <h4>Navigation</h4>
+            <ul class="footer__links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="productos.html">Products</a></li>
+                <li><a href="marcas.html">Brands</a></li>
+                <li><a href="solicitud.html">Request products</a></li>
+                <li><a href="contacto.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna categorías -->
+        <div class="footer__col">
+            <h4>Categories</h4>
+            <ul class="footer__links">
+                <li><a href="productos.html">Galletas</a></li>
+                <li><a href="productos.html">Cookies</a></li>
+                <li><a href="productos.html">Chocolate</a></li>
+                <li><a href="productos.html">Oreo</a></li>
+                <li><a href="productos.html">Sin azúcar / Sin gluten</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna contacto -->
+        <div class="footer__col">
+            <h4>Contact</h4>
+            <ul class="footer__contact">
+                <li>📞 <a href="tel:+34967000000">967 00 00 00</a></li>
+                <li>✉️ <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></li>
+                <li>📍 Polígono industrial · Albacete</li>
+                <li>🕒 Lunes a Viernes · 08:00 - 18:00</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <span>© 2026 AHM - Distribución de Repostería. All rights reserved.</span>
+            <nav class="footer__legal">
+                <a href="aviso-legal.html">Legal notice</a>
+                <a href="privacidad.html">Privacy policy</a>
+                <a href="../admin/login.html" class="footer__admin">Admin access</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+<!-- Aviso de cookies (se recuerda al aceptar) -->
+<div class="cookie-banner is-hidden" id="cookieBanner" role="dialog" aria-label="Aviso de cookies">
+    <span class="cookie-banner__txt">
+        We use a necessary technical cookie and third-party services (map and fonts). See the        <a href="privacidad.html">privacy policy</a>.
+    </span>
+    <button type="button" class="btn btn-gold btn-sm" id="cookieAccept">Got it</button>
+</div>
+
+<!-- Botón flotante de WhatsApp (el número se cambia en config/config.php) -->
+<a href="https://wa.me/34600000000?text=Hola%20AHM%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20vuestros%20productos%20de%20reposter%C3%ADa." class="whatsapp-float" target="_blank" rel="noopener"
+   aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.5-3.4-1.5-5.3C4.9 9.5 9.9 4.9 16 4.9S27.1 9.5 27.1 15 22.1 24.8 16 24.8zm5.6-7.4c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0c-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+</a>
+
+<script src="../../motor.js"></script>
+<script src="../datos.js"></script>
+<script src="../servidor.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
