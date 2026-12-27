@@ -1,8 +1,26 @@
 /* Portfolio de Juan Agustín Muñoz Ramírez.
-   La página se lee entera sin este fichero: aquí solo está lo que se mueve. */
+   La página se lee entera sin este fichero. El armario de la portada está en armario.js. */
 {
-  const quieto = matchMedia('(prefers-reduced-motion: reduce)');
   const limita = (v, max) => Math.max(-max, Math.min(max, v));
+
+  /* ---- Movimiento: manda lo que tenga puesto el sistema. Quien lo tenga quitado puede
+     activarlo solo para esta página con el botón de la portada. ---- */
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)');
+  const botonMovimiento = document.querySelector('[data-movimiento]');
+  let animar = false;
+  try { animar = localStorage.getItem('portfolio.movimiento') === 'si'; } catch { /* sin permiso para guardar */ }
+  const ajustaMovimiento = () => {
+    document.documentElement.classList.toggle('mueve', animar || !quieto.matches);
+    botonMovimiento.hidden = !quieto.matches;
+    botonMovimiento.textContent = animar ? 'Quitar movimiento' : 'Activar movimiento';
+  };
+  ajustaMovimiento();
+  quieto.addEventListener('change', ajustaMovimiento);
+  botonMovimiento.addEventListener('click', () => {
+    animar = !animar;
+    try { localStorage.setItem('portfolio.movimiento', animar ? 'si' : 'no'); } catch { /* solo dura esta visita */ }
+    ajustaMovimiento();
+  });
 
   /* ---- «Hoy» en la línea de tiempo: meses desde septiembre de 2020 ---- */
   const hoy = new Date();
@@ -22,78 +40,6 @@
   addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && menu.classList.contains('abierto')) { abre(false); botonMenu.focus(); }
   });
-
-  /* ---- Cables del armario: cada uno es un muelle con dos puntas fijas.
-     Si el sistema pide menos movimiento, no se mueven solos: solo responden, y más
-     despacio, cuando se les pasa el ratón por encima. ---- */
-  const armario = document.querySelector('.armario');
-  const par = (t) => t.split(',').map(Number);
-  const cables = [...armario.querySelectorAll('.cable')].map((g) => {
-    const [ax, ay] = par(g.dataset.a);
-    const [bx, by] = par(g.dataset.b);
-    return {
-      ax, ay, bx, by, h: +g.dataset.h, o: +g.dataset.o, t: +g.dataset.t,
-      x: 0, y: 0, vx: 0, vy: 0,
-      trazos: g.querySelectorAll('path'),
-      bandera: armario.querySelector(`[data-de="${g.id}"]`),
-    };
-  });
-
-  const dibuja = (c) => {
-    const x1 = c.ax + c.o + c.x, y1 = c.ay + c.h + c.y;
-    const x2 = c.bx + c.o + c.x, y2 = c.by - c.h + c.y;
-    const d = `M${c.ax} ${c.ay}C${x1.toFixed(1)} ${y1.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)} ${c.bx} ${c.by}`;
-    for (const p of c.trazos) p.setAttribute('d', d);
-    if (!c.bandera) return;
-    const t = c.t, u = 1 - t, k0 = u * u * u, k1 = 3 * u * u * t, k2 = 3 * u * t * t, k3 = t * t * t;
-    const bx = k0 * c.ax + k1 * x1 + k2 * x2 + k3 * c.bx;
-    const by = k0 * c.ay + k1 * y1 + k2 * y2 + k3 * c.by;
-    c.bandera.setAttribute('transform', `translate(${bx.toFixed(1)} ${by.toFixed(1)}) rotate(${(c.x * 0.4).toFixed(1)})`);
-  };
-
-  let cuadro = 0;
-  const paso = () => {
-    let vivo = false;
-    for (const c of cables) {
-      c.vx = (c.vx - c.x * 0.05) * 0.94;
-      c.vy = (c.vy - c.y * 0.07) * 0.92;
-      c.x = limita(c.x + c.vx, 46);
-      c.y = limita(c.y + c.vy, 30);
-      if (Math.abs(c.x) + Math.abs(c.vx) + Math.abs(c.y) + Math.abs(c.vy) > 0.08) vivo = true;
-      else c.x = c.y = c.vx = c.vy = 0;
-      dibuja(c);
-    }
-    cuadro = vivo ? requestAnimationFrame(paso) : 0;
-  };
-  const empuja = (c, dx, dy) => {
-    c.vx += dx; c.vy += dy;
-    if (!cuadro) cuadro = requestAnimationFrame(paso);
-  };
-
-  let antes = null;
-  armario.addEventListener('pointermove', (e) => {
-    const r = armario.getBoundingClientRect(), k = 560 / r.width;
-    const p = { x: (e.clientX - r.left) * k, y: (e.clientY - r.top) * k };
-    if (antes && p.y > 90 && p.y < 240) {
-      const fuerza = quieto.matches ? 0.5 : 1;
-      for (const c of cables) {
-        const cerca = 1 - Math.abs(p.x - (c.ax + c.bx) / 2 - c.x * 0.75) / 34;
-        if (cerca > 0) empuja(c, limita((p.x - antes.x) * 0.16, 4) * cerca * fuerza, limita((p.y - antes.y) * 0.1, 2.5) * cerca * fuerza);
-      }
-    }
-    antes = p;
-  });
-  armario.addEventListener('pointerleave', () => { antes = null; });
-
-  let alto = scrollY;
-  addEventListener('scroll', () => {
-    const d = scrollY - alto;
-    alto = scrollY;
-    if (quieto.matches || scrollY > innerHeight * 1.4) return;
-    cables.forEach((c, n) => empuja(c, limita(d * 0.012, 0.9) * (n % 2 ? 1 : -1), limita(-d * 0.02, 1.4)));
-  }, { passive: true });
-
-  if (!quieto.matches) cables.forEach((c, n) => empuja(c, (n % 2 ? 1 : -1) * (2 + (n % 4)), 1.5));
 
   /* ---- Consola: las cuatro webs en la misma pantalla. En el móvil no se usa:
      los enlaces abren cada demo a página completa. ---- */

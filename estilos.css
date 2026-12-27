@@ -1,7 +1,8 @@
 /* Portfolio de Juan Agustín Muñoz Ramírez
-   1. Colores y base   2. Barra y portada   3. Probar las webs
-   4. Proyectos        5. Trayectoria       6. Certificados y herramientas
-   7. Prácticas        8. Contacto y pie    9. Visor de capturas */
+   1. Colores y base   2. Barra y portada     3. Probar las webs
+   4. Proyectos        5. Trayectoria         6. Aptitudes, actitudes y certificados
+   7. Prácticas        8. Contacto y pie      9. Visor de capturas
+   10. Lo que pasa al quitar un cable */
 
 /* ---------- 1. Colores y base ---------- */
 :root {
@@ -16,13 +17,14 @@
   --lado: max(5vw, 16px);
   --ancho: 1240px; /* ancho máximo del contenido */
   --fuente: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; /* solo el terminal */
   --hoy: 75.8; /* meses desde septiembre de 2020; lo actualiza portfolio.js */
 }
 @media screen and (prefers-color-scheme: dark) {
   :root { --fondo: #15171a; --papel: #1e2125; --tinta: #f1f2ef; --suave: #adb3b8; --linea: #3a3f44; }
 }
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 60px; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: 60px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--fondo); color: var(--tinta);
   font: 400 17px/1.55 var(--fuente); overflow-x: clip;
@@ -60,26 +62,80 @@ a:hover { text-decoration-thickness: 4px; }
 .barra nav { display: flex; gap: 4px; margin-right: -12px; }
 .barra nav a { padding: 10px 12px; text-decoration: none; font-weight: 550; font-size: 16px; border-radius: 6px; }
 .barra nav a:hover { background: var(--tinta); color: var(--fondo); }
+/* la luz de cada sección: se apaga si alguien desenchufa su cable */
+.barra nav a::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 8px 2px 0; border-radius: 50%; background: var(--led); }
+.barra nav a.caido::before { background: #8b939b; }
 .boton-menu { display: none; }
 
 .portada { overflow: hidden; border-bottom: 1px solid var(--linea); }
 .portada .dentro {
-  display: grid; grid-template-columns: minmax(0, 1fr) min(540px, 46vw); gap: clamp(24px, 4vw, 72px); align-items: center;
-  height: clamp(540px, 100svh - 60px, 660px);
+  display: grid; grid-template: 1fr auto auto 1fr / minmax(0, 1fr) min(540px, 46vw); column-gap: clamp(24px, 4vw, 72px);
+  min-height: clamp(540px, 100svh - 60px, 660px);
 }
-.presenta { display: grid; gap: 18px; padding-block: 24px; }
+.presenta { grid-area: 2 / 1; display: grid; gap: 16px; padding-top: 20px; }
 .presenta h1 { font-size: clamp(38px, 5vw, 68px); font-weight: 820; font-stretch: 112%; line-height: .98; letter-spacing: -.03em; }
 .presenta p { max-width: 34em; font-size: 18px; }
 .presenta .rol { font-size: clamp(20px, 2vw, 25px); font-weight: 600; line-height: 1.25; }
-.botones { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 10px; }
+.botones { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px; }
 
-.armario { display: block; width: 100%; height: auto; align-self: start; margin-top: 14px; touch-action: pan-y; }
+/* El armario llena su columna y el suelo de la portada lo corta */
+.rack { grid-area: 1 / 2 / -1 / 3; position: relative; }
+.armario { position: absolute; top: 14px; left: 0; width: 100%; height: calc(100% - 14px); touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .armario .numeros { font: 700 8.5px var(--fuente); text-anchor: middle; fill: #3a3f45; }
-.armario .leds circle { fill: var(--led); animation: parpadeo var(--r) steps(2, jump-none) infinite; }
+.armario .leds circle { fill: var(--led); transition: fill .15s; }
+.mueve .armario .leds circle { animation: parpadeo var(--r) steps(2, jump-none) infinite; }
 @keyframes parpadeo { 50% { opacity: .2; } }
-.cable path { fill: none; stroke-width: 7; stroke-linecap: round; }
+.armario .leds .apagado { fill: #6f7a72; animation: none !important; }
+.armario .leds .ambar { fill: #ff9d00; animation: none !important; }
+.armario .leds .tormenta { fill: #ff9d00; animation-duration: .36s !important; }
+.sin-servidor .armario .discos circle { fill: #46514a; animation: none; }
+/* los discos arrancan uno detrás de otro */
+.discos circle:nth-child(2) { transition-delay: .12s; } .discos circle:nth-child(3) { transition-delay: .24s; } .discos circle:nth-child(4) { transition-delay: .36s; }
+.discos circle:nth-child(5) { transition-delay: .48s; } .discos circle:nth-child(6) { transition-delay: .6s; } .discos circle:nth-child(7) { transition-delay: .72s; }
+.discos circle:nth-child(8) { transition-delay: .84s; } .discos circle:nth-child(9) { transition-delay: .96s; }
+.cable > path { fill: none; stroke-width: 7; stroke-linecap: round; }
+.cable .color { stroke: var(--c); }
 .cable .sombra { stroke: #000; stroke-opacity: .5; transform: translate(4px, 6px); }
 .cable .brillo { stroke: #fff; stroke-opacity: .5; stroke-width: 1.6; transform: translateX(-1.7px); }
+.subida > path { stroke-width: 8; stroke-linecap: butt; }
+.subida .sombra { transform: translate(-4px, 5px); }
+.subida .brillo { stroke: #a9aea9; stroke-opacity: 1; stroke-width: 1.8; transform: translateX(2.2px); }
+/* la clavija entera solo se ve cuando está fuera del puerto */
+.bota { fill: var(--b); }
+.puesto use { display: none; }
+.agarre { fill: #0000; cursor: grab; touch-action: none; }
+.conector:hover .bota { stroke: #fff; stroke-width: 1.5; }
+.cogiendo, .cogiendo .agarre { cursor: grabbing; }
+.marcas rect { fill: none; }
+.marcas .libre { stroke: var(--led); stroke-width: 2; }
+.marcas .diana { fill: #2fd66b66; stroke-width: 4; }
+.aro { fill: none; stroke: var(--led); stroke-width: 2.5; }
+.mueve .aro { animation: aro 1.6s ease-out infinite; }
+@keyframes aro { from { r: 12px; opacity: 1; } to { r: 32px; opacity: 0; } }
+.sin-senal { display: none; }
+.sin-senal text { font: 650 25px var(--fuente); text-anchor: middle; fill: #fff; }
+.sin-senal .pequeno { font-size: 13.5px; font-weight: 500; }
+
+/* Terminal: es negro en los dos temas, como la pantalla de una consola */
+.terminal {
+  --foco: #6ea2ff; grid-area: 3 / 1; max-width: 600px; margin-block: 24px; border-radius: 6px;
+  background: #0b0d0e; color: #cfd6ce; font: 400 14px/1.5 var(--mono); box-shadow: 0 0 0 1px #30363b;
+}
+.terminal[hidden] { display: none; }
+.terminal:focus-within { box-shadow: 0 0 0 2px var(--foco); }
+.salida { height: clamp(68px, 100svh - 566px, 132px); overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 0; scrollbar-width: thin; scrollbar-color: #4b535a #0000; }
+.salida p { max-width: none; font-size: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
+.salida .orden { color: #fff; }
+.salida .aviso { color: #ffc14d; }
+.salida .mal { color: #ff948b; }
+.salida .bien { color: var(--led); }
+.terminal form { display: flex; align-items: center; gap: 9px; padding: 2px 16px 8px; }
+.terminal label { color: var(--led); }
+.terminal input { flex: 1; padding: 6px 0; border: 0; background: none; color: #fff; font: 400 16px/1.3 var(--mono); outline: 0; }
+.terminal input::placeholder { color: #87919a; opacity: 1; }
+.teclas { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px 12px; }
+.teclas button { min-height: 40px; padding: 0 14px; border: 0; border-radius: 4px; background: #2a3035; color: #f1f2ef; font: 600 15px/1 var(--fuente); box-shadow: inset 0 1px #525b63; cursor: pointer; }
+.teclas button:hover { background: #d4241c; box-shadow: none; }
 .bandera rect { fill: #fbfbf8; stroke: #0004; }
 .bandera path { stroke: #c9cdc7; }
 .bandera text { font: 650 13.5px var(--fuente); text-anchor: middle; fill: #15171a; }
@@ -200,21 +256,27 @@ a:hover { text-decoration-thickness: 4px; }
 }
 .estudios .pista i { background: var(--tinta); }
 
-/* ---------- 6. Certificados y herramientas ---------- */
-.certificados { background: var(--papel); padding-block: clamp(52px, 7vw, 100px); }
-.certificados h2 { max-width: 17em; }
+/* ---------- 6. Aptitudes, actitudes y certificados ---------- */
+.aptitudes { background: var(--papel); padding-block: clamp(52px, 7vw, 100px); }
 .entrada { padding-top: 12px; }
 .grupos { display: grid; grid-template-columns: 1fr 1fr; gap: 34px clamp(28px, 5vw, 80px); padding-top: 36px; }
 .grupos h3 { padding-bottom: 10px; font-size: 22px; font-weight: 750; }
 .grupos li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 11px; border-top: 1px solid var(--linea); }
 .grupos a { font-weight: 550; }
 .grupos span { flex: none; color: var(--suave); font-size: 16px; }
-#herramientas { padding-top: clamp(52px, 7vw, 96px); }
+#actitudes, #certificados { padding-top: clamp(52px, 7vw, 96px); }
 table { width: 100%; margin-top: 26px; border-collapse: collapse; }
-th, td { padding: 14px 24px 14px 0; text-align: left; vertical-align: baseline; border-top: 1px solid var(--linea); }
+th, td { padding: 14px 24px 14px 0; text-align: left; vertical-align: middle; border-top: 1px solid var(--linea); }
 thead th { border: 0; padding-block: 0 8px; color: var(--suave); font-weight: 500; font-size: 16px; }
-tbody th { width: 21%; font-weight: 700; font-size: 19px; }
-td:last-child { width: 32%; padding-right: 0; color: var(--suave); }
+tbody th { width: 21%; font-weight: 700; font-size: 19px; line-height: 1.25; }
+thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: center; }
+/* la misma luz que llevan los puertos de la consola */
+.toma::before { content: ""; display: inline-block; width: 34px; height: 24px; border-radius: 3px; vertical-align: middle; background: radial-gradient(circle, #4e565e 0 3.4px, #0000 4px) #0c0d0e; }
+.toma.si::before { background: radial-gradient(circle, var(--led) 0 3.4px, #2fd66b55 4px, #0000 9px) #0c0d0e; }
+.toma span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.actitudes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px clamp(24px, 3vw, 44px); padding-top: 34px; }
+.actitudes dt { padding-top: 14px; border-top: 3px solid var(--rojo); font-size: 20px; font-weight: 720; line-height: 1.25; }
+.actitudes dd { padding-top: 8px; color: var(--suave); }
 
 /* ---------- 7. Prácticas ---------- */
 .practicas { padding-block: clamp(52px, 7vw, 100px); }
@@ -255,25 +317,45 @@ td:last-child { width: 32%; padding-right: 0; color: var(--suave); }
 #visor div { display: flex; justify-content: flex-end; gap: 10px; padding: 16px 20px; }
 #visor .boton.hueco:hover { background: #f1f2ef; border-color: #f1f2ef; color: #15171a; }
 
-/* ---------- Movimiento (solo si el sistema no pide reducirlo) ---------- */
-@media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) {
-    .proyecto .capturas { animation: entra linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
-    .pista i { transform-origin: 0 50%; animation: crece linear both; animation-timeline: view(); animation-range: cover 3% cover 30%; }
-  }
-  @keyframes entra { from { transform: translateY(60px) scale(.97); } }
-  @keyframes crece { from { transform: scaleX(0); } }
+/* ---------- 10. Lo que pasa al quitar un cable ----------
+   armario.js pone estas clases en <html> y en cada sección */
+.sin-red > :not(.aviso-red) { display: none; }
+.trayectoria.sin-red, .aptitudes.sin-red, .practicas.sin-red { padding-block: 0; }
+.aviso-red { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 22px clamp(24px, 4vw, 56px); align-items: center; width: min(var(--ancho), 100% - 2 * var(--lado)); margin-inline: auto; padding-block: clamp(44px, 6vw, 76px); }
+.aviso-red svg { width: 236px; overflow: visible; }
+.aviso-red path.color { fill: none; stroke: var(--c); stroke-width: 13; stroke-linecap: round; }
+.aviso-red .titular { font-size: clamp(25px, 3vw, 38px); font-weight: 780; font-stretch: 110%; line-height: 1.1; letter-spacing: -.018em; }
+.aviso-red p + p { padding-top: 8px; }
+.contacto .aviso-red .boton { background: #fff; border-color: #fff; color: #15171a; }
+
+.sin-foto .sin-senal { display: block; }
+/* sin diseño, la página se queda en blanco y negro y con la letra que trae el navegador; los cables conservan su color */
+.sin-diseno { --fuente: "Times New Roman", Times, serif; }
+.sin-diseno :is(.presenta, .terminal, main > section:not(.portada), .pie, .armario image) { filter: grayscale(1); }
+.sin-diseno .barra nav a:not(.caido)::before { background: #a3a3a3; }
+/* sin luz queda la linterna, y la pantalla del terminal sigue encendida */
+.apagon { display: none; position: fixed; inset: 0; z-index: 40; pointer-events: none; background: radial-gradient(circle clamp(120px, 15vw, 210px) at var(--x, 50%) var(--y, 40%), #0000 0 40%, #040506d9 82%, #040506f4 100%); }
+.sin-luz .apagon { display: block; }
+.sin-luz .terminal { position: relative; z-index: 41; }
+
+/* ---------- Movimiento ----------
+   portfolio.js pone la clase «mueve» si el sistema no pide reducirlo o si la persona lo activa */
+.mueve { scroll-behavior: smooth; }
+:root:not(.mueve) *, :root:not(.mueve) ::before, :root:not(.mueve) ::after { animation: none !important; transition: none !important; }
+@supports (animation-timeline: view()) {
+  .mueve .proyecto .capturas { animation: entra linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  .mueve .pista i { transform-origin: 0 50%; animation: crece linear both; animation-timeline: view(); animation-range: cover 3% cover 30%; }
 }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  * { animation: none !important; transition: none !important; }
-}
+@keyframes entra { from { transform: translateY(60px) scale(.97); } }
+@keyframes crece { from { transform: scaleX(0); } }
 
 /* ---------- Pantallas grandes ---------- */
 @media (min-width: 1700px) {
   :root { --ancho: 1440px; }
   body { font-size: 18px; }
-  .portada .dentro { grid-template-columns: minmax(0, 1fr) minmax(0, 640px); height: clamp(540px, 100svh - 60px, 740px); }
+  .portada .dentro { grid-template-columns: minmax(0, 1fr) minmax(0, 640px); min-height: clamp(540px, 100svh - 60px, 760px); }
+  .terminal { max-width: 700px; font-size: 15px; }
+  .salida { height: clamp(68px, 100svh - 600px, 160px); }
   .presenta h1 { font-size: 80px; }
   .presenta p { font-size: 20px; }
   .presenta .rol { font-size: 28px; }
@@ -282,6 +364,10 @@ td:last-child { width: 32%; padding-right: 0; color: var(--suave); }
 /* ---------- Tableta y móvil ---------- */
 @media (max-width: 1100px) {
   .anos span { padding-left: 4px; font-size: 13px; }
+  .barra nav { margin-right: -8px; gap: 0; }
+  .barra nav a { padding-inline: 8px; font-size: 15px; }
+  .barra nav a::before { margin-right: 6px; }
+  .actitudes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
   body { font-size: 16.5px; }
@@ -291,15 +377,22 @@ td:last-child { width: 32%; padding-right: 0; color: var(--suave); }
   }
   .barra nav { position: absolute; inset: 60px 0 auto; display: none; flex-direction: column; margin: 0; padding: 6px var(--lado) 18px; background: var(--fondo); box-shadow: 0 24px 24px -18px #0006; }
   .barra nav.abierto { display: flex; }
+  .barra nav { margin: 0; }
   .barra nav a { padding: 13px 0; font-size: 19px; border-radius: 0; border-top: 1px solid var(--linea); }
   .barra nav a:hover { background: none; color: inherit; }
 
-  .portada .dentro { grid-template-columns: minmax(0, 1fr); height: auto; gap: 14px; align-items: start; }
-  .presenta { padding-block: 26px 10px; gap: 14px; }
+  .portada .dentro { grid-template: none / minmax(0, 1fr); min-height: 0; }
+  .presenta { grid-area: auto; padding-block: 26px 24px; gap: 14px; }
   .presenta h1 { font-size: clamp(36px, 10.6vw, 64px); }
   .presenta p { font-size: 17px; }
-  .armario { width: min(100%, 540px); height: auto; aspect-ratio: 560 / 512; margin-inline: auto; }
+  /* el armario ocupa todo el ancho para que las clavijas se cojan bien con el dedo, y el terminal es una pieza más */
+  .rack { grid-area: auto; width: min(104vw, 560px); aspect-ratio: 560 / 512; justify-self: center; }
+  .armario { top: 0; height: 100%; }
   .bandera { display: none; }
+  .terminal { grid-area: auto; width: min(100vw, 540px); max-width: none; justify-self: center; margin-block: 0; border-radius: 0; box-shadow: none; }
+  .terminal:focus-within { box-shadow: inset 0 0 0 2px var(--foco); }
+  .salida { height: 112px; }
+  .aviso-red { grid-template-columns: minmax(0, 1fr); justify-items: start; }
 
   .texto, .pixelea .texto, .partes, .capturas, .mosaico { grid-column: 1 / -1; }
   .proyecto .texto { order: -1; }
@@ -315,6 +408,8 @@ td:last-child { width: 32%; padding-right: 0; color: var(--suave); }
   .que { padding-block: 4px 22px; }
 
   .grupos, .practicas ul { grid-template-columns: minmax(0, 1fr); }
+  tbody th { width: 24%; }
+  thead th:nth-child(n+3), .toma { width: 11%; font-size: 14px; }
   .contacto .dentro { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .contacto .dentro > div { padding-block: 52px 0; }
   .contacto .correo { font-size: clamp(22px, 6.1vw, 46px); }
@@ -326,14 +421,19 @@ td:last-child { width: 32%; padding-right: 0; color: var(--suave); }
 @media print {
   :root { color-scheme: light; }
   * { animation: none !important; print-color-adjust: exact; }
-  .barra, .armario, .botones, .probar, .marco, .proyecto .boton, .roseta { display: none !important; }
+  .barra, .rack, .terminal, .apagon, .botones, .probar, .marco, .proyecto .boton, .roseta { display: none !important; }
   .portada .dentro { display: block; height: auto; }
   .captura, .tabla-tiempo li, .grupos li, .practicas li, tr { break-inside: avoid; }
   h2, h3 { break-after: avoid; }
 }
 @media (max-width: 600px) {
   .partes { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .actitudes { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   thead { position: absolute; left: -999px; }
-  tr { display: grid; gap: 2px; padding-block: 14px; border-top: 1px solid var(--linea); }
-  th, td, tbody th, td:last-child { width: auto; padding: 0; border: 0; }
+  tr { display: grid; grid-template-columns: repeat(3, auto) 1fr; gap: 8px 18px; padding-block: 16px; border-top: 1px solid var(--linea); }
+  th, td, tbody th, .toma { width: auto; padding: 0; border: 0; }
+  tbody th, td:nth-child(2) { grid-column: 1 / -1; }
+  .toma { display: flex; align-items: center; gap: 8px; color: var(--suave); font-size: 15px; }
+  .toma::before { width: 26px; height: 20px; }
+  .toma::after { content: attr(data-l); }
 }
