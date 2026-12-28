@@ -118,7 +118,7 @@
                 <button type="submit" class="btn btn-danger btn-icon" title="${t('Quitar producto')}" aria-label="${t('Quitar')}">✕</button></form></td></tr>`).join('')}</tbody>
           </table></div>
           <p class="cart-card__hint">${t('¿Falta algo? Sigue añadiendo desde el')} <a href="productos.html">${t('catálogo')}</a>.</p></div>`;
-        document.querySelector('.form-extra-producto h4').textContent = t('¿Algún producto más que no esté en el catálogo?');
+        document.querySelector('.form-extra-producto h3').textContent = t('¿Algún producto más que no esté en el catálogo?');
       }
       rellena(form, repite?.antes ?? { producto_solicitado: q.get('producto') ?? '', categoria: q.get('categoria') ?? '' });
       errores(form, document.querySelector('.section > .container'));
@@ -154,7 +154,7 @@
       const n = [D.productos.length, D.solicitudes.length, D.solicitudes.filter((s) => s.estado === 'Pendiente').length, D.mensajes.filter((m) => !m.leido).length];
       document.querySelectorAll('.stat-card__value').forEach((c, i) => { c.textContent = n[i]; });
       document.querySelector('table.data tbody').innerHTML = u.map((s) => `<tr><td>${e(s.nombre_cliente)}</td><td>${e(s.producto_solicitado)}</td><td>${e(s.cantidad || '—')}</td>
-        <td><span class="estado estado--${slug(s.estado)}">${e(s.estado)}</span></td><td>${fecha(s.fecha_solicitud)}</td><td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon">Ver</a></td></tr>`).join('') || vacio(6, 'Todavía no hay solicitudes.');
+        <td><span class="estado estado--${slug(s.estado)}">${e(s.estado)}</span></td><td>${fecha(s.fecha_solicitud)}</td><td><a href="solicitudes_admin.html" class="btn btn-soft btn-icon" aria-label="Ver la solicitud de ${e(s.nombre_cliente)}">Ver</a></td></tr>`).join('') || vacio(6, 'Todavía no hay solicitudes.');
     },
     solicitudes_admin() {
       const filtro = ESTADOS.includes(q.get('estado')) ? q.get('estado') : '';
@@ -169,7 +169,7 @@
             <td>${e(s.producto_solicitado)}<br><small style="color:var(--muted)">${e(s.categoria)}</small></td><td>${e(s.cantidad || '—')}</td>
             <td><form method="post" action="solicitudes_admin.html"><input type="hidden" name="accion" value="estado"><input type="hidden" name="id" value="${s.id}">
               <select name="estado" class="estado-select estado--${slug(s.estado)}" aria-label="Estado de la solicitud" onchange="this.form.submit()">${ESTADOS.map((x) => `<option ${x === s.estado ? 'selected' : ''}>${x}</option>`).join('')}</select></form></td>
-            <td><div class="row-actions"><button class="btn btn-soft btn-icon" data-modal-open="modalDetalle" data-detalle-target="detalle-${s.id}">Ver</button>
+            <td><div class="row-actions"><button class="btn btn-soft btn-icon" data-modal-open="modalDetalle" data-detalle-target="detalle-${s.id}" aria-label="Ver la solicitud de ${e(s.nombre_cliente)}">Ver</button>
               ${boton('solicitudes_admin.html', { accion: 'eliminar', id: s.id }, 'btn btn-danger btn-icon', 'Eliminar', `¿Eliminar la solicitud de «${s.nombre_cliente}»?`)}</div>
               <div id="detalle-${s.id}" hidden>${fila('Cliente', e(s.nombre_cliente))}${fila('Contacto', e(s.persona_contacto))}${fila('Teléfono', e(s.telefono))}${fila('Email', e(s.email))}${fila('Dirección', e(s.direccion || '—'))}
                 ${fila('Productos', s.items.map((i) => { const x = [i.cantidad, i.categoria].filter(Boolean).join(' · '); return `• ${e(i.producto)}${x ? ` <small style="color:var(--muted)">(${e(x)})</small>` : ''}<br>`; }).join(''))}
@@ -187,7 +187,7 @@
             <td><strong>${e(m.nombre)}</strong><br><small><a href="mailto:${e(m.email)}">${e(m.email)}</a></small></td>
             <td><span style="color:var(--muted)">${e(m.mensaje.length > 70 ? m.mensaje.slice(0, 69) + '…' : m.mensaje)}</span></td>
             <td><span class="estado estado--${m.leido ? 'entregada">Leído' : 'pendiente">Sin leer'}</span></td>
-            <td><div class="row-actions"><button class="btn btn-soft btn-icon" data-modal-open="modalMensaje" data-detalle-target="mensaje-${m.id}">Ver</button>
+            <td><div class="row-actions"><button class="btn btn-soft btn-icon" data-modal-open="modalMensaje" data-detalle-target="mensaje-${m.id}" aria-label="Ver el mensaje de ${e(m.nombre)}">Ver</button>
               ${boton('mensajes_admin.html', { accion: 'leido', id: m.id, valor: m.leido ? 0 : 1 }, 'btn btn-soft btn-icon', m.leido ? 'Marcar no leído' : 'Marcar leído')}
               ${boton('mensajes_admin.html', { accion: 'eliminar', id: m.id }, 'btn btn-danger btn-icon', 'Eliminar', `¿Eliminar el mensaje de «${m.nombre}»?`)}</div>
               <div id="mensaje-${m.id}" hidden>${fila('Nombre', e(m.nombre))}${fila('Email', e(m.email))}${fila('Fecha', fecha(m.fecha_envio, true))}${fila('Mensaje', saltos(m.mensaje))}</div></td></tr>`).join('')

@@ -28,6 +28,7 @@
     --azul-2:      #1f3a64;   /* azul medio     */
     --azul-3:      #2c4f87;
     --dorado:      #c9a24b;   /* dorado suave   */
+    --dorado-texto: #806119; /* dorado para textos sobre claro: se lee bien */
     --dorado-2:    #e0c178;   /* dorado claro   */
     --beige:       #f7f2e9;   /* beige claro    */
     --beige-2:     #fbf8f1;
@@ -76,7 +77,7 @@ h1, h2, h3, .titulo { font-family: 'Playfair Display', Georgia, serif; color: va
 .section-head { text-align: center; max-width: 720px; margin: 0 auto 55px; }
 .eyebrow {
     display: inline-block; font-family: 'Poppins'; font-weight: 600; letter-spacing: 3px;
-    text-transform: uppercase; font-size: .78rem; color: var(--dorado);
+    text-transform: uppercase; font-size: .78rem; color: var(--dorado-texto);
     margin-bottom: 14px; position: relative;
 }
 .eyebrow::before, .eyebrow::after {
@@ -85,6 +86,8 @@ h1, h2, h3, .titulo { font-family: 'Playfair Display', Georgia, serif; color: va
 }
 .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 16px; }
 .section-head p { color: var(--texto-claro); font-size: 1.05rem; }
+.bg-azul .eyebrow { color: var(--dorado-2); }
+.bg-azul .section-head p, .bg-azul.section-head p { color: var(--beige-2); }
 .text-center { text-align: center; }
 
 /* ============================ 3. BOTONES =========================== */
@@ -176,7 +179,7 @@ h1, h2, h3, .titulo { font-family: 'Playfair Display', Georgia, serif; color: va
 .split .media .media-icon { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 4rem; color: rgba(255,255,255,.55); }
 .split h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: 18px; }
 .split p { color: var(--texto-claro); margin-bottom: 16px; }
-.split .firma { font-family: 'Playfair Display'; font-style: italic; color: var(--dorado); }
+.split .firma { font-family: 'Playfair Display'; font-style: italic; color: var(--dorado-texto); }
 
 /* Lista de chips/valores rápidos */
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
@@ -274,9 +277,9 @@ textarea.form-control { resize: vertical; min-height: 130px; }
     flex: 0 0 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
     background: linear-gradient(135deg, var(--azul), var(--azul-3)); color: var(--dorado-2); font-size: 1.25rem;
 }
-.contacto-item h4 { color: var(--azul); margin-bottom: 3px; font-family: 'Poppins'; font-weight: 600; }
+.contacto-item h3 { color: var(--azul); margin-bottom: 3px; font-family: 'Poppins'; font-weight: 600; }
 .contacto-item p, .contacto-item a { color: var(--texto-claro); }
-.contacto-item a:hover { color: var(--dorado); }
+.contacto-item a:hover { color: var(--dorado-texto); }
 
 .mapa-wrap { border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); line-height: 0; }
 .mapa-wrap iframe { width: 100%; height: 380px; border: 0; }
@@ -342,7 +345,7 @@ textarea.form-control { resize: vertical; min-height: 130px; }
     width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 50%; display: flex; align-items: center;
     justify-content: center; font-size: 1.5rem; color: #fff; background: linear-gradient(135deg, var(--azul), var(--azul-3));
 }
-.valor h4 { color: var(--azul); font-family: 'Playfair Display'; font-size: 1.15rem; }
+.valor h3 { color: var(--azul); font-family: 'Playfair Display'; font-size: 1.15rem; }
 
 .equipo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .persona { text-align: center; }
@@ -354,7 +357,7 @@ textarea.form-control { resize: vertical; min-height: 130px; }
 .persona .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .persona .foto .ph-icon { font-size: 3.5rem; color: rgba(255,255,255,.6); }
 .persona h4 { color: var(--azul); font-size: 1.2rem; }
-.persona .rol { color: var(--dorado); font-weight: 500; font-size: .92rem; }
+.persona .rol { color: var(--dorado-texto); font-weight: 500; font-size: .92rem; }
 
 /* Cita / versículo destacado */
 .cita { text-align: center; max-width: 800px; margin: 0 auto; }
@@ -463,3 +466,6 @@ table.tabla tr:hover td { background: #fafbfc; }
     .admin-main { margin-left: 0; padding: 20px 16px; }
     .admin-layout { flex-direction: column; }
 }
+
+/* Textos que solo oye quien usa un lector de pantalla */
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

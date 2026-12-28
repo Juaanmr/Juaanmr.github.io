@@ -40,7 +40,7 @@
         <h3>${e(ev.titulo)}</h3>
         <div class="meta">${ev.fecha ? `<span>${icono('fa-calendar-day')} ${fecha(ev.fecha)}</span>` : ''}${ev.hora ? `<span>${icono('fa-clock')} ${ev.hora}h</span>` : ''}${ev.lugar ? `<span>${icono('fa-location-dot')} ${e(ev.lugar)}</span>` : ''}</div>
         <p class="desc">${e(corta && ev.descripcion.length > 110 ? ev.descripcion.slice(0, 109) + '…' : ev.descripcion)}</p>
-        <div class="card-foot">${corta ? '<a href="eventos.html" class="btn btn-outline-dark btn-sm">Más información</a>'
+        <div class="card-foot">${corta ? '<a href="eventos.html" class="btn btn-outline-dark btn-sm">Más información<span class="solo-lector"> sobre ' + e(ev.titulo) + '</span></a>'
           : `<a href="#solicitar" class="btn btn-outline-dark btn-sm" data-evento="${e(ev.titulo)}">${icono('fa-circle-info')} Solicitar información</a>`}</div>
       </div>
     </article>`;

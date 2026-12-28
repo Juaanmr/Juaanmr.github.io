@@ -69,10 +69,8 @@ function syncControls(mode) {
   const options = document.querySelectorAll(OPT_SELECTOR);
   options.forEach((option) => {
     const isCurrent = modeOf(option) === mode;
-    option.setAttribute('aria-pressed', String(isCurrent));
-    if (option.getAttribute('role') === 'radio') {
-      option.setAttribute('aria-checked', String(isCurrent));
-    }
+    const estado = option.getAttribute('role') === 'radio' ? 'aria-checked' : 'aria-pressed';
+    option.setAttribute(estado, String(isCurrent));
     option.tabIndex = isCurrent ? 0 : -1;
   });
 }

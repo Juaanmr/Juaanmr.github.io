@@ -11,5 +11,5 @@
 .hero .hero-cta{justify-content:center;}
 .hero h1{font-weight:300;letter-spacing:2px;}
 .kicker{letter-spacing:5px;}
-.btn-primary{background:var(--c2);}
+.btn-primary{background:color-mix(in srgb,var(--c2) 82%,#000);}
 .price-row .val{color:var(--c1);}

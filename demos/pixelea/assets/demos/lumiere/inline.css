@@ -2,5 +2,5 @@
 .ds-1{max-width:680px;}
 .ds-2{margin-left:auto;margin-right:auto;}
 .ds-3{color:var(--txt-dim)}
-.ds-4{color:var(--c1)}
+.ds-4{color:var(--c1-txt)}
 .ds-5{display:flex;align-items:center;gap:18px;}

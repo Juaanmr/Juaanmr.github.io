@@ -85,6 +85,14 @@ window.Demo = (() => {
     });
   };
 
+  /* ---- Une cada etiqueta con el campo que tiene detrás, para que los lectores de pantalla digan su nombre ---- */
+  document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('label:not([for])').forEach((l, i) => {
+    const campo = l.parentElement.querySelector('input:not([type=hidden]), select, textarea');
+    if (l.control || !campo || campo.labels.length) return;
+    campo.id ||= `campo-${i}`;
+    l.htmlFor = campo.id;
+  }));
+
   /* ---- Correo, teléfono y WhatsApp: se cuenta lo que pasaría, sin salir de la demo ---- */
   document.addEventListener('click', (ev) => {
     const a = ev.target.closest?.('a[href]');
