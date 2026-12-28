@@ -16,9 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
+<link rel="preload" href="letra/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilos.css">
 <script src="portfolio.js" defer></script>
 <script src="armario.js" defer></script>
@@ -46,9 +44,9 @@
   <a class="marca" href="#inicio">Juan A. Muñoz</a>
   <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav id="menu" aria-label="Secciones">
+    <a href="#trayectoria">Trayectoria</a>
     <a href="#probar">Probar</a>
     <a href="#proyectos">Proyectos</a>
-    <a href="#trayectoria">Trayectoria</a>
     <a href="#aptitudes">Aptitudes</a>
     <a href="#practicas">Prácticas</a>
     <a href="#contacto">Contacto</a>
@@ -167,6 +165,123 @@
   </div>
 </section>
 
+<!-- ==================== TRAYECTORIA Y CASOS ====================
+     Las barras se colocan en meses contados desde septiembre de 2020:
+     --i es el mes de inicio y --f el de fin (sept. 2020 = 0, sept. 2021 = 12…).
+     --hoy lo calcula portfolio.js, así que «hoy» se mueve solo. -->
+<section class="trayectoria" id="trayectoria" aria-labelledby="t-trayectoria">
+  <div class="dentro">
+    <h2 id="t-trayectoria">Trayectoria</h2>
+    <p class="entrada">Trabajo en informática desde 2022.</p>
+
+    <div class="tabla-tiempo">
+      <div class="anos" aria-hidden="true"><div>
+        <span style="--i:4">2021</span><span style="--i:16">2022</span><span style="--i:28">2023</span><span style="--i:40">2024</span><span style="--i:52">2025</span><span style="--i:64">2026</span><span style="--i:76">2027</span>
+      </div></div>
+
+      <h3 id="trabajo">Trabajo</h3>
+      <ol>
+        <li>
+          <div class="que">
+            <h4>Técnico de TI</h4>
+            <p class="donde">Proteos Biotech (pbserum)<span>Marzo de 2026 – hoy</span></p>
+            <p>Soporte a los usuarios, en su puesto y en remoto. Administro Active Directory, Microsoft 365 y los servidores, y me ocupo de la red: cableado, wifi, VPN y MikroTik. También investigo incidentes, automatizo tareas y escribo la documentación técnica.</p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:66;--f:var(--hoy)"></i></div>
+        </li>
+        <li>
+          <div class="que">
+            <h4>Técnico N2.1 in situ</h4>
+            <p class="donde">Grupo Tecon<span>Septiembre de 2025 – enero de 2026</span></p>
+            <p>Incidencias de segundo nivel en el puesto del usuario, con Freshservice. Altas, bajas y permisos en Active Directory, y reparación de portátiles, sobremesas, impresoras, tabletas y pizarras digitales.</p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:60;--f:65"></i></div>
+        </li>
+        <li>
+          <div class="que">
+            <h4>Desarrollador en prácticas</h4>
+            <p class="donde">Airbus Helicopters<span>Abril – junio de 2024</span></p>
+            <p>Desarrollé una aplicación como proyecto de prácticas del grado superior, dentro del departamento de seguridad de la planta de Albacete.</p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:43;--f:46"></i></div>
+        </li>
+        <li>
+          <div class="que">
+            <h4>Técnico de redes</h4>
+            <p class="donde">In Situ Servicios Informáticos<span>Abril – septiembre de 2022 y junio – septiembre de 2023</span></p>
+            <p>Entré con las prácticas del grado medio, me contrataron ese verano y repetí al siguiente. Cableado, fibra, armarios de comunicaciones, wifi, TPV y cámaras IP, en el local del cliente.</p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:19;--f:25"></i><i style="--i:33;--f:37"></i></div>
+        </li>
+        <li class="breve">
+          <div class="que">
+            <h4>Repartidor de comida a personas mayores</h4>
+            <p class="donde">COPRISER<span>Agosto – septiembre de 2024</span></p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:47;--f:49"></i></div>
+        </li>
+      </ol>
+
+      <h3 id="estudios">Estudios</h3>
+      <ol class="estudios">
+        <li class="breve">
+          <div class="que">
+            <h4>Formación inicial en el sector eólico</h4>
+            <p class="donde">RES<span>Julio de 2025. Trabajo en alturas, polipasto, primeros auxilios y seguridad</span></p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:58;--f:59"></i></div>
+        </li>
+        <li class="breve">
+          <div class="que">
+            <h4>Grado superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</h4>
+            <p class="donde">IES Leonardo da Vinci, Albacete<span>2022 – 2024</span></p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:24;--f:46"></i></div>
+        </li>
+        <li class="breve">
+          <div class="que">
+            <h4>Grado medio en Sistemas Microinformáticos y Redes (SMR)</h4>
+            <p class="donde">IES Leonardo da Vinci, Albacete<span>2020 – 2022</span></p>
+          </div>
+          <div class="pista" aria-hidden="true"><i style="--i:0;--f:22"></i></div>
+        </li>
+      </ol>
+    </div>
+
+    <h2 id="sistemas">Casos de sistemas</h2>
+    <p class="entrada">Tres problemas de los que me he ocupado y cómo quedaron.</p>
+    <div class="casos" role="group" aria-label="Casos de sistemas" tabindex="0">
+      <article>
+        <h3>Un local sin red</h3>
+        <p class="donde">In Situ Servicios Informáticos<span>2022 y 2023</span></p>
+        <dl>
+          <div class="problema"><dt>El problema</dt><dd>Hay que dejar el local listo para trabajar y no tiene red. Sin ella no van ni los TPV, ni las cámaras, ni los ordenadores.</dd></div>
+          <div><dt>Qué hice</dt><dd>Llevé el cable por bandeja, tubo y canaleta, monté el armario y las rosetas, e instalé los puntos de acceso Aruba, el SAI y las cámaras IP.</dd></div>
+          <div class="arreglado"><dt>Cómo quedó</dt><dd>Cada cable de categoría 5e o 6, probado con el comprobador, y la cobertura de la wifi, verificada.</dd></div>
+        </dl>
+      </article>
+      <article>
+        <h3>Una incidencia que no se arregla a distancia</h3>
+        <p class="donde">Grupo Tecon<span>2025 y 2026</span></p>
+        <dl>
+          <div class="problema"><dt>El problema</dt><dd>El primer nivel no ha podido resolverla y el usuario sigue sin poder trabajar.</dd></div>
+          <div><dt>Qué hice</dt><dd>Iba a su puesto y lo dejaba funcionando: reparaba el equipo o la impresora, le preparaba otro o corregía su cuenta y sus permisos en Active Directory.</dd></div>
+          <div class="arreglado"><dt>Cómo quedó</dt><dd>La incidencia, cerrada en Freshservice y con la solución escrita para la próxima vez.</dd></div>
+        </dl>
+      </article>
+      <article>
+        <h3>MySQL no arranca</h3>
+        <p class="donde">Mi servidor de pruebas<span>2026</span></p>
+        <dl>
+          <div class="problema"><dt>El problema</dt><dd>Después de un apagado brusco no abre ninguna de mis webs: la base de datos rechaza la conexión.</dd></div>
+          <div><dt>Qué hice</dt><dd>Leí el registro antes de tocar nada. El servidor se paraba al preparar la replicación, que no uso, por unos ficheros que el apagado dejó a medias. Quité esos ficheros y nada más.</dd></div>
+          <div class="arreglado"><dt>Cómo quedó</dt><dd>Arrancó con todos sus datos, y la solución está escrita en la guía del proyecto por si se repite.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ==================== PROBAR ====================
      Una consola como las de los armarios: un puerto por web y todas en la misma pantalla.
      En el móvil, o sin JavaScript, los mismos enlaces abren cada demo a página completa. -->
@@ -233,7 +348,7 @@
 <section id="proyectos" aria-labelledby="t-proyectos">
   <div class="cabeza dentro">
     <h2 id="t-proyectos">Proyectos</h2>
-    <p>Cuatro webs, de la más reciente a la primera que hice.</p>
+    <p>Cuatro webs, de la más reciente a la primera, y lo que más costó en ellas.</p>
   </div>
 
   <!-- Pixelea -->
@@ -242,20 +357,18 @@
       <div class="texto">
         <h3>Pixelea</h3>
         <p class="dato">2026, en desarrollo</p>
-        <p>Plataforma para un estudio de diseño web. Reúne en una sola aplicación la web pública, un editor de páginas, un sistema para validar webs y un taller de marca.</p>
-        <p class="hecho"><strong>Hecho con</strong> PHP 8.2, MariaDB y JavaScript sin frameworks. Lleva más de 800 pruebas automáticas con PHPUnit y análisis del código con PHPStan.</p>
-        <p><a class="boton" href="demos/pixelea/index.html" data-probar="pixelea">Probar la web</a></p>
+        <p>Plataforma para un estudio de diseño web. Reúne la web pública, un editor para montar tu página a partir de una plantilla, certificados de revisión con código público y un taller que saca iconos, tarjetas y piezas para redes.</p>
+        <p class="hecho"><strong>Hecho con</strong> PHP 8.2, MariaDB y JavaScript sin frameworks. Lleva más de 1.300 pruebas automáticas con PHPUnit y análisis del código con PHPStan.</p>
+        <p class="enlaces"><a class="boton" href="demos/pixelea/index.html" data-probar="pixelea">Probar la web</a> <a href="https://github.com/Juaanmr/pixelea-seguridad">Ver parte del código</a></p>
       </div>
-      <dl class="partes">
-        <div><dt>Web del estudio</dt><dd>Servicios, 26 demos por sector, diagnóstico de webs y petición de presupuesto.</dd></div>
-        <div><dt>Builder</dt><dd>Eliges una de las nueve plantillas, escribes tu contenido y guardas el borrador.</dd></div>
-        <div><dt>Verified</dt><dd>Cada web revisada recibe un código público con fecha, alcance, responsable y caducidad.</dd></div>
-        <div><dt>Brand Studio</dt><dd>Guardas tu marca una vez y salen iconos, firmas, tarjetas y piezas para redes.</dd></div>
-      </dl>
+      <div class="dificil"><h4>Lo que más costó</h4><dl>
+        <div><dt>Un contacto que se perdía en silencio</dt><dd>Si dos formularios chocaban en la base de datos, no se guardaba nada y el visitante leía «gracias» igual. Lo reproduje con dos procesos a la vez, y ahora ese fallo se detecta en lugar de callarse.</dd></div>
+        <div><dt>Un logotipo con código dentro</dt><dd>Un SVG puede esconder un programa, y uno pasó el filtro de subidas. Lo cazó una prueba automática. Ahora se analiza el dibujo entero, porque buscar palabras prohibidas es fácil de engañar.</dd></div>
+      </dl></div>
       <div class="capturas mosaico">
-        <button class="captura" type="button" data-grande="img/pixelea-inicio.webp"><img src="img/pixelea-inicio-m.webp" srcset="img/pixelea-inicio-m.webp 720w, img/pixelea-inicio.webp 1440w" sizes="(max-width: 860px) 92vw, 820px" width="1440" height="900" alt="Portada de Pixelea: «Webs que pasan la prueba», en negro y verde ácido" loading="lazy"></button>
-        <button class="captura" type="button" data-grande="img/pixelea-demos.webp"><img src="img/pixelea-demos-m.webp" width="720" height="450" alt="Galería de demos por sector: barbería, peluquería, taller, restaurante…" loading="lazy"></button>
-        <button class="captura" type="button" data-grande="img/pixelea-plantillas.webp"><img src="img/pixelea-plantillas-m.webp" width="720" height="450" alt="Ficha de la plantilla Meridiano dentro del Builder" loading="lazy"></button>
+        <button class="captura" type="button" data-grande="img/pixelea-inicio.webp"><img src="img/pixelea-inicio-m.webp" srcset="img/pixelea-inicio-m.webp 720w, img/pixelea-inicio-960.webp 960w, img/pixelea-inicio.webp 1440w" sizes="(max-width: 860px) 90vw, (min-width: 1700px) 960px, min(60vw, 825px)" width="1440" height="900" alt="Portada de Pixelea: «Webs que pasan la prueba», en negro y verde ácido" loading="lazy"></button>
+        <button class="captura" type="button" data-grande="img/pixelea-demos.webp"><img src="img/pixelea-demos-480.webp" srcset="img/pixelea-demos-480.webp 480w, img/pixelea-demos-m.webp 720w" sizes="(max-width: 860px) 43vw, (min-width: 1700px) 466px, min(29vw, 401px)" width="720" height="450" alt="Galería de demos por sector: barbería, peluquería, taller, restaurante…" loading="lazy"></button>
+        <button class="captura" type="button" data-grande="img/pixelea-plantillas.webp"><img src="img/pixelea-plantillas-480.webp" srcset="img/pixelea-plantillas-480.webp 480w, img/pixelea-plantillas-m.webp 720w" sizes="(max-width: 860px) 43vw, (min-width: 1700px) 466px, min(29vw, 401px)" width="720" height="450" alt="Ficha de la plantilla Meridiano dentro del Builder" loading="lazy"></button>
       </div>
     </div>
   </article>
@@ -265,27 +378,25 @@
     <div class="dentro">
       <div class="capturas">
         <div class="con-movil">
-          <button class="captura" type="button" data-grande="img/ahm-catalogo.webp"><img src="img/ahm-catalogo-m.webp" srcset="img/ahm-catalogo-m.webp 720w, img/ahm-catalogo.webp 1440w" sizes="(max-width: 860px) 92vw, 700px" width="1440" height="900" alt="Catálogo de AHM con buscador, categorías y filtros sin azúcar y sin gluten" loading="lazy"></button>
-          <button class="captura movil" type="button" data-grande="img/ahm-movil.webp"><img src="img/ahm-movil.webp" width="390" height="844" alt="El catálogo de AHM en un móvil" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/ahm-catalogo.webp"><img src="img/ahm-catalogo-m.webp" srcset="img/ahm-catalogo-480.webp 480w, img/ahm-catalogo-m.webp 720w, img/ahm-catalogo-960.webp 960w, img/ahm-catalogo.webp 1440w" sizes="(max-width: 860px) 78vw, (min-width: 1700px) 716px, min(45vw, 616px)" width="1440" height="900" alt="Catálogo de AHM con buscador, categorías y filtros sin azúcar y sin gluten" loading="lazy"></button>
+          <button class="captura movil" type="button" data-grande="img/ahm-movil.webp"><img src="img/ahm-movil-240.webp" srcset="img/ahm-movil-240.webp 240w, img/ahm-movil.webp 390w" sizes="(max-width: 860px) 23vw, (min-width: 1700px) 206px, min(13vw, 177px)" width="390" height="844" alt="El catálogo de AHM en un móvil" loading="lazy"></button>
         </div>
         <div class="tira">
-          <button class="captura" type="button" data-grande="img/ahm-inicio.webp"><img src="img/ahm-inicio-m.webp" width="720" height="450" alt="Portada de AHM, distribución de repostería" loading="lazy"></button>
-          <button class="captura" type="button" data-grande="img/ahm-ficha.webp"><img src="img/ahm-ficha-m.webp" width="720" height="450" alt="Ficha de un producto con su información nutricional" loading="lazy"></button>
-          <button class="captura" type="button" data-grande="img/ahm-panel.webp"><img src="img/ahm-panel-m.webp" width="720" height="450" alt="Panel de administración de AHM con solicitudes de ejemplo" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/ahm-inicio.webp"><img src="img/ahm-inicio-320.webp" srcset="img/ahm-inicio-320.webp 320w, img/ahm-inicio-480.webp 480w, img/ahm-inicio-m.webp 720w" sizes="(max-width: 860px) 28vw, (min-width: 1700px) 265px, min(17vw, 227px)" width="720" height="450" alt="Portada de AHM, distribución de repostería" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/ahm-ficha.webp"><img src="img/ahm-ficha-320.webp" srcset="img/ahm-ficha-320.webp 320w, img/ahm-ficha-480.webp 480w, img/ahm-ficha-m.webp 720w" sizes="(max-width: 860px) 28vw, (min-width: 1700px) 265px, min(17vw, 227px)" width="720" height="450" alt="Ficha de un producto con su información nutricional" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/ahm-panel.webp"><img src="img/ahm-panel-320.webp" srcset="img/ahm-panel-320.webp 320w, img/ahm-panel-480.webp 480w, img/ahm-panel-m.webp 720w" sizes="(max-width: 860px) 28vw, (min-width: 1700px) 265px, min(17vw, 227px)" width="720" height="450" alt="Panel de administración de AHM con solicitudes de ejemplo" loading="lazy"></button>
         </div>
       </div>
       <div class="texto">
         <h3>AHM Repostería</h3>
         <p class="dato">2026</p>
-        <p>Catálogo y gestión de solicitudes para una distribuidora de repostería de Albacete. El cliente elige productos y manda una sola solicitud; la empresa lo lleva todo desde su panel.</p>
-        <ul>
-          <li>55 productos con foto y ficha nutricional, con buscador y filtros sin azúcar y sin gluten.</li>
-          <li>Solicitud de varios productos a la vez, por formulario o por WhatsApp.</li>
-          <li>Catálogo descargable en PDF y web en español e inglés.</li>
-          <li>Panel para gestionar productos, solicitudes y mensajes.</li>
-        </ul>
+        <p>Catálogo y solicitudes de una distribuidora de repostería de Albacete: 55 productos con ficha nutricional, catálogo en PDF, web en español e inglés y un panel para la empresa.</p>
+        <div class="dificil"><h4>Lo que más costó</h4><dl>
+          <div><dt>Quitar el fondo a las fotos</dt><dd>Borrar todo lo blanco se comía parte del producto. El programa empieza por los bordes de la foto y solo quita el blanco que toca el exterior.</dd></div>
+          <div><dt>Dos idiomas sin huecos</dt><dd>El texto en español hace de clave de su traducción. Si falta una, sale en español y la página se sigue leyendo.</dd></div>
+        </dl></div>
         <p class="hecho"><strong>Hecho con</strong> PHP 8.2, MySQL, JavaScript, PHPMailer y FPDF.</p>
-        <p><a class="boton" href="demos/ahm/index.html" data-probar="ahm">Probar la web</a></p>
+        <p class="enlaces"><a class="boton" href="demos/ahm/index.html" data-probar="ahm">Probar la web</a></p>
       </div>
     </div>
   </article>
@@ -296,27 +407,25 @@
       <div class="texto">
         <h3>Visión de&nbsp;Fe Albacete</h3>
         <p class="dato">2026</p>
-        <p>Web de una iglesia evangélica de Albacete, con sus ministerios, eventos y horarios. Se actualiza desde un panel, sin tocar código.</p>
-        <ul>
-          <li>Agenda de eventos con formulario para pedir información.</li>
-          <li>Páginas de ministerios, quiénes somos y contacto.</li>
-          <li>Panel para gestionar eventos, ministerios y mensajes.</li>
-        </ul>
+        <p>Web de una iglesia evangélica de Albacete, con sus ministerios, eventos y horarios.</p>
+        <div class="dificil"><h4>Lo que más costó</h4><dl>
+          <div><dt>Que la lleve quien no programa</dt><dd>Un evento cambia de estado eligiéndolo en la lista, sin abrir su ficha, y la agenda se ordena sola: primero lo confirmado, después lo próximo y al final lo que ya pasó.</dd></div>
+        </dl></div>
         <p class="hecho"><strong>Hecho con</strong> PHP, MySQL y JavaScript.</p>
-        <p><a class="boton" href="demos/vfa/index.html" data-probar="vfa">Probar la web</a></p>
+        <p class="enlaces"><a class="boton" href="demos/vfa/index.html" data-probar="vfa">Probar la web</a></p>
       </div>
       <div class="capturas">
-        <button class="captura" type="button" data-grande="img/vfa-eventos.webp"><img src="img/vfa-eventos-m.webp" srcset="img/vfa-eventos-m.webp 720w, img/vfa-eventos.webp 1440w" sizes="(max-width: 860px) 92vw, 840px" width="1440" height="900" alt="Agenda de Visión de Fe con eventos confirmados, próximos y finalizados" loading="lazy"></button>
+        <button class="captura" type="button" data-grande="img/vfa-eventos.webp"><img src="img/vfa-eventos-m.webp" srcset="img/vfa-eventos-m.webp 720w, img/vfa-eventos-960.webp 960w, img/vfa-eventos.webp 1440w" sizes="(max-width: 860px) 90vw, (min-width: 1700px) 823px, min(52vw, 708px)" width="1440" height="900" alt="Agenda de Visión de Fe con eventos confirmados, próximos y finalizados" loading="lazy"></button>
         <div class="tira">
-          <button class="captura" type="button" data-grande="img/vfa-inicio.webp"><img src="img/vfa-inicio-m.webp" width="720" height="450" alt="Portada de la web de Visión de Fe Albacete" loading="lazy"></button>
-          <button class="captura" type="button" data-grande="img/vfa-ministerios.webp"><img src="img/vfa-ministerios-m.webp" width="720" height="450" alt="Página de ministerios con jóvenes, niños y alabanza" loading="lazy"></button>
-          <button class="captura" type="button" data-grande="img/vfa-panel.webp"><img src="img/vfa-panel-m.webp" width="720" height="450" alt="Panel de administración de Visión de Fe" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/vfa-inicio.webp"><img src="img/vfa-inicio-320.webp" srcset="img/vfa-inicio-320.webp 320w, img/vfa-inicio-480.webp 480w, img/vfa-inicio-m.webp 720w" sizes="(max-width: 860px) 28vw, (min-width: 1700px) 265px, min(17vw, 227px)" width="720" height="450" alt="Portada de la web de Visión de Fe Albacete" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/vfa-ministerios.webp"><img src="img/vfa-ministerios-320.webp" srcset="img/vfa-ministerios-320.webp 320w, img/vfa-ministerios-480.webp 480w, img/vfa-ministerios-m.webp 720w" sizes="(max-width: 860px) 28vw, (min-width: 1700px) 265px, min(17vw, 227px)" width="720" height="450" alt="Página de ministerios con jóvenes, niños y alabanza" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/vfa-panel.webp"><img src="img/vfa-panel-320.webp" srcset="img/vfa-panel-320.webp 320w, img/vfa-panel-480.webp 480w, img/vfa-panel-m.webp 720w" sizes="(max-width: 860px) 28vw, (min-width: 1700px) 265px, min(17vw, 227px)" width="720" height="450" alt="Panel de administración de Visión de Fe" loading="lazy"></button>
         </div>
       </div>
       <div class="versiculo">
         <div>
           <h4>Versículo del Día</h4>
-          <p>Página aparte, publicada en 2025, que enseña un versículo al azar entre 34. Aquí la tienes funcionando.</p>
+          <p>Página aparte, de 2025, que enseña un versículo al azar entre 34.</p>
           <p class="enlaces">
             <button class="boton" type="button" id="otro-versiculo">Otro versículo</button>
             <a href="https://juaanmr.github.io/Versiculo-del-Dia/">Abrir la página</a>
@@ -332,21 +441,16 @@
   <article class="proyecto coches" id="coches">
     <div class="dentro">
       <div class="capturas">
-        <button class="captura" type="button" data-grande="img/coches-inicio.webp"><img src="img/coches-inicio-m.webp" srcset="img/coches-inicio-m.webp 720w, img/coches-inicio.webp 1440w" sizes="(max-width: 860px) 92vw, 700px" width="1440" height="900" alt="Portada de Coches TOPE-GAMA con un coche rojo de noche" loading="lazy"></button>
+        <button class="captura" type="button" data-grande="img/coches-inicio.webp"><img src="img/coches-inicio-m.webp" srcset="img/coches-inicio-m.webp 720w, img/coches-inicio-960.webp 960w, img/coches-inicio.webp 1440w" sizes="(max-width: 860px) 90vw, (min-width: 1700px) 823px, min(52vw, 708px)" width="1440" height="900" alt="Portada de Coches TOPE-GAMA con un coche rojo de noche" loading="lazy"></button>
         <div class="tira dos">
-          <button class="captura" type="button" data-grande="img/coches-catalogo.webp"><img src="img/coches-catalogo-m.webp" width="720" height="450" alt="Catálogo de vehículos del concesionario" loading="lazy"></button>
-          <button class="captura" type="button" data-grande="img/coches-sesion.webp"><img src="img/coches-sesion-m.webp" width="720" height="450" alt="Pantalla para crear una cuenta" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/coches-catalogo.webp"><img src="img/coches-catalogo-480.webp" srcset="img/coches-catalogo-480.webp 480w, img/coches-catalogo-m.webp 720w" sizes="(max-width: 860px) 43vw, (min-width: 1700px) 405px, min(26vw, 347px)" width="720" height="450" alt="Catálogo de vehículos del concesionario" loading="lazy"></button>
+          <button class="captura" type="button" data-grande="img/coches-sesion.webp"><img src="img/coches-sesion-480.webp" srcset="img/coches-sesion-480.webp 480w, img/coches-sesion-m.webp 720w" sizes="(max-width: 860px) 43vw, (min-width: 1700px) 405px, min(26vw, 347px)" width="720" height="450" alt="Pantalla para crear una cuenta" loading="lazy"></button>
         </div>
       </div>
       <div class="texto">
         <h3>Coches TOPE-GAMA</h3>
         <p class="dato">2023, mi primera web</p>
-        <p>Web de un concesionario inventado, para un proyecto de clase de 1.º de DAM. La hicimos entre dos, <a href="https://github.com/DavidHaRz">DavidHaRz</a> y yo.</p>
-        <ul>
-          <li>Catálogo de coches y una página de leyendas.</li>
-          <li>Contacto con formulario y mapa.</li>
-          <li>Registro e inicio de sesión con validación en JavaScript.</li>
-        </ul>
+        <p>Web de un concesionario inventado, para un proyecto de clase de 1.º de DAM. La hicimos entre dos, <a href="https://github.com/DavidHaRz">DavidHaRz</a> y yo. Tiene catálogo, contacto con mapa y registro validado en JavaScript.</p>
         <p class="hecho"><strong>Hecho con</strong> HTML, CSS y JavaScript.</p>
         <p class="enlaces"><a class="boton" href="demos/coches/index.html" data-probar="coches">Probar la web</a> <a href="https://github.com/Juaanmr/Proyecto_LGM">Ver el código</a></p>
       </div>
@@ -354,160 +458,51 @@
   </article>
 </section>
 
-<!-- ==================== TRAYECTORIA ====================
-     Las barras se colocan en meses contados desde septiembre de 2020:
-     --i es el mes de inicio y --f el de fin (sept. 2020 = 0, sept. 2021 = 12…).
-     --hoy lo calcula portfolio.js, así que «hoy» se mueve solo. -->
-<section class="trayectoria" id="trayectoria" aria-labelledby="t-trayectoria">
-  <div class="dentro">
-    <h2 id="t-trayectoria">Trayectoria</h2>
-    <p class="entrada">Trabajo en informática desde 2022.</p>
-
-    <div class="tabla-tiempo">
-      <div class="anos" aria-hidden="true"><div>
-        <span style="--i:4">2021</span><span style="--i:16">2022</span><span style="--i:28">2023</span><span style="--i:40">2024</span><span style="--i:52">2025</span><span style="--i:64">2026</span><span style="--i:76">2027</span>
-      </div></div>
-
-      <h3 id="trabajo">Trabajo</h3>
-      <ol>
-        <li>
-          <div class="que">
-            <h4>Técnico de TI</h4>
-            <p class="donde">Proteos Biotech (pbserum)<span>Marzo de 2026 – hoy</span></p>
-            <p>Soporte a usuarios y reparación de equipos. Administro cuentas, permisos y servidores, y me ocupo de la red: cableado, wifi y conexiones remotas. También investigo incidentes, automatizo tareas y escribo la documentación técnica.</p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:66;--f:var(--hoy)"></i></div>
-        </li>
-        <li>
-          <div class="que">
-            <h4>Técnico N2.1 in situ</h4>
-            <p class="donde">Grupo Tecon<span>Septiembre de 2025 – enero de 2026</span></p>
-            <p>Incidencias de segundo nivel en el puesto del usuario. Instalación y reparación de portátiles, sobremesas, pizarras digitales, tabletas e impresoras, y gestión de cuentas de usuario.</p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:60;--f:65"></i></div>
-        </li>
-        <li>
-          <div class="que">
-            <h4>Repartidor</h4>
-            <p class="donde">COPRISER<span>Agosto – septiembre de 2024</span></p>
-            <p>Reparto de comida a personas mayores.</p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:47;--f:49"></i></div>
-        </li>
-        <li>
-          <div class="que">
-            <h4>Prácticas de DAM</h4>
-            <p class="donde">Airbus Helicopters<span>Abril – junio de 2024</span></p>
-            <p>Prácticas del último curso en el departamento de seguridad de la planta de Albacete.</p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:43;--f:46"></i></div>
-        </li>
-        <li>
-          <div class="que">
-            <h4>Técnico de redes</h4>
-            <p class="donde">In Situ Servicios Informáticos<span>Abril – septiembre de 2022 y junio – septiembre de 2023</span></p>
-            <p>Entré con las prácticas del grado medio, me contrataron ese verano y repetí al siguiente. Cableado, routers, conexiones remotas, máquinas virtuales e inventario.</p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:19;--f:25"></i><i style="--i:33;--f:37"></i></div>
-        </li>
-      </ol>
-
-      <h3 id="estudios">Estudios</h3>
-      <ol class="estudios">
-        <li>
-          <div class="que">
-            <h4>Formación inicial en el sector eólico</h4>
-            <p class="donde">RES<span>Julio de 2025</span></p>
-            <p>Trabajo en alturas, primeros auxilios, manejo de polipasto, seguridad, medio ambiente e introducción al sector.</p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:58;--f:59"></i></div>
-        </li>
-        <li>
-          <div class="que">
-            <h4>Grado superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</h4>
-            <p class="donde">IES Leonardo da Vinci, Albacete<span>2022 – 2024</span></p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:24;--f:46"></i></div>
-        </li>
-        <li>
-          <div class="que">
-            <h4>Grado medio en Sistemas Microinformáticos y Redes (SMR)</h4>
-            <p class="donde">IES Leonardo da Vinci, Albacete<span>2020 – 2022</span></p>
-          </div>
-          <div class="pista" aria-hidden="true"><i style="--i:0;--f:22"></i></div>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-
 <!-- ==================== APTITUDES, ACTITUDES Y CERTIFICADOS ==================== -->
 <section class="aptitudes" id="aptitudes" aria-labelledby="t-aptitudes">
   <div class="dentro">
     <h2 id="t-aptitudes">Aptitudes</h2>
-    <p class="entrada">Qué manejo y dónde lo he usado.</p>
     <table>
-      <thead><tr><th scope="col">Área</th><th scope="col">Qué manejo</th><th scope="col">Trabajo</th><th scope="col">Estudios</th><th scope="col">Proyectos</th></tr></thead>
+      <thead><tr><th scope="col">Área</th><th scope="col">Qué manejo</th><th scope="col">Dónde lo he usado</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Soporte</th><td>Windows, Microsoft 365, Exchange, SharePoint y Teams. Reparación de ordenadores, impresoras, tabletas y móviles.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
-        <tr><th scope="row">Sistemas</th><td>Windows Server, Active Directory, control de acceso por roles (RBAC), Linux y máquinas virtuales con VMware.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
-        <tr><th scope="row">Redes</th><td>Cableado estructurado, fibra óptica, switches, wifi, enrutamiento y VPN, con MikroTik y Cisco.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
-        <tr><th scope="row">Seguridad</th><td>Seguridad de redes, control de accesos e investigación de incidentes.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
-        <tr><th scope="row">Incidencias</th><td>Freshservice, ITIL, solicitudes de servicio, inventario y documentación técnica.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma" data-l="Estudios"><span>No</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
-        <tr><th scope="row">Hardware y electricidad</th><td>Montaje y mantenimiento de equipos, electrónica digital e instalaciones eléctricas.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
-        <tr><th scope="row">Programación</th><td>PHP, JavaScript, HTML, CSS, Java, C# y Git, con pruebas automáticas en PHPUnit.</td><td class="toma" data-l="Trabajo"><span>No</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma si" data-l="Proyectos"><span>Sí</span></td></tr>
-        <tr><th scope="row">Bases de datos</th><td>MySQL y MariaDB, SQL Server, Oracle, MongoDB y Hibernate.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma si" data-l="Proyectos"><span>Sí</span></td></tr>
-        <tr><th scope="row">Automatización e IA</th><td>Automatización de procesos, Claude Code, API de Claude, MCP, Amazon Bedrock y Google Cloud.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma si" data-l="Proyectos"><span>Sí</span></td></tr>
-        <tr><th scope="row">Ofimática</th><td>Word, Excel, PowerPoint y Outlook.</td><td class="toma si" data-l="Trabajo"><span>Sí</span></td><td class="toma si" data-l="Estudios"><span>Sí</span></td><td class="toma" data-l="Proyectos"><span>No</span></td></tr>
+        <tr><th scope="row">Soporte</th><td>Windows y Microsoft 365: Exchange, SharePoint, Teams, Outlook, Word y Excel. Incidencias con Freshservice e ITIL.</td><td class="sitios"><span>Proteos</span> <span>Tecon</span></td></tr>
+        <tr><th scope="row">Sistemas</th><td>Windows Server, Active Directory, control de acceso por roles (RBAC), Linux y máquinas virtuales con VMware.</td><td class="sitios"><span>Proteos</span> <span>Tecon</span> <span>SMR</span></td></tr>
+        <tr><th scope="row">Redes</th><td>Cableado estructurado, fibra óptica, switches, wifi, enrutamiento y VPN, con MikroTik, Aruba y Cisco.</td><td class="sitios"><span>Proteos</span> <span>In Situ</span> <span>SMR</span></td></tr>
+        <tr><th scope="row">Seguridad</th><td>Seguridad de redes, control de accesos e investigación de incidentes.</td><td class="sitios"><span>Proteos</span> <span>SMR</span></td></tr>
+        <tr><th scope="row">Equipos</th><td>Montaje y reparación de ordenadores, impresoras, tabletas, móviles y TPV. Electrónica digital e instalaciones eléctricas.</td><td class="sitios"><span>Proteos</span> <span>Tecon</span> <span>In Situ</span></td></tr>
+        <tr><th scope="row">Programación</th><td>PHP, JavaScript, HTML, CSS, Java, C# y Git, con pruebas automáticas en PHPUnit.</td><td class="sitios"><span>Proyectos</span> <span>Airbus</span> <span>DAM</span></td></tr>
+        <tr><th scope="row">Bases de datos</th><td>MySQL y MariaDB, SQL Server, Oracle, MongoDB y Hibernate.</td><td class="sitios"><span>Proyectos</span> <span>DAM</span></td></tr>
+        <tr><th scope="row">Automatización e IA</th><td>Automatización de procesos, Claude Code, API de Claude, MCP, Amazon Bedrock y Google Cloud.</td><td class="sitios"><span>Proteos</span> <span>Proyectos</span></td></tr>
       </tbody>
     </table>
 
     <h2 id="actitudes">Cómo trabajo</h2>
     <dl class="actitudes">
-      <div><dt>Resolución de problemas</dt><dd>Incidencias de segundo nivel, resueltas en el puesto del usuario.</dd></div>
-      <div><dt>Comunicación</dt><dd>Trato directo con usuarios y clientes, y soltura para hablar en público.</dd></div>
-      <div><dt>Trabajo en equipo</dt><dd>Mi primera web la hicimos entre dos, y aprendí Git en un proyecto de tres.</dd></div>
-      <div><dt>Atención al detalle</dt><dd>Pixelea lleva más de 800 pruebas automáticas, y AHM la ficha nutricional de 55 productos.</dd></div>
-      <div><dt>Constancia</dt><dd>Hice las prácticas en In Situ, me contrataron ese verano y volví al siguiente.</dd></div>
+      <div><dt>Resolución de problemas</dt><dd>En Grupo Tecon me llegaban las incidencias que no se habían podido resolver a distancia.</dd></div>
+      <div><dt>Comunicación</dt><dd>En In Situ trataba con el cliente en su local y le explicaba qué fallaba y cómo quedaba.</dd></div>
+      <div><dt>Constancia</dt><dd>Hice las prácticas en In Situ, me contrataron ese verano y volvieron a contar conmigo al siguiente.</dd></div>
       <div><dt>Ganas de aprender</dt><dd>Diez cursos de Anthropic en 2026, mientras trabajaba.</dd></div>
-      <div><dt>Documentación</dt><dd>Dejo por escrito lo que hago: inventarios, incidencias y documentación técnica.</dd></div>
-      <div><dt>Adaptación</dt><dd>También he repartido comida a personas mayores y me he formado en trabajos en altura.</dd></div>
     </dl>
 
     <h2 id="certificados">Certificados</h2>
-    <p class="entrada">Diez cursos de Anthropic sobre desarrollo con IA, todos de 2026. Cada enlace abre el certificado original.</p>
-    <div class="grupos">
-      <div>
-        <h3>Claude en aplicaciones</h3>
-        <ul>
-          <li><a href="https://verify.skilljar.com/c/ar8u4evqztvy">Building with the Claude API</a><span>Junio</span></li>
-          <li><a href="https://verify.skilljar.com/c/buv79ng858yw">Claude Platform 101</a><span>Septiembre</span></li>
-          <li><a href="https://verify.skilljar.com/c/se4gm7kjit36">AI Capabilities and Limitations</a><span>Septiembre</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Programar con agentes</h3>
-        <ul>
-          <li><a href="https://verify.skilljar.com/c/wu555axds9dz">Claude Code in Action</a><span>Junio</span></li>
-          <li><a href="https://verify.skilljar.com/c/zbgk75z6txye">Claude Code 101</a><span>Julio</span></li>
-          <li><a href="https://verify.skilljar.com/c/7j5cndnzpj6y">Introduction to agent skills</a><span>Julio</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Model Context Protocol (MCP)</h3>
-        <ul>
-          <li><a href="https://verify.skilljar.com/c/d9xhc5oknzsy">Introduction to Model Context Protocol</a><span>Junio</span></li>
-          <li><a href="https://verify.skilljar.com/c/s9zssrpgejru">Model Context Protocol: Advanced Topics</a><span>Septiembre</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>En la nube</h3>
-        <ul>
-          <li><a href="https://verify.skilljar.com/c/f44g5snbrnet">Claude with Amazon Bedrock</a><span>Septiembre</span></li>
-          <li><a href="https://verify.skilljar.com/c/3ti8bst6k329">Claude on Google Cloud</a><span>Septiembre</span></li>
-        </ul>
-      </div>
-    </div>
+    <p class="entrada">Diez cursos de Anthropic sobre desarrollo con IA, de 2026. Cada enlace abre el certificado original.</p>
+    <ul class="certificados">
+      <li><a href="https://verify.skilljar.com/c/ar8u4evqztvy">Building with the Claude API</a><span>Junio</span></li>
+      <li><a href="https://verify.skilljar.com/c/s9zssrpgejru">Model Context Protocol: Advanced Topics</a><span>Septiembre</span></li>
+      <li><a href="https://verify.skilljar.com/c/f44g5snbrnet">Claude with Amazon Bedrock</a><span>Septiembre</span></li>
+    </ul>
+    <details>
+      <summary class="boton hueco"><span>Ver los otros siete</span><span>Ver solo tres</span></summary>
+      <ul class="certificados">
+        <li><a href="https://verify.skilljar.com/c/wu555axds9dz">Claude Code in Action</a><span>Junio</span></li>
+        <li><a href="https://verify.skilljar.com/c/d9xhc5oknzsy">Introduction to Model Context Protocol</a><span>Junio</span></li>
+        <li><a href="https://verify.skilljar.com/c/zbgk75z6txye">Claude Code 101</a><span>Julio</span></li>
+        <li><a href="https://verify.skilljar.com/c/7j5cndnzpj6y">Introduction to agent skills</a><span>Julio</span></li>
+        <li><a href="https://verify.skilljar.com/c/3ti8bst6k329">Claude on Google Cloud</a><span>Septiembre</span></li>
+        <li><a href="https://verify.skilljar.com/c/buv79ng858yw">Claude Platform 101</a><span>Septiembre</span></li>
+        <li><a href="https://verify.skilljar.com/c/se4gm7kjit36">AI Capabilities and Limitations</a><span>Septiembre</span></li>
+      </ul>
+    </details>
   </div>
 </section>
 
@@ -516,34 +511,27 @@
   <div class="dentro">
     <h2 id="t-practicas">Prácticas</h2>
     <p class="entrada">Ejercicios de clase que guardo en GitHub, casi todos de 2.º de DAM.</p>
-
-    <h3>Ficheros y XML en Java</h3>
-    <ul>
-      <li><a href="https://github.com/Juaanmr/Practica_1_Lectura_de_un_archivo_CSV"><strong>Notas medias desde un fichero</strong><span>Lee las notas de una clase y calcula la media de cada alumno.</span><small>Java, octubre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/PreEvaluacionJuanAgustin"><strong>Evaluación inicial</strong><span>Calculadora que controla los errores y alta de clientes en un fichero de texto.</span><small>Java, octubre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/AccesoDOM_JAMR"><strong>XML con DOM</strong><span>Abre un XML de libros, añade y borra nodos y lo guarda en otro fichero.</span><small>Java, noviembre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/AbrirYRecorrerUnXMLConSAX_JAMR"><strong>XML con SAX</strong><span>Recorre el XML de libros y saca los títulos y los datos de cada uno.</span><small>Java, noviembre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/AbrirYRecorrerBooksUnXMLConSAX_JAMR"><strong>XML con SAX, segunda parte</strong><span>El mismo ejercicio con el fichero books.xml.</span><small>Java, diciembre de 2023</small></a></li>
-    </ul>
-
-    <h3>Bases de datos en Java</h3>
-    <ul>
-      <li><a href="https://github.com/Juaanmr/JDBC-MySQL_JAMR"><strong>Primera conexión con JDBC</strong><span>Lista y borra registros de una tabla de videojuegos.</span><small>Java y MySQL, noviembre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/Practica2.1.SentenciasPreparadasYPool_JAMR"><strong>Sentencias preparadas y pool</strong><span>Menú por consola para buscar, añadir y borrar, con un pool de conexiones.</span><small>Java y MySQL, noviembre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/ProyectoConexionBD-MySQL_JAMR"><strong>Altas, bajas y búsquedas</strong><span>Gestión de la tabla de videojuegos desde Java.</span><small>Java y MySQL, diciembre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/HibernateEclipse_JAMR"><strong>Hibernate en Eclipse</strong><span>Clientes y productos mapeados a objetos con Hibernate.</span><small>Java y MySQL, enero de 2024</small></a></li>
-      <li><a href="https://github.com/Juaanmr/HQL-Hibernate_JAMR"><strong>Consultas con HQL</strong><span>Altas y búsquedas con parámetros sobre las mismas tablas.</span><small>Java y MySQL, febrero de 2024</small></a></li>
-      <li><a href="https://github.com/Juaanmr/MongoDB_NoSQL_JAMR"><strong>MongoDB desde Java</strong><span>Inserta y lee documentos en una base de datos NoSQL.</span><small>Java y MongoDB, febrero de 2024</small></a></li>
-      <li><a href="https://github.com/Juaanmr/Practica4.InstalacionDeOracle"><strong>Oracle con tipos objeto</strong><span>Tablas de objetos en Oracle, con altas, consultas y borrados.</span><small>Java y Oracle, febrero de 2024</small></a></li>
-    </ul>
-
-    <h3>Interfaces y primeros pasos</h3>
     <ul>
       <li><a href="https://github.com/Juaanmr/Libros_DI"><strong>Gestión de libros</strong><span>Aplicación de escritorio para añadir, consultar y listar libros guardados en MySQL.</span><small>C# y WPF, noviembre de 2023</small></a></li>
-      <li><a href="practicas/mi-primera-pagina/"><strong>Mi primera página</strong><span>El primer HTML que publiqué con GitHub Pages, tal como lo dejé.</span><small>HTML, octubre de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/Proyecto_de_tres"><strong>Proyecto de tres</strong><span>Ejercicio para aprender a usar Git entre tres compañeros.</span><small>Java, mayo de 2023</small></a></li>
-      <li><a href="https://github.com/Juaanmr/prueba"><strong>Prueba</strong><span>Mis primeras clases en Java subidas a un repositorio.</span><small>Java, abril de 2023</small></a></li>
+      <li><a href="https://github.com/Juaanmr/Practica2.1.SentenciasPreparadasYPool_JAMR"><strong>Sentencias preparadas y pool</strong><span>Menú por consola para buscar, añadir y borrar, con un pool de conexiones.</span><small>Java y MySQL, noviembre de 2023</small></a></li>
+      <li><a href="https://github.com/Juaanmr/HQL-Hibernate_JAMR"><strong>Consultas con HQL</strong><span>Altas y búsquedas con parámetros sobre objetos de Hibernate.</span><small>Java y MySQL, febrero de 2024</small></a></li>
+      <li><a href="https://github.com/Juaanmr/MongoDB_NoSQL_JAMR"><strong>MongoDB desde Java</strong><span>Inserta y lee documentos en una base de datos NoSQL.</span><small>Java y MongoDB, febrero de 2024</small></a></li>
+      <li><a href="https://github.com/Juaanmr/AccesoDOM_JAMR"><strong>XML con DOM</strong><span>Abre un XML de libros, añade y borra nodos y lo guarda en otro fichero.</span><small>Java, noviembre de 2023</small></a></li>
     </ul>
+    <details>
+      <summary class="boton hueco"><span>Ver las otras nueve</span><span>Ver solo cinco</span></summary>
+      <ul>
+        <li><a href="https://github.com/Juaanmr/Practica4.InstalacionDeOracle"><strong>Oracle con tipos objeto</strong><span>Tablas de objetos en Oracle, con altas, consultas y borrados.</span><small>Java y Oracle, febrero de 2024</small></a></li>
+        <li><a href="https://github.com/Juaanmr/HibernateEclipse_JAMR"><strong>Hibernate en Eclipse</strong><span>Clientes y productos mapeados a objetos con Hibernate.</span><small>Java y MySQL, enero de 2024</small></a></li>
+        <li><a href="https://github.com/Juaanmr/ProyectoConexionBD-MySQL_JAMR"><strong>Altas, bajas y búsquedas</strong><span>Gestión de una tabla de videojuegos desde Java.</span><small>Java y MySQL, diciembre de 2023</small></a></li>
+        <li><a href="https://github.com/Juaanmr/JDBC-MySQL_JAMR"><strong>Primera conexión con JDBC</strong><span>Lista y borra registros de la tabla de videojuegos.</span><small>Java y MySQL, noviembre de 2023</small></a></li>
+        <li><a href="https://github.com/Juaanmr/AbrirYRecorrerUnXMLConSAX_JAMR"><strong>XML con SAX</strong><span>Recorre un fichero de libros y saca sus datos. Hay una segunda versión con books.xml, enlazada desde el repositorio.</span><small>Java, noviembre y diciembre de 2023</small></a></li>
+        <li><a href="https://github.com/Juaanmr/Practica_1_Lectura_de_un_archivo_CSV"><strong>Notas medias desde un fichero</strong><span>Lee las notas de una clase y calcula la media de cada alumno.</span><small>Java, octubre de 2023</small></a></li>
+        <li><a href="https://github.com/Juaanmr/PreEvaluacionJuanAgustin"><strong>Evaluación inicial</strong><span>Calculadora que controla los errores y alta de clientes en un fichero de texto.</span><small>Java, octubre de 2023</small></a></li>
+        <li><a href="practicas/mi-primera-pagina/"><strong>Mi primera página</strong><span>El primer HTML que publiqué con GitHub Pages, tal como lo dejé.</span><small>HTML, octubre de 2023</small></a></li>
+        <li><a href="https://github.com/Juaanmr/Proyecto_de_tres"><strong>Proyecto de tres</strong><span>Ejercicio para aprender a usar Git entre tres compañeros.</span><small>Java, mayo de 2023</small></a></li>
+      </ul>
+    </details>
   </div>
 </section>
 
@@ -557,7 +545,8 @@
       <p class="enlaces">
         <a href="https://www.linkedin.com/in/juan-agust%C3%ADn-mu%C3%B1oz-ram%C3%ADrez/">LinkedIn</a>
         <a href="https://github.com/Juaanmr">GitHub</a>
-        <a href="cv/CV-Juan-Agustin-Munoz-Ramirez.pdf" download>Currículum en PDF</a>
+        <a href="cv/CV-Juan-Agustin-Munoz-Ramirez.pdf" download>Currículum de sistemas</a>
+        <a href="cv/CV-Juan-Agustin-Munoz-Ramirez-desarrollo.pdf" download data-cv-desarrollo>Currículum de desarrollo</a>
       </p>
     </div>
     <svg class="roseta" viewBox="0 0 460 380" aria-hidden="true" focusable="false">

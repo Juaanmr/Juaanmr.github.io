@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<!-- GitHub Pages enseña esta página cuando alguien pide una dirección que no existe.
+     Puede salir a cualquier altura (/algo, /algo/mas), por eso sus rutas empiezan por «/» y lleva dentro sus estilos. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Página no encontrada · Juan Agustín Muñoz Ramírez</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/letra/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Archivo"; src: url("/letra/archivo.woff2") format("woff2"); font-weight: 300 900; font-stretch: 62% 125%; font-display: swap; }
+  :root { color-scheme: light dark; --fondo: #e6e8e4; --tinta: #15171a; --suave: #4a5056; --rojo: #d4241c; --sombra: #0002; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #15171a; --tinta: #f1f2ef; --suave: #adb3b8; --sombra: #0006; } }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; min-height: 100svh; background: var(--fondo); color: var(--tinta); font: 400 18px/1.55 "Archivo", "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px; width: min(1240px, 100% - 2 * max(5vw, 16px)); min-height: inherit; margin-inline: auto; }
+  h1 { font-size: clamp(38px, 5.4vw, 72px); font-weight: 820; font-stretch: 112%; line-height: 1.03; letter-spacing: -.02em; text-wrap: balance; }
+  p { max-width: 33em; padding-top: 20px; color: var(--suave); }
+  .enlaces { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px; padding-top: 28px; color: var(--tinta); font-weight: 600; }
+  a { color: inherit; text-decoration-color: var(--rojo); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .enlaces a:not(.boton) { padding-block: 8px; }
+  .boton { padding: 15px 22px; border-radius: 6px; background: var(--rojo); color: #fff; font-weight: 650; line-height: 1.1; text-decoration: none; }
+  :focus-visible { outline: 3px solid #1f6bff; outline-offset: 3px; border-radius: 4px; }
+  svg { display: block; width: 100%; height: 100vh; height: 100svh; max-height: 980px; overflow: visible; touch-action: pan-y; }
+  text { font: 700 24px "Archivo", Arial, sans-serif; text-anchor: middle; }
+  #clavija { cursor: grab; touch-action: none; }
+  #clavija:active { cursor: grabbing; }
+  #luz { fill: #ff9d00; animation: avisa 1.1s steps(2, jump-none) infinite; }
+  .puesto #luz { fill: #2fd66b; animation: none; }
+  @keyframes avisa { from { opacity: 1; } to { opacity: .25; } }
+  @media (max-width: 800px) {
+    main { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 0; padding-bottom: 40px; }
+    svg { order: -1; height: 56vh; height: 56svh; min-height: 330px; }
+  }
+  @media (prefers-reduced-motion: reduce) { #luz { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <h1>Este cable no llega a ningún sitio</h1>
+    <p>La página que buscas no existe o ha cambiado de dirección. Enchufa el cable y vuelves a la portada.</p>
+    <p class="enlaces"><a class="boton" id="portada" href="/">Ir a la portada</a> <a href="/#probar">Probar las webs</a> <a href="/#contacto">Contactar</a></p>
+  </div>
+
+  <svg viewBox="0 0 520 720" aria-hidden="true" focusable="false">
+    <!-- la roseta -->
+    <rect x="78" y="306" width="300" height="300" rx="20" fill="var(--sombra)"/>
+    <rect x="66" y="292" width="300" height="300" rx="20" fill="#f3f4f1"/><rect x="66" y="292" width="300" height="300" rx="20" fill="none" stroke="#fff" stroke-width="3"/>
+    <rect x="88" y="314" width="256" height="256" rx="9" fill="#e3e6e1"/>
+    <rect x="112" y="334" width="208" height="34" rx="3" fill="#fff"/><text x="216" y="360" fill="#15171a">404</text>
+    <g id="boca"><rect x="110" y="392" width="94" height="112" rx="5" fill="#c9cec8"/><path d="M124 406h66v50h-14v11h-10v10h-18v-10h-10v-11h-14z" fill="#0a0b0c"/><path d="M135 406v16M142 406v16M149 406v16M157 406v16M164 406v16M171 406v16M179 406v16" stroke="#c9a24a" stroke-width="2.6"/></g>
+    <use href="#boca" x="118"/>
+    <circle cx="157" cy="534" r="7" fill="#9aa09a"/><circle id="luz" cx="275" cy="534" r="7"/>
+    <!-- el cable: su forma la calcula el script; sin él, cuelga quieto -->
+    <g fill="none" stroke-linecap="round">
+      <path class="hilo" d="M470-60C470 90 470 60 470 190" stroke="var(--sombra)" stroke-width="17" transform="translate(9 12)"/>
+      <path class="hilo" d="M470-60C470 90 470 60 470 190" stroke="#1d5fd6" stroke-width="17"/>
+      <path class="hilo" d="M470-60C470 90 470 60 470 190" stroke="#6c9cf0" stroke-width="3.5" transform="translate(-4 0)"/>
+    </g>
+    <!-- la clavija, dibujada con la punta hacia arriba y el origen donde entra el cable -->
+    <g id="clavija" transform="translate(470 190) rotate(180)">
+      <rect x="-60" y="-110" width="120" height="150" fill="#0000"/>
+      <rect x="-23" y="-92" width="46" height="66" rx="4" fill="#dfe6ea"/><rect x="-23" y="-92" width="46" height="66" rx="4" fill="none" stroke="#a9b4ba" stroke-width="1.5"/>
+      <path d="M-16-88v22M-10.5-88v22M-5-88v22M.5-88v22M6-88v22M11.5-88v22M17-88v22" stroke="#c9a24a" stroke-width="2.8"/>
+      <rect x="-8" y="-60" width="16" height="30" rx="3" fill="#c3ced4"/>
+      <rect x="-18" y="-36" width="36" height="44" rx="7" fill="#1d5fd6"/><path d="M-10-26h20M-10-17h20M-10-8h20" stroke="#0f3f99" stroke-width="2.6"/>
+    </g>
+  </svg>
+</main>
+<script>
+(() => {
+  const svg = document.querySelector('svg'), clavija = document.getElementById('clavija'), hilos = document.querySelectorAll('.hilo');
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const suelta = { x: 470, y: 190, g: 180 }; // colgando del techo
+  const puesta = { x: 275, y: 492, g: 0 }; // dentro de la toma de la derecha
+  let ahora = { ...suelta }, cuadro = 0, fin = false;
+
+  const pinta = ({ x, y, g }) => {
+    ahora = { x, y, g };
+    const a = g * Math.PI / 180, tira = 90 + 60 * (1 - g / 180); // el cable sale por detrás de la clavija
+    const d = `M470-60C470 ${Math.max(60, y * .55)} ${x - Math.sin(a) * tira} ${y + Math.cos(a) * tira} ${x} ${y}`;
+    hilos.forEach((h) => h.setAttribute('d', d));
+    clavija.setAttribute('transform', `translate(${x} ${y}) rotate(${g})`);
+  };
+  const mueve = (dura, paso, luego) => {
+    cancelAnimationFrame(cuadro);
+    const t0 = performance.now();
+    const sigue = (t) => { const k = Math.min(1, Math.max(0, (t - t0) / dura)); paso(k); if (k < 1) cuadro = requestAnimationFrame(sigue); else luego?.(); };
+    cuadro = requestAnimationFrame(sigue);
+  };
+  const hacia = (meta, dura, luego) => {
+    const de = { ...ahora };
+    mueve(dura, (k) => { const s = k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2; pinta({ x: de.x + (meta.x - de.x) * s, y: de.y + (meta.y - de.y) * s, g: de.g + (meta.g - de.g) * s }); }, luego);
+  };
+  // el balanceo de un cable que se acaba de soltar: se va parando
+  const balancea = () => mueve(5200, (k) => { const v = Math.sin(k * 26) * (1 - k) ** 2; pinta({ x: suelta.x - 34 * v, y: suelta.y - 5 * Math.abs(v), g: suelta.g + 15 * v }); });
+  const enchufa = () => {
+    if (fin) return;
+    fin = true;
+    const ve = () => { document.body.classList.add('puesto'); setTimeout(() => { location.href = '/'; }, quieto ? 250 : 520); };
+    if (quieto) { pinta(puesta); ve(); } else hacia(puesta, 700, ve);
+  };
+
+  document.getElementById('portada').addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    enchufa();
+  });
+  addEventListener('pageshow', (e) => { if (e.persisted) { fin = false; document.body.classList.remove('puesto'); pinta(suelta); } });
+
+  // arrastrarla con el ratón o con el dedo
+  const punto = (e) => new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+  const falta = (p) => Math.hypot(p.x - puesta.x, p.y - puesta.y);
+  clavija.addEventListener('pointerdown', (e) => {
+    if (fin) return;
+    e.preventDefault();
+    cancelAnimationFrame(cuadro);
+    clavija.setPointerCapture(e.pointerId);
+    const p = punto(e), dx = ahora.x - p.x, dy = ahora.y - p.y;
+    let movida = false;
+    const lleva = (ev) => {
+      const q = punto(ev), n = { x: q.x + dx, y: q.y + dy };
+      movida ||= Math.hypot(q.x - p.x, q.y - p.y) > 5;
+      pinta({ ...n, g: 180 * Math.min(1, Math.max(0, (falta(n) - 50) / 230)) });
+    };
+    const deja = () => {
+      clavija.removeEventListener('pointermove', lleva);
+      if (!movida || falta(ahora) < 95) enchufa(); // un toque también vale
+      else if (quieto) pinta(suelta);
+      else hacia(suelta, 420, balancea);
+    };
+    clavija.addEventListener('pointermove', lleva);
+    clavija.addEventListener('pointerup', deja, { once: true });
+    clavija.addEventListener('pointercancel', deja, { once: true });
+  });
+
+  pinta(suelta);
+  if (!quieto) balancea();
+})();
+</script>
+</body>
+</html>

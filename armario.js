@@ -531,7 +531,8 @@
       'averia         provoca una avería para que la arregles',
       'todo           lo conecta todo',
       'ping           prueba la conexión',
-      'cv             descarga mi currículum',
+      'cv             descarga mi currículum de sistemas',
+      'cv desarrollo  descarga el de desarrollo',
       'quien          quién soy',
       'contacto       cómo escribirme',
       'limpia         borra esta pantalla',
@@ -569,7 +570,11 @@
         escribe(`Respuesta de ${location.host}: ${Math.max(1, Math.round(performance.now() - t))} ms`);
       }
     },
-    cv: () => { document.querySelector('[data-cv]').click(); escribe('Currículum descargado.'); },
+    cv: (que = '') => {
+      const des = que.startsWith('des');
+      document.querySelector(des ? '[data-cv-desarrollo]' : '[data-cv]').click();
+      escribe(`Currículum de ${des ? 'desarrollo' : 'sistemas'} descargado.`);
+    },
     quien: () => escribe(`${document.querySelector('h1').textContent}. ${document.querySelector('.rol').textContent}.`),
     contacto: () => escribe([...document.querySelectorAll('.contacto .correo a, .contacto .enlaces a:not([download])')].map((a) => (a.closest('.correo') ? a.textContent : decodeURI(a.href))).join('\n')),
     limpia: () => salida.replaceChildren(),

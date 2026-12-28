@@ -1,10 +1,15 @@
 /* Portfolio de Juan Agustín Muñoz Ramírez
    1. Colores y base   2. Barra y portada     3. Probar las webs
-   4. Proyectos        5. Trayectoria         6. Aptitudes, actitudes y certificados
+   4. Proyectos        5. Trayectoria y casos  6. Aptitudes, actitudes y certificados
    7. Prácticas        8. Contacto y pie      9. Visor de capturas
    10. Lo que pasa al quitar un cable */
 
 /* ---------- 1. Colores y base ---------- */
+@font-face { font-family: "Archivo"; src: url("letra/archivo.woff2") format("woff2"); font-weight: 300 900; font-stretch: 62% 125%; font-display: swap; }
+/* Mientras llega la letra se ve Arial, ajustada a la misma anchura para que el texto no salte de sitio al cambiar */
+@font-face { font-family: "Reserva"; src: local("Arial"), local("Roboto"); font-weight: 300 599; size-adjust: 98.5%; }
+@font-face { font-family: "Reserva"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"); font-weight: 600 900; size-adjust: 99%; }
+@font-face { font-family: "Reserva ancha"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"); font-weight: 600 900; size-adjust: 113%; }
 :root {
   color-scheme: light dark;
   --fondo: #e6e8e4;
@@ -16,7 +21,8 @@
   --led: #2fd66b;
   --lado: max(5vw, 16px);
   --ancho: 1240px; /* ancho máximo del contenido */
-  --fuente: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --fuente: "Archivo", "Reserva", Arial, sans-serif;
+  --fuente-ancha: "Archivo", "Reserva ancha", Arial, sans-serif; /* títulos */
   --mono: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; /* solo el terminal */
   --hoy: 75.8; /* meses desde septiembre de 2020; lo actualiza portfolio.js */
 }
@@ -31,7 +37,7 @@ body {
 }
 h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
-h1, h2, h3 { font-stretch: 110%; letter-spacing: -.018em; line-height: 1.05; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--fuente-ancha); font-stretch: 110%; letter-spacing: -.018em; line-height: 1.05; text-wrap: balance; }
 h2 { font-size: clamp(32px, 4vw, 50px); font-weight: 780; }
 p, li, dd { text-wrap: pretty; }
 img, svg { max-width: 100%; }
@@ -50,6 +56,12 @@ a:hover { text-decoration-thickness: 4px; }
 .boton:active { transform: none; }
 .boton.hueco { background: transparent; border-color: currentColor; color: inherit; }
 .boton.hueco:hover { background: var(--tinta); border-color: var(--tinta); color: var(--fondo); }
+/* lo que se pliega: el botón cambia de texto al abrirlo */
+details { margin-top: 26px; }
+summary { list-style: none; width: fit-content; }
+summary::-webkit-details-marker { display: none; }
+details[open] > summary { margin-bottom: 18px; }
+details:not([open]) > summary span + span, details[open] > summary span:first-child { display: none; }
 .enlaces { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; font-weight: 600; }
 .enlaces a { padding-block: 8px; }
 
@@ -200,9 +212,6 @@ a:hover { text-decoration-thickness: 4px; }
 .dato { color: var(--pa); font-weight: 650; }
 .texto { grid-column: span 5; display: grid; gap: 14px; align-content: center; }
 .texto .dato { margin-top: -6px; }
-.texto ul { display: grid; gap: 8px; }
-.texto li { padding-left: 20px; position: relative; }
-.texto li::before { content: ""; position: absolute; left: 0; top: .62em; width: 9px; height: 3px; background: var(--pa); }
 .hecho { color: var(--ps); }
 .hecho strong { color: var(--pt); font-weight: 650; }
 .proyecto .enlaces a { text-decoration-color: var(--pa); }
@@ -217,9 +226,11 @@ a:hover { text-decoration-thickness: 4px; }
 .tira.dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .pixelea .texto { grid-column: span 6; align-self: start; }
-.partes { grid-column: span 6; display: grid; grid-template-columns: 1fr 1fr; gap: 24px 28px; }
-.partes dt { font-weight: 700; font-size: 19px; color: var(--pa); }
-.partes dd { color: var(--ps); }
+.dificil { padding-block: 4px; }
+.dificil h4 { font-size: 17px; font-weight: 650; color: var(--pa); }
+.dificil dt { padding-top: 12px; font-weight: 700; font-size: 18px; line-height: 1.3; }
+.dificil dd { padding-top: 3px; color: var(--ps); }
+.pixelea > .dentro > .dificil { grid-column: span 6; align-self: start; padding: 0 0 0 28px; border-left: 1px solid var(--pl); }
 .mosaico { grid-column: 1 / -1; grid-template: 1fr 1fr / minmax(0, 2.06fr) minmax(0, 1fr); }
 .mosaico .captura:first-child { grid-row: 1 / -1; }
 
@@ -255,25 +266,39 @@ a:hover { text-decoration-thickness: 4px; }
   left: calc(var(--i) / 84 * 100%); width: calc((var(--f) - var(--i)) / 84 * 100%);
 }
 .estudios .pista i { background: var(--tinta); }
+.breve .que { padding-block: 16px 18px; }
+.breve .que h4 { font-size: 18px; }
+.breve .pista i { top: 18px; }
+/* Cada caso es un cable: sale de la luz ámbar del problema y llega a la verde. Las tres filas se alinean entre casos. */
+.casos { display: grid; grid-template: repeat(5, auto) / repeat(3, minmax(0, 1fr)); gap: 0 clamp(16px, 2vw, 28px); padding-top: 34px; }
+.casos article { display: grid; grid-row: span 5; grid-template-rows: subgrid; padding: 24px 26px 28px; border-radius: 6px; background: var(--papel); }
+.casos h3 { font-size: 22px; font-weight: 750; font-stretch: 104%; line-height: 1.2; }
+.casos .donde { padding-top: 8px; }
+.casos dl { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+.casos dl div { position: relative; padding: 22px 0 0 26px; }
+.casos dt { font-weight: 700; }
+.casos dt::before { content: ""; position: absolute; left: 0; top: 29px; z-index: 1; width: 12px; height: 12px; border-radius: 50%; background: var(--linea); box-shadow: 0 0 0 3px var(--papel); }
+.casos .problema dt::before { background: #ff9d00; }
+.casos .arreglado dt::before { background: var(--led); }
+.casos dl div:not(:last-child)::after { content: ""; position: absolute; left: 4.5px; top: 34px; bottom: -34px; width: 3px; background: var(--linea); }
 
 /* ---------- 6. Aptitudes, actitudes y certificados ---------- */
 .aptitudes { background: var(--papel); padding-block: clamp(52px, 7vw, 100px); }
 .entrada { padding-top: 12px; }
-.grupos { display: grid; grid-template-columns: 1fr 1fr; gap: 34px clamp(28px, 5vw, 80px); padding-top: 36px; }
-.grupos h3 { padding-bottom: 10px; font-size: 22px; font-weight: 750; }
-.grupos li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 11px; border-top: 1px solid var(--linea); }
-.grupos a { font-weight: 550; }
-.grupos span { flex: none; color: var(--suave); font-size: 16px; }
-#actitudes, #certificados { padding-top: clamp(52px, 7vw, 96px); }
+.certificados { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 3vw, 44px); padding-top: 26px; }
+details .certificados { padding-top: 0; }
+.certificados li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 13px; border-top: 1px solid var(--linea); }
+.certificados a { font-weight: 600; }
+.certificados span { flex: none; color: var(--suave); font-size: 16px; }
+#sistemas, #actitudes, #certificados { padding-top: clamp(52px, 7vw, 96px); }
 table { width: 100%; margin-top: 26px; border-collapse: collapse; }
 th, td { padding: 14px 24px 14px 0; text-align: left; vertical-align: middle; border-top: 1px solid var(--linea); }
 thead th { border: 0; padding-block: 0 8px; color: var(--suave); font-weight: 500; font-size: 16px; }
 tbody th { width: 21%; font-weight: 700; font-size: 19px; line-height: 1.25; }
-thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: center; }
-/* la misma luz que llevan los puertos de la consola */
-.toma::before { content: ""; display: inline-block; width: 34px; height: 24px; border-radius: 3px; vertical-align: middle; background: radial-gradient(circle, #4e565e 0 3.4px, #0000 4px) #0c0d0e; }
-.toma.si::before { background: radial-gradient(circle, var(--led) 0 3.4px, #2fd66b55 4px, #0000 9px) #0c0d0e; }
-.toma span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.sitios { width: 27%; padding-right: 0; }
+.sitios span { display: inline-block; padding-right: 14px; font-weight: 550; white-space: nowrap; }
+/* la misma luz que llevan las secciones en la barra */
+.sitios span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 7px 1px 0; border-radius: 50%; background: var(--led); }
 .actitudes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px clamp(24px, 3vw, 44px); padding-top: 34px; }
 .actitudes dt { padding-top: 14px; border-top: 3px solid var(--rojo); font-size: 20px; font-weight: 720; line-height: 1.25; }
 .actitudes dd { padding-top: 8px; color: var(--suave); }
@@ -281,6 +306,7 @@ thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: cente
 /* ---------- 7. Prácticas ---------- */
 .practicas { padding-block: clamp(52px, 7vw, 100px); }
 .practicas h3 { padding-block: 40px 14px; font-size: 24px; font-weight: 750; }
+.practicas .entrada + ul { margin-top: 26px; }
 .practicas ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(28px, 5vw, 80px); }
 .practicas li { border-top: 1px solid var(--linea); }
 .practicas li a { position: relative; display: grid; gap: 2px; height: 100%; align-content: start; padding: 16px 0 18px 44px; text-decoration: none; }
@@ -330,7 +356,7 @@ thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: cente
 
 .sin-foto .sin-senal { display: block; }
 /* sin diseño, la página se queda en blanco y negro y con la letra que trae el navegador; los cables conservan su color */
-.sin-diseno { --fuente: "Times New Roman", Times, serif; }
+.sin-diseno { --fuente: "Times New Roman", Times, serif; --fuente-ancha: var(--fuente); }
 .sin-diseno :is(.presenta, .terminal, main > section:not(.portada), .pie, .armario image) { filter: grayscale(1); }
 .sin-diseno .barra nav a:not(.caido)::before { background: #a3a3a3; }
 /* sin luz queda la linterna, y la pantalla del terminal sigue encendida */
@@ -394,7 +420,8 @@ thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: cente
   .salida { height: 112px; }
   .aviso-red { grid-template-columns: minmax(0, 1fr); justify-items: start; }
 
-  .texto, .pixelea .texto, .partes, .capturas, .mosaico { grid-column: 1 / -1; }
+  .texto, .pixelea .texto, .pixelea > .dentro > .dificil, .capturas, .mosaico { grid-column: 1 / -1; }
+  .pixelea > .dentro > .dificil { padding: 0; border: 0; }
   .proyecto .texto { order: -1; }
   .mosaico { grid-template: auto auto / 1fr 1fr; }
   .mosaico .captura:first-child { grid-row: auto; grid-column: 1 / -1; }
@@ -403,13 +430,16 @@ thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: cente
   .tabla-tiempo { --col: minmax(0, 1fr); --hueco: 0px; }
   .anos > div { grid-column: 1; }
   .anos span { padding-left: 3px; font-size: 12.5px; letter-spacing: -.02em; }
-  .pista { order: -1; height: 34px; }
-  .pista i { top: 12px; height: 16px; }
-  .que { padding-block: 4px 22px; }
+  .pista { order: -1; min-height: 24px; height: 24px; }
+  .pista i, .breve .pista i { top: 9px; height: 10px; }
+  .que, .breve .que { padding-block: 2px 18px; }
 
-  .grupos, .practicas ul { grid-template-columns: minmax(0, 1fr); }
+  .certificados, .practicas ul { grid-template-columns: minmax(0, 1fr); }
+  /* los casos van en una fila que se desliza con el dedo; asoma el siguiente para que se note */
+  .casos { display: flex; gap: 12px; margin-inline: calc(-1 * var(--lado)); padding: 24px var(--lado) 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--lado); scrollbar-width: thin; scrollbar-color: var(--linea) #0000; }
+  .casos article { display: block; flex: 0 0 min(86%, 400px); scroll-snap-align: start; }
+  .casos dl { display: block; }
   tbody th { width: 24%; }
-  thead th:nth-child(n+3), .toma { width: 11%; font-size: 14px; }
   .contacto .dentro { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .contacto .dentro > div { padding-block: 52px 0; }
   .contacto .correo { font-size: clamp(22px, 6.1vw, 46px); }
@@ -423,17 +453,23 @@ thead th:nth-child(n+3), .toma { width: 9%; padding-inline: 0; text-align: cente
   * { animation: none !important; print-color-adjust: exact; }
   .barra, .rack, .terminal, .apagon, .botones, .probar, .marco, .proyecto .boton, .roseta { display: none !important; }
   .portada .dentro { display: block; height: auto; }
-  .captura, .tabla-tiempo li, .grupos li, .practicas li, tr { break-inside: avoid; }
+  .captura, .tabla-tiempo li, .casos article, .certificados li, .practicas li, tr { break-inside: avoid; }
   h2, h3 { break-after: avoid; }
 }
 @media (max-width: 600px) {
-  .partes { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  /* en el móvil cada demo se abre a página completa, así que basta con su nombre */
+  .puerto ul { display: none; }
+  .puerto + .puerto { padding-top: 8px; }
+  .proyecto { padding-block: 38px; }
+  .proyecto > .dentro { row-gap: 22px; }
+  .versiculo .marco, #otro-versiculo { display: none; }
+  .casos article { padding: 20px 18px 22px; }
   .actitudes { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   thead { position: absolute; left: -999px; }
-  tr { display: grid; grid-template-columns: repeat(3, auto) 1fr; gap: 8px 18px; padding-block: 16px; border-top: 1px solid var(--linea); }
-  th, td, tbody th, .toma { width: auto; padding: 0; border: 0; }
-  tbody th, td:nth-child(2) { grid-column: 1 / -1; }
-  .toma { display: flex; align-items: center; gap: 8px; color: var(--suave); font-size: 15px; }
-  .toma::before { width: 26px; height: 20px; }
-  .toma::after { content: attr(data-l); }
+  tr { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 3px 16px; padding-block: 13px 14px; border-top: 1px solid var(--linea); }
+  th, td, tbody th { width: auto; padding: 0; border: 0; }
+  td:nth-child(2) { order: 1; width: 100%; line-height: 1.45; }
+  .sitios { width: auto; font-size: 14.5px; }
+  .sitios span { padding: 0 0 0 10px; }
+  .sitios span::before { width: 7px; height: 7px; margin-right: 5px; }
 }
