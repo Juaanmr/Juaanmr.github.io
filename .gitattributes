@@ -1,0 +1,2 @@
+# sin esto, Git en Windows trata los PDF como texto y los estropea al clonar
+*.pdf binary
